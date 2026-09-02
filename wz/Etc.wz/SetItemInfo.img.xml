@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="SetItemInfo.img" indent="2" media="NONE">
+  <imgdir name="1">
+    <string name="setItemName" value="新手套装加油吧少年"/>
+    <short name="completeCount" value="5"/>
+    <string name="effectLink" value="Effect/SetItemInfoEff.img/1"/>
+    <imgdir name="ItemID">
+      <int name="1" value="1040006"/>
+      <int name="2" value="1060006"/>
+      <int name="3" value="1072005"/>
+      <int name="4" value="1002008"/>
+      <int name="5" value="1472061"/>
+    </imgdir>
+    <imgdir name="Effect">
+      <imgdir name="2">
+        <short name="incLUK" value="100"/>
+      </imgdir>
+      <imgdir name="4">
+        <short name="incLUK" value="150"/>
+        <short name="incPAD" value="20"/>
+      </imgdir>
+      <imgdir name="5">
+        <short name="incLUK" value="200"/>
+        <short name="incPAD" value="30"/>
+        <string name="incSkillLevel" value=""/>
+        <string name="incDamage" value="5"/>
+      </imgdir>
+    </imgdir>
+    <string name="desc" value="加油吧少年"/>
+  </imgdir>
+</imgdir>
