@@ -991,5 +991,16 @@
       <int name="hideTooltip" value="0"/>
       <int name="onlyOnce" value="1"/>
     </imgdir>
+    <imgdir name="6">
+      <string name="pn" value="secret00"/>
+      <int name="pt" value="7"/>
+      <int name="x" value="49"/>
+      <int name="y" value="-95"/>
+      <int name="tm" value="910350100"/>
+      <string name="tn" value="out00"/>
+      <int name="horizontalImpact" value="0"/>
+      <string name="script" value="dual_secret"/>
+    </imgdir>
+
   </imgdir>
 </imgdir>

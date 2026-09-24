@@ -2150,7 +2150,7 @@
   <imgdir name="sit">
     <imgdir name="0">
       <canvas name="body" format="1" scale="0">
-        <vector name="origin" x="19" y="28"/>
+        <vector name="origin" x="19" y="27"/>
         <imgdir name="map">
           <vector name="neck" x="-1" y="-28"/>
           <vector name="navel" x="-2" y="-17"/>
@@ -2800,49 +2800,6 @@
         </canvas>
         <short name="face" value="1"/>
       </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="slashStorm2">
-    <imgdir name="0">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="3"/>
-      <int name="delay" value="-120"/>
-      <vector name="move" x="20" y="0"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="120"/>
-      <int name="flip" value="1"/>
-      <vector name="move" x="-39" y="0"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="stabOF"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="120"/>
-    </imgdir>
-    <imgdir name="3">
-      <string name="action" value="swingO3"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="120"/>
-    </imgdir>
-    <imgdir name="4">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="0" y="-47"/>
-    </imgdir>
-    <imgdir name="5">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="0" y="-85"/>
-    </imgdir>
-    <imgdir name="6">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="3"/>
-      <int name="delay" value="150"/>
-      <vector name="move" x="20" y="0"/>
     </imgdir>
   </imgdir>
 </imgdir>

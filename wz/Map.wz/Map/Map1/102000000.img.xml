@@ -9567,7 +9567,7 @@
             <string name="id" value="1022002"/>
             <int name="x" value="746"/>
             <int name="y" value="248"/>
-            <int name="cy" value="255"/>
+            <int name="cy" value="257"/>
             <int name="rx0" value="696"/>
             <int name="rx1" value="796"/>
             <string name="type" value="n"/>

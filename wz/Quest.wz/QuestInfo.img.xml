@@ -3338,6 +3338,394 @@
     <int name="area" value="30"/>
     <string name="name" value="失而复得的玉玺"/>
   </imgdir>
+  <imgdir name="2350">
+    <string name="name" value="暗影双刀 - 命运的刻印"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <int name="autoPreComplete" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="从什么地方飞来了一只猫头鹰。带着某个身份不明的人寄给我的信……"/>
+    <string name="1" value="从什么地方飞来了一只猫头鹰。带着某个没有透露自己身份的人寄给我的信……信的内容很短。略带警告地提醒我不要忘记决定踏上暗影双刀之路的事情……这封信到底是谁写的呢？他说等我达到#e#b9级#k#n之后会再次联系我。\r\n\r\n#b- #h0#收 -\r\n“呵呵呵……#h0#……你好吗？该不会光顾着玩新手的游戏，而忘了自己是谁了吧？绝对不能忘了自己曾经发誓要成为#e暗影双刀#n……我们很快就会再次见面。等你达到9级之后，我会重新和你联系。别担心……我们一直在注视着你，我们不会忘记联系你的。呵呵呵呵”\r\n- 关注着你的某人 -"/>
+    <string name="2" value="从什么地方飞来了一只猫头鹰。带着某个没有透露自己身份的人寄给我的信……信的内容很短。略带警告地提醒我不要忘记决定踏上暗影双刀之路的事情……这封信到底是谁写的呢？他说等我达到#e#b9级#k#n之后会再次联系我。\r\n\r\n#b- #h0#收 -\r\n“呵呵呵……#h0#……你好吗？该不会光顾着玩新手的游戏，而忘了自己是谁了吧？绝对不能忘了自己曾经发誓要成为#e暗影双刀#n……我们很快就会再次见面。等你达到9级之后，我会重新和你联系。别担心……我们一直在注视着你，我们不会忘记联系你的。呵呵呵呵”\r\n- 关注着你的某人 -"/>
+    <string name="rewardSummary" value="经验值10\n可以执行“第一项任务 - 潜入”任务\n"/>
+  </imgdir>
+  <imgdir name="2351">
+    <string name="name" value="第一项任务 - 潜入"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="上次在冒险岛用猫头鹰给我送信的身份不明的男人又用猫头鹰给我送来了一封信。"/>
+    <string name="1" value="这次他还是没有说明自己的身份，他说达克鲁不是废都真正的主人，暗影双刀们很快就会夺回属于自己的东西。为此必须了解达克鲁的动态，因此让我去执行潜入任务。\r\n#e任务的内容是转职为达克鲁的弟子#b飞侠#k，潜入组织！#n\r\n\r\n#b他让我在达克鲁那里转职成飞侠之后，到废都去找他。"/>
+    <string name="2" value="这次他还是没有说明自己的身份，他说达克鲁不是废都真正的主人，暗影双刀们很快就会夺回属于自己的东西。为此必须了解达克鲁的动态，因此让我去执行潜入任务。\r\n#e任务的内容是转职为达克鲁的弟子#b飞侠#k，潜入组织！#n\r\n\r\n在达克鲁那里转职成飞侠之后，在废都酒吧入口处见到了寄信人#b#e红雅#n#k."/>
+    <string name="demandSummary" value="转职为#b飞侠#k"/>
+    <string name="rewardSummary" value="经验值300\n#Wbasic#\n#i1032076:# #t1032076:#1个\n可以执行“第二项任务 - 信任”任务\n"/>
+  </imgdir>
+  <imgdir name="2352">
+    <string name="name" value="第二项任务 - 信任"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="红雅发来了消息，说有新的任务。去废都见见红雅吧。"/>
+    <string name="1" value="红雅说上次转职的时候达克鲁没有把所有的技能教给我，看来是被他觉察到了什么奇怪的地方，雪姬小姐对此很不满意。\r\n因此第二项任务是#e#b“完美的伪装”#k#n。为了获得达克鲁的信任，去帮助达克鲁解决他的苦恼吧。"/>
+    <string name="2" value="红雅说上次转职的时候达克鲁没有把所有的技能教给我，看来是被他觉察到了什么奇怪的地方，雪姬小姐对此很不满意。\r\n因此第二项任务是#e#b“完美的伪装”#k#n。为了获得达克鲁的信任，帮他解决了一件头疼的事情，好像获得了他的信任。"/>
+    <string name="demandSummary" value="#b达克鲁的小小烦恼1 #k完成#b\n达克鲁的小小烦恼2#k完成"/>
+    <string name="rewardSummary" value="经验值300\n可以执行“第三项任务 - 调查”任务\n"/>
+  </imgdir>
+  <imgdir name="2353">
+    <string name="name" value="达克鲁的小小烦恼1"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="达克鲁好像有了小小的烦恼，问他是什么事情，他的表情好像很为难。去见见达克鲁吧。"/>
+    <string name="1" value="达克鲁说最近发生了几件奇怪的事情，虽然不是什么大事，但发生得过于频繁，因此有点担心。\r\n其中首先要做的，是抓住入侵金银岛的小偷蘑菇仔。他说要想抓住小偷蘑菇仔，必须对蘑菇仔一一进行调查，但是因为没有人可以做这件事，所以很头疼。为了获得达克鲁的信任，决定毛遂自荐，帮助他处理#b蘑菇仔#k的问题……"/>
+    <string name="2" value="达克鲁说最近发生了几件奇怪的事情，虽然不是什么大事，但发生得过于频繁，因此有点担心。\r\n其中首先要做的，是抓住入侵金银岛的小偷蘑菇仔。他说要想抓住小偷蘑菇仔，必须对蘑菇仔一一进行调查，但是因为没有人可以做这件事，所以很头疼。为了获得达克鲁的信任，毛遂自荐去帮他解决这件烦人的事……\r\n\r\n调查了20个蘑菇仔，但没能找到可疑的蘑菇仔，只能暂时放弃调查。达克鲁说虽然没能取得什么成果，但他很欣赏我的诚实，对我表示了信任。好像成功地获得了达克鲁的信任。"/>
+    <string name="summary" value="为了解决达克鲁的烦恼，到位于废都左侧外围的#b六岔路口#k去消灭#b蘑菇仔#k吧。"/>
+    <string name="demandSummary" value="#o120100# #a23531#"/>
+    <string name="rewardSummary" value="经验值200\n可以执行“达克鲁的小小烦恼2”任务\n"/>
+  </imgdir>
+  <imgdir name="2354">
+    <string name="name" value="第三项任务 - 调查"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="红雅发来了消息，说有新的任务。去废都见见红雅吧。"/>
+    <string name="1" value="红雅说必须确认废都的居民们对达克鲁的看法如何，让我以废都的居民们为对象，调查他们对达克鲁的评价。首先，先去见见扎着两个可爱的辫子的#b内拉#k吧。"/>
+    <string name="2" value="去听听内拉的意见吧。"/>
+    <string name="rewardSummary" value="经验值200\n可以执行“听听内拉的意见”任务\n"/>
+  </imgdir>
+  <imgdir name="2355">
+    <string name="name" value="第四项任务 - 双面间谍"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="红雅发来了消息，说有新的任务。去废都见见红雅吧。"/>
+    <string name="1" value="红雅说最近达克鲁那边好像发现了暗影双刀的存在，正在秘密地进行调查，为了防止他们妨碍我们的计划，必须扰乱他们的视线。他让我去见见负责调查暗影双刀的#b#p1002102##k，开展双重间谍活动，扰乱他们的视线。\r\n他说#b#b#p1002102##k在#b#m103020200##k，应该到那里去找找看。"/>
+    <string name="2" value="红雅说最近达克鲁那边好像发现了暗影双刀的存在，正在秘密地进行调查，为了防止他们妨碍我们的计划，必须扰乱他们的视线。找到了负责调查暗影双刀的#p1072003#，散布了红雅伪造的假情报，成功地扰乱了他们的视线。"/>
+    <string name="demandSummary" value="#b对可疑之人的调查#k任务完成\n#b伪造的痕迹#k任务完成"/>
+    <string name="rewardSummary" value="经验值200\n可以执行“让幽灵沉睡”任务\n"/>
+  </imgdir>
+  <imgdir name="2356">
+    <string name="name" value="对可疑之人的调查"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="红雅说#p1002102#收到了达克鲁的密信，正在秘密地进行调查，去见见#p1002102#吧。但在行动的时候一定要注意，要装成完全不知道密信的内容。"/>
+    <string name="1" value="#p1002102#说废都好像出现了一群动机不纯的人，他们装成飞侠的样子，混进了废都。特别是爵士酒吧前面有个带着斗笠的家伙，看上去非常可疑，让我试着接近他，打听一下他到底在干什么。\r\n爵士酒吧前面的可疑的人……难道是在说#b“红雅”吗？"/>
+    <string name="2" value="#p1002102#说废都好像出现了一群动机不纯的人，他们装成飞侠的样子，混进了废都。特别是爵士酒吧前面有个带着斗笠的家伙，看上去非常可疑，让我试着接近他，打听一下他到底在干什么。\r\n爵士酒吧前面的可疑的人……红雅好像有点惊慌，但他想出了一个骗过#p1002102#的好主意。"/>
+    <string name="summary" value="艺丝在怀疑#b红雅#k，去废都见见红雅吧。"/>
+    <string name="rewardSummary" value="经验值200\n可以执行“伪造的痕迹”任务\n"/>
+  </imgdir>
+  <imgdir name="2357">
+    <string name="name" value="伪造的痕迹"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="红雅说有个扰乱#p1002102#视线的计划……"/>
+    <string name="1" value="为了扰乱艺丝的判断，红雅让我把伪造的证据带过去。"/>
+    <string name="2" value="按照红雅所说，为了扰乱#p1002102#的视线，把伪造的证据交给了#p1002102#。把事先藏在蝙蝠和小幽灵身上的伪造的秘密地图交给了#p1002102#，说是标有秘密组织藏身处的地图。他说这是非常重要的情报，连忙把它放进了怀里。"/>
+    <string name="summary" value="把事先藏在蝙蝠和小幽灵身上的伪造的秘密地图交给艺丝，说是标有秘密组织藏身处的地图……"/>
+    <string name="demandSummary" value="#i4032620:# #t4032620:# #c4032620# / 20&#13;&#10;"/>
+    <string name="rewardSummary" value="经验值220"/>
+  </imgdir>
+  <imgdir name="2358">
+    <string name="name" value="第五项任务 - 捏造"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="红雅发来了消息，说有新的任务。去废都见见红雅吧。"/>
+    <string name="1" value="红雅说揭开达克鲁的真面目的时候到了，让我去废都废弃工地和地铁售票处张贴海报，说现在的达克鲁暗杀了先代黑暗领主，并在达克鲁所在的爵士酒吧里安装炸弹。\r\n#i03800089# #i3800015# #i3800014#。"/>
+    <string name="2" value="红雅说揭开达克鲁的真面目的时候到了，让我去金银岛的废都各地张贴海报，说现在的达克鲁暗杀了先代黑暗领主，并在废都酒吧里安装炸弹。于是去村里的各个地方张贴了海报，并在酒吧吧台上安装了炸弹。"/>
+    <string name="rewardSummary" value="经验值330\n可以执行“第六项任务 - 清除痕迹”任务\n"/>
+  </imgdir>
+  <imgdir name="2359">
+    <string name="name" value="第六项任务 - 清除痕迹"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="红雅发来了消息，说有新的任务。去废都见见红雅吧。"/>
+    <string name="1" value="红雅说因为上次的海报和炸弹事件，达克鲁发现了暗影双刀的存在，如果继续留在飞侠内部，必然会暴露身份。现在到了无声无息地消失的时候了，让我最后去把保存暗影双刀的印章#b#t4032622:##k取回来……\r\n把证据全部消灭……\r\n"/>
+    <string name="2" value="红雅说因为上次的海报和炸弹事件，达克鲁发现了暗影双刀的存在，如果继续留在飞侠内部，必然会暴露身份，现在必须无声无息地消失。于是最后取回了藏在#o1120100#上的暗影双刀的印章。"/>
+    <string name="summary" value="去#b废都坠落危险区、废弃工地等#k处消灭#b三眼章鱼#k，回收#b#t4032622:##k"/>
+    <string name="demandSummary" value="#i4032622:# #t4032622:# #c4032622# / 5&#13;&#10;"/>
+    <string name="rewardSummary" value="经验值480\n可以执行“第六项任务 - 清除痕迹2”任务\n"/>
+  </imgdir>
+  <imgdir name="2360">
+    <string name="name" value="西瓦的故事"/>
+    <string name="parent" value="访问飞花院"/>
+    <int name="order" value="1"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="重新从消失的红雅那里收到了消息。时候终于到了吗？"/>
+    <string name="1" value="红雅说终于到了去飞花院的时候了，并告诉了我去飞花院的路。他让我到了飞花院之后，先去见见#b西瓦#k……"/>
+    <string name="2" value="红雅说终于到了去飞花院的时候了，并告诉了我去飞花院的路。他让我到了飞花院之后，先去见见#b西瓦#k……在飞花院1层见到了红雅所说的#b西瓦#k。"/>
+  </imgdir>
+  <imgdir name="2361">
+    <string name="name" value="延友的故事"/>
+    <string name="parent" value="访问飞花院"/>
+    <int name="order" value="2"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="1" value="在飞花院，西瓦告诉了我暗影双刀的故事。说完之后，他让我去见见上层的#b延友#k，了解其他的情况。"/>
+    <string name="2" value="在飞花院，西瓦告诉了我暗影双刀的故事。说完之后，他让我去见见上层的#b延友#k，了解其他的情况。利用台阶到达了上层，见到了站在猫头鹰身上的#b延友#k。"/>
+  </imgdir>
+  <imgdir name="2362">
+    <string name="name" value="拜见雪姬小姐"/>
+    <string name="parent" value="访问飞花院"/>
+    <int name="order" value="3"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="1" value="飞花院上层的延友告诉了我雪姬和现在的达克鲁“阵”，以及先代黑暗领主的故事。他说希望我能帮助雪姬，并让我去见见她。到雪姬的房间里去吧。\r\n#i3800009#"/>
+    <string name="2" value="飞花院上层的延友告诉了我雪姬和现在的达克鲁“阵”，以及先代黑暗领主的故事，并让我帮助雪姬。\r\n听完延友的话之后，进入雪姬的房间去拜见雪姬。雪姬看起来是一个具有奇妙魅力的女人……"/>
+  </imgdir>
+  <imgdir name="2363">
+    <string name="name" value="暗影双刀 - 觉醒的时刻"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="飞花院的主人雪姬说时候到了。时候？"/>
+    <string name="1" value="飞花院的主人雪姬说时候终于到了，她想考验一下我，看看我是否已经准备好踏上暗影双刀之路。她说在飞花院上层的珠房里，击打并获得浑浊的玻璃珠之后，双击将其打碎，具有资格的人就可以得到慧眼……"/>
+    <string name="2" value="飞花院的主人雪姬说时候终于到了，她想考验一下我，看看我是否已经准备好踏上暗影双刀之路。她说在飞花院上层的珠房里，击打并获得浑浊的玻璃珠之后，双击将其打碎，具有资格的人就可以得到慧眼……获得慧眼之后，回到了雪姬那里。雪姬对我表示祝贺，说我终于觉醒成了暗影双刀。"/>
+    <string name="demandSummary" value="#i4032616:# #t4032616:# #c4032616# / 1
+"/>
+    <string name="rewardSummary" value="可以执行“猫头鹰秀丽”任务\n可以执行“第七项任务 - 目击者”任务\n"/>
+  </imgdir>
+  <imgdir name="2364">
+    <string name="name" value="猫头鹰秀丽"/>
+    <int name="area" value="30"/>
+    <string name="0" value="雪姬说我刚刚转职，她有一个提议。"/>
+    <string name="1" value="雪姬说我刚刚转职，愿不愿意磨练一下自己的技能。修炼一下，试验一下刚学会的新技能，好像不是什么坏事。于是接受了提议，她让我去找飞花院地下的猫头鹰秀丽。她说它虽然不会说话，但可以通过单词卡片和人沟通，在暗影双刀的训练方面很有一套。让猫头鹰训练人？"/>
+    <string name="2" value="雪姬说我刚刚转职，愿不愿意磨练一下自己的技能。修炼一下，试验一下刚学会的新技能，好像不是什么坏事。于是接受了提议，她让我去找飞花院地下的猫头鹰秀丽。虽然不会说话，但可以通过单词卡片和人沟通的猫头鹰秀丽，第一印象好像没什么特别……"/>
+    <string name="demandSummary" value="和飞花院的猫头鹰#b秀丽#k对话"/>
+    <string name="rewardSummary" value="经验值700\n可以执行“秀丽的初级修炼1”任务\n"/>
+  </imgdir>
+  <imgdir name="2365">
+    <string name="name" value="秀丽的初级修炼1"/>
+    <int name="area" value="30"/>
+    <string name="0" value="去见见猫头鹰秀丽吧。"/>
+    <string name="1" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场1]，[影子刀客]，[50个]"/>
+    <string name="2" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场1]，[影子刀客]，[50个]\r\n\r\n#k#n去修炼场1消灭了50个影子刀客，然后回到了秀丽那里。"/>
+    <string name="demandSummary" value="#o9001015# #a23651#
+"/>
+    <string name="rewardSummary" value="经验值700\n可以执行“秀丽的初级修炼2”任务\n"/>
+  </imgdir>
+  <imgdir name="2366">
+    <string name="name" value="秀丽的初级修炼2"/>
+    <int name="area" value="30"/>
+    <string name="0" value="去见见猫头鹰秀丽。"/>
+    <string name="1" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场2]，[强壮影子刀客]，[60个]"/>
+    <string name="2" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场2]，[强壮影子刀客]，[60个]#k#n\r\n\r\n去修炼场2消灭了60个强壮影子刀客，然后回到了秀丽那里。"/>
+    <string name="demandSummary" value="#o9001016# #a23661#
+"/>
+    <string name="rewardSummary" value="经验值1,400"/>
+  </imgdir>
+  <imgdir name="2367">
+    <string name="name" value="第七项任务 - 目击者"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="从飞花院的西瓦那里收到了紧急联络。到底是什么事呢？"/>
+    <string name="1" value="暗影双刀的传说#b西瓦#k交给了我第7项任务。任务的内容是寻找先代黑暗领主失踪时的目击者。因为事情已经过去很久，所以寻找目击者好像会非常困难……应该去问谁呢？先去问问上次和我提到过先代黑暗领主的权达开吧。"/>
+    <string name="2" value="暗影双刀的传说#b西瓦#k交给了我第7项任务。任务的内容是寻找先代黑暗领主失踪时的目击者。因为事情已经过去很久，所以寻找目击者好像会非常困难。得知先代黑暗领主和崔斯坦是莫逆之交。去见见当时的目击者麦吉，问问到底看到了什么。"/>
+    <string name="demandSummary" value="#b“拿着钥匙的目击者”#k完成"/>
+    <string name="rewardSummary" value="经验值2,100\n可以执行“暗影双刀 - 达克鲁的日记”任务\n"/>
+  </imgdir>
+  <imgdir name="2368">
+    <string name="name" value="拿着钥匙的目击者"/>
+    <int name="area" value="30"/>
+    <string name="0" value="权达开好像知道些什么，去见见他吧。"/>
+    <string name="1" value="向权达开询问了有关先代黑暗领主的事情。他说自己什么都不知道，但据说英雄崔斯坦和他是莫逆之交，让我去问很了解崔斯坦的#b勇士部落的麦吉#k。"/>
+    <string name="2" value="向权达开询问了有关先代黑暗领主的事情。他说自己什么都不知道，但据说英雄崔斯坦和他是莫逆之交，让我去问很了解崔斯坦的#b勇士部落的麦吉#k。麦吉好像非常惜字如金。他告诉了我他知道的有关先代黑暗领主的事情。"/>
+    <string name="demandSummary" value="和#b“麦吉”#k对话"/>
+    <string name="rewardSummary" value="经验值2,200"/>
+  </imgdir>
+  <imgdir name="2369">
+    <string name="name" value="暗影双刀 - 达克鲁的日记"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="雪姬小姐直接和我联系，说有急事要找我。"/>
+    <string name="1" value="雪姬小姐说听了麦吉的话之后非常愤怒，连觉都睡不着。她决心和达克鲁开战，在正式开战之前，让我到达克鲁所在的酒吧的密室中，取回先代黑暗领主留下的遗物——一本日记。她说达克鲁也许设置了什么陷阱，但务必要把它拿回来……让我拿到日记并达到30级之后再去找她。"/>
+    <string name="2" value="雪姬小姐说听了麦吉的话之后非常愤怒，连觉都睡不着。她决心和达克鲁开战，在正式开战之前，让我到达克鲁所在的酒吧的秘密房间中，取回先代黑暗领主留下的遗物——一本日记。\r\n在废都酒吧的秘密房间里找到了先代黑暗领主的日记，但达克鲁的手下出现，向我发动攻击。好不容易消灭了他们，成功地偷到了日记。达到30级之后，拿着日记见到了雪姬小姐。她让我转职成了双刀客。"/>
+    <string name="demandSummary" value="#i4032617:# #t4032617:# #c4032617# / 1
+"/>
+  </imgdir>
+  <imgdir name="2370">
+    <string name="name" value="秀丽的中级修炼"/>
+    <int name="area" value="30"/>
+    <string name="0" value="既然刚完成转职，应该去见见训练教官秀丽。"/>
+    <string name="1" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场3]，[影子双刀]，[70个]"/>
+    <string name="2" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场3]，[影子双刀]，[70个]\r\n\r\n#k#n去修炼场3消灭了70个影子双刀，然后回到了秀丽那里。"/>
+    <string name="demandSummary" value="#o9001017# #a23701#
+"/>
+    <string name="rewardSummary" value="经验值2,200"/>
+  </imgdir>
+  <imgdir name="2371">
+    <string name="name" value="延友的担忧"/>
+    <int name="area" value="30"/>
+    <string name="0" value="延友说他非常担心雪姬小姐，去见见延友吧。"/>
+    <string name="1" value="延友说雪姬小姐看了先代黑暗领主的日记之后，对所有事情都失去了欲望，因此他想送雪姬小姐一件礼物。搜集一支火野猪身上的郁金香，交给延友吧。"/>
+    <string name="2" value="延友说雪姬小姐看了先代黑暗领主的日记之后，对所有事情都失去了欲望，因此他想送雪姬小姐一件礼物。搜集了一支火野猪身上的郁金香，交给了延友。"/>
+    <string name="demandSummary" value="#i4032629:# #t4032629:# #c4032629# / 20
+"/>
+    <string name="rewardSummary" value="经验值2,500"/>
+  </imgdir>
+  <imgdir name="2372">
+    <string name="name" value="第八项任务 - 拜见"/>
+    <string name="parent" value="第八项任务 - 拜见"/>
+    <int name="order" value="1"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="雪姬说有事要找我……"/>
+    <string name="1" value="好不容易摆脱了冲击，打起精神的雪姬说现在到了确定暗影双刀的未来之路的时候了。她说在黑暗中长大的暗影双刀必须获得冰峰雪域的飞侠长老#b艾瑞克#k的认可，成为被所有人认可的人。她让我作为她的使者，去拜见冰峰雪域的艾瑞克，寻找暗影双刀可以获得正式认可的道路……"/>
+    <string name="2" value="好不容易摆脱了冲击，打起精神的雪姬说现在到了确定暗影双刀的未来之路的时候了。她说在黑暗中长大的暗影双刀必须获得冰峰雪域的飞侠长老#b艾瑞克#k的认可，成为被所有人认可的人。她让我作为她的使者，去拜见冰峰雪域的艾瑞克，寻找暗影双刀可以获得正式认可的道路……让暗影双刀得到艾瑞克的认可的方法到底是什么呢？"/>
+    <string name="rewardSummary" value="经验值14,000\n可以执行“艾瑞克的考验”任务\n"/>
+  </imgdir>
+  <imgdir name="2373">
+    <string name="name" value="艾瑞克的考验"/>
+    <string name="parent" value="第八项任务 - 拜见"/>
+    <int name="order" value="2"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="1" value="艾瑞克答应如果能通过他的考试，就正式地认可暗影双刀。他的考试内容，是打猎雪原上的白色猎人#b白狼#k，然后把战利品交给他……"/>
+    <string name="2" value="艾瑞克答应如果能通过他的考试，就正式地认可暗影双刀。他的考试内容，是打猎雪原上的白色猎人#b白狼#k，然后把战利品交给他……打猎了白狼#b100头#k，将#b50个白狼之尾#k交给了艾瑞克，通过了考试。"/>
+    <string name="demandSummary" value="#i4000052:# #t4000052:# #c4000052# / 50
+#o5140000# #a23731#
+"/>
+    <string name="rewardSummary" value="经验值12,000\n可以执行“艾瑞克的密信”任务\n"/>
+  </imgdir>
+  <imgdir name="2374">
+    <string name="name" value="艾瑞克的密信"/>
+    <string name="parent" value="第八项任务 - 拜见"/>
+    <int name="order" value="3"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="1" value="艾瑞克说他认可了暗影双刀，并写了一封密信，让我交给雪姬。不知道密信的内容是什么，这样就认可我们了吗？让我达到55级之后再去见雪姬，是什么意思呢？"/>
+    <string name="2" value="把艾瑞克的密信交给了雪姬。雪姬说我们终于成功地获得了认可，今后就能堂堂正正地出现在别人面前了。现在获得了艾瑞克的认可，达到70级、120级之后，就能和其他飞侠一样转职了。"/>
+    <string name="demandSummary" value="#i4032619:# #t4032619:# #c4032619# / 1
+"/>
+    <string name="rewardSummary" value="经验值40,000\r\n"/>
+  </imgdir>
+  <imgdir name="2377">
+    <string name="name" value="达克鲁的小小烦恼2"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="听说达克鲁还有一个小小的烦恼……"/>
+    <string name="1" value="为了获得达克鲁的信任……接受达克鲁消灭#b木妖#k的委托吧。"/>
+    <string name="2" value="解决了达克鲁的烦恼，好像获得了他的信任。"/>
+    <string name="summary" value="通过#b坠落危险区#k的NPC#b炎海#k进入飞侠修炼场，消灭木妖。"/>
+    <string name="demandSummary" value="#o130100# #a23771#
+"/>
+    <string name="rewardSummary" value="经验值200"/>
+  </imgdir>
+  <imgdir name="2378">
+    <string name="name" value="第六项任务 - 清除痕迹2"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="为了暗影双刀，必须按照红雅的指示行动。"/>
+    <string name="1" value="为了彻底地消灭证据，执行#b红雅#k的计划吧。\r\n消灭蓝水灵，回收5个#b#t4032621:##k。"/>
+    <string name="2" value="为了消灭证据，把#b#t4032621:##k交给了红雅。下一个任务又是什么呢……"/>
+    <string name="summary" value="去#b魔法森林大木林#k等地，消灭蓝水灵，回收#b#t4032621:##k"/>
+    <string name="demandSummary" value="#i4032621:# #t4032621:# #c4032621# / 5
+"/>
+    <string name="rewardSummary" value="经验值480\n可以执行“第六项任务 - 清除痕迹3”任务\n"/>
+  </imgdir>
+  <imgdir name="2379">
+    <string name="name" value="第六项任务 - 清除痕迹3"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="为了暗影双刀，必须按照红雅的指示行动。"/>
+    <string name="1" value="清除痕迹第3步……\r\n消灭#b蝙蝠#k，回收#b#t4032623:##k，然后交给红雅。"/>
+    <string name="2" value="消灭蝙蝠，回收了另一个证据。为了暗影双刀……"/>
+    <string name="summary" value="消灭废都地铁环乘区等地的蝙蝠，回收#b#t4032623##k"/>
+    <string name="demandSummary" value="#i4032623:# #t4032623:# #c4032623# / 5
+"/>
+    <string name="rewardSummary" value="经验值480\n可以执行“第六项任务 - 清除痕迹4”任务\n"/>
+  </imgdir>
+  <imgdir name="2380">
+    <string name="name" value="第六项任务 - 清除痕迹4"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <int name="autoStart" value="1"/>
+    <string name="showEffect" value="0"/>
+    <string name="0" value="为了暗影双刀，必须按照红雅的指示行动。"/>
+    <string name="1" value="消灭黑木妖，回收#b5个#k#b#t4032624:##k吧。"/>
+    <string name="2" value="终于成功地消灭了所有证据。身为暗影双刀，我的未来会是什么样子呢？"/>
+    <string name="summary" value="消灭勇士部落#b北部岩山地区#k附近的黑木妖，回收#t4032624:#"/>
+    <string name="demandSummary" value="#i4032624:# #t4032624:# #c4032624# / 5&#13;&#10;"/>
+    <string name="rewardSummary" value="经验值480\n可以执行“西瓦的故事”任务\n"/>
+  </imgdir>
+  <imgdir name="2381">
+    <string name="name" value="听听内拉的意见"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="内拉好像知道有关达克鲁的详细情况。再去问问#b内拉#k吧。"/>
+    <string name="1" value="内拉说达克鲁好像有什么秘密，让我去问问吉姆，看看其他人是不是也是这么想的。#b后街吉姆#k……为什么偏偏是那个家伙呢？"/>
+    <string name="2" value="内拉好像对达克鲁不是很了解。吉姆好像知道些什么……"/>
+    <string name="rewardSummary" value="经验值100\n可以执行“听听后街吉姆的意见”任务\n"/>
+  </imgdir>
+  <imgdir name="2382">
+    <string name="name" value="听听后街吉姆的意见"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="吉姆果然好像知道些什么。去#b后街吉姆#k那里了解详细的情况吧。"/>
+    <string name="1" value="吉姆说村里的事情#b权达开#k比所有的人都要清楚，让我去问问他。"/>
+    <string name="2" value="见到了权达开，他好像对达克鲁非常了解。"/>
+    <string name="rewardSummary" value="经验值100\n可以执行“听听权达开的意见”任务\n"/>
+  </imgdir>
+  <imgdir name="2383">
+    <string name="name" value="听听权达开的意见"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="达克鲁是废都的老大？这么说，废都有好几个黑暗领主吗？去#b权达开#k那里听听具体的故事吧。"/>
+    <string name="1" value="先代黑暗领主失踪了？已经了解到了重要人物的情况，去告诉#b红雅#k吧。"/>
+    <string name="2" value="红雅说为了让暗影双刀夺回废都，必须降低达克鲁的声誉。为了从内部降低达克鲁的声誉，现在正在执行相关的计划。他说首先必须确认废都的居民们对达克鲁的感情如何，让我以居民们为对象进行调查。在废都各地进行调查之后，把调查结果告诉了红雅。"/>
+    <string name="rewardSummary" value="经验值100\n可以执行“第四项任务 - 双面间谍”任务\n"/>
+  </imgdir>
+  <imgdir name="2384">
+    <string name="name" value="让幽灵沉睡"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="红雅的脸上突然变得很难看。到底发生了什么事？去见见#b红雅#k吧。"/>
+    <string name="1" value="雪姬小姐晚上经常梦见幽灵，一直睡不好觉。叫我去让那些幽灵沉睡？去消灭那些#b废都地铁站#k的#r幽灵#k们。"/>
+    <string name="2" value="消灭幽灵，让雪姬小姐睡个好觉。"/>
+    <string name="demandSummary" value="#o4230102# #a23841#&#13;&#10;"/>
+    <string name="rewardSummary" value="经验值225\n#Wbasic#\n#i2001502:# #t2001502:#30个\n可以执行“滋补用的三眼章鱼”任务\n"/>
+  </imgdir>
+  <imgdir name="2385">
+    <string name="name" value="滋补用的三眼章鱼"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="雪姬小姐好像还有什么问题，去见见#b红雅#k吧。"/>
+    <string name="1" value="为了增强雪姬小姐虚弱的体质，去搜集能够熬制特殊补药的材料吧。#b利用废都右边的传送口，前往工地#k，搜集三眼章鱼触角。"/>
+    <string name="2" value="希望雪姬小姐能早日康复……去问问红雅是否还需要帮助吧。"/>
+    <string name="demandSummary" value="#i4000006:# #t4000006:# #c4000006# / 10&#13;&#10;"/>
+    <string name="rewardSummary" value="经验值330\n可以执行“熬制补药”任务\n"/>
+  </imgdir>
+  <imgdir name="2386">
+    <string name="name" value="熬制补药"/>
+    <int name="area" value="10"/>
+    <string name="type" value="[必需]"/>
+    <string name="0" value="为雪姬小姐搜集到了新鲜的三眼章鱼触角，红雅能把药熬好吗？总觉得很不放心。去见见#b红雅#k吧。"/>
+    <string name="1" value="说要熬制好补药，有一味草药是必须的？从废都右边的传送口出去，经过六岔路口，到达勇士部落风沙山丘之后，可以看到很多黑木妖。你去那里打猎#r黑木妖#k，搜集#b叶子#k。"/>
+    <string name="2" value="希望吃了补药之后，雪姬小姐能快点好起来……"/>
+    <string name="demandSummary" value="#i4000005:# #t4000005:# #c4000005# / 10&#13;&#10;"/>
+    <string name="rewardSummary" value="经验值330\n可以执行“第五项任务 - 捏造”任务\n"/>
+  </imgdir>
   <imgdir name="2400">
     <string name="0" value="转职成战士后，寻找可以让自己变得更强的修炼场。"/>
     <string name="1" value="转职成战士后，在勇士部落沿着箭头，寻找可以让自己变得更强的修炼场。20级以上无法执行。"/>
@@ -20263,6 +20651,98 @@
     <string name="name" value="별별 페스티발"/>
     <string name="summary" value="5분 동안 카산드라의 왕별을 잘 간직하자.\r\n#b(로그아웃을 하면 왕별이 사라져 버리니 주의해야한다.)"/>
   </imgdir>
+  <imgdir name="10610">
+    <string name="name" value="暗影双刀达到20级！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="暗影双刀达到20级！"/>
+    <string name="1" value="暗影双刀达到20级！"/>
+    <string name="2" value="暗影双刀达到了20级！获得了1个猫头鹰图标。找冒险岛运营员确认领取猫头鹰图标，竞标礼物吧。"/>
+  </imgdir>
+  <imgdir name="10611">
+    <string name="name" value="暗影双刀达到30级！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="暗影双刀达到30级！"/>
+    <string name="1" value="暗影双刀达到30级！"/>
+    <string name="2" value="暗影双刀达到了30级！获得了1个猫头鹰图标。找冒险岛运营员确认领取猫头鹰图标，竞标礼物吧。"/>
+  </imgdir>
+  <imgdir name="10612">
+    <string name="name" value="暗影双刀达到40级！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="暗影双刀达到40级！"/>
+    <string name="1" value="暗影双刀达到40级！"/>
+    <string name="2" value="暗影双刀达到了40级！获得了1个猫头鹰图标。找冒险岛运营员确认领取猫头鹰图标，竞标礼物吧。"/>
+  </imgdir>
+  <imgdir name="10613">
+    <string name="name" value="暗影双刀达到50级！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="暗影双刀达到50级！"/>
+    <string name="1" value="暗影双刀达到50级！"/>
+    <string name="2" value="暗影双刀达到了50级！获得了1个猫头鹰图标。找冒险岛运营员确认领取猫头鹰图标，竞标礼物吧。"/>
+  </imgdir>
+  <imgdir name="10614">
+    <string name="name" value="暗影双刀达到60级！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="暗影双刀达到60级！"/>
+    <string name="1" value="暗影双刀达到60级！"/>
+    <string name="2" value="暗影双刀达到了60级！获得了1个猫头鹰图标。找冒险岛运营员确认领取猫头鹰图标，竞标礼物吧。"/>
+  </imgdir>
+  <imgdir name="10615">
+    <string name="name" value="暗影双刀达到70级！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="暗影双刀达到70级！"/>
+    <string name="1" value="暗影双刀达到70级！"/>
+    <string name="2" value="暗影双刀达到了70级！获得了1个猫头鹰图标。找冒险岛运营员确认领取猫头鹰图标，竞标礼物吧。"/>
+  </imgdir>
+  <imgdir name="10616">
+    <string name="name" value="暗影双刀达到80级！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="暗影双刀达到80级！"/>
+    <string name="1" value="暗影双刀达到80级！"/>
+    <string name="2" value="暗影双刀达到了80级！获得了1个猫头鹰图标。找冒险岛运营员确认领取猫头鹰图标，竞标礼物吧。"/>
+  </imgdir>
+  <imgdir name="10617">
+    <string name="name" value="暗影双刀达到90级！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="暗影双刀达到90级！"/>
+    <string name="1" value="暗影双刀达到90级！"/>
+    <string name="2" value="暗影双刀达到了90级！获得了1个猫头鹰图标。找冒险岛运营员确认领取猫头鹰图标，竞标礼物吧。"/>
+  </imgdir>
+  <imgdir name="10618">
+    <string name="name" value="暗影双刀达到100级！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="暗影双刀达到100级！"/>
+    <string name="1" value="暗影双刀达到100级！"/>
+    <string name="2" value="暗影双刀达到了100级！获得了1个猫头鹰图标。找冒险岛运营员确认领取猫头鹰图标，竞标礼物吧。"/>
+  </imgdir>
+  <imgdir name="10619">
+    <string name="name" value="暗影双刀-每日2倍增益！！"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <int name="autoComplete" value="1"/>
+    <string name="0" value="暗影双刀发布活动！每天获得自己想要的2倍增益！"/>
+    <string name="1" value="暗影双刀发布活动！每天可以获得自己想要的2倍增益。\r\n#b活动时间&gt;\n2010年8月11日 ~ 2010年9月15日"/>
+    <string name="2" value="暗影双刀发布活动！每天可以获得自己想要的2倍增益。\r\n#b活动时间&gt;\n2010年8月11日 ~ 2010年9月15日"/>
+    <string name="demandSummary" value="#i3994193:# #t3994193:# #c3994193# / 1&#13;&#10;"/>
+    <string name="rewardSummary" value="#Wselect#\r\n#i2022694:# #t2022694:# 1个\r\n#i2450018:# #t2450018:#1个\r\n"/>
+  </imgdir>
+  <imgdir name="10620">
+    <string name="name" value="暗影双刀的一级秘密"/>
+    <int name="area" value="50"/>
+    <int name="autoStart" value="1"/>
+    <string name="0" value="卡珊德拉说正在搜集有关新出现的暗影双刀的情报。"/>
+    <string name="1" value="卡珊德拉说正在搜集神秘团体飞花团和暗影双刀的情报，让我帮她去回收情报员们藏在怪物身上的#b一级秘密#k。情报员……卡珊德拉的影响力真是超乎想象……从怪物身上搜集#b20个一级秘密，然后交给卡珊德拉吧。#k\r\n#b每30分钟可以执行一次"/>
+    <string name="2" value="卡珊德拉说正在搜集神秘团体飞花团和暗影双刀的情报，让我帮她去回收情报员们藏在怪物身上的#b一级秘密#k。情报员……卡珊德拉的影响力真是超乎想象……从怪物身上搜集到了20个一级秘密，交给了卡珊德拉，并得到了丰厚的酬劳。\r\n#b每30分钟可以执行一次"/>
+    <string name="demandSummary" value="#i4032630:# #t4032630:# #c4032630# / 20&#13;&#10;"/>
+  </imgdir>
   <imgdir name="19000">
     <string name="2" value="Due to your impressive performance and results in the event, you have received the #b&lt;Honorable Mesoranger&gt;#k title from the Maple Admin."/>
     <int name="area" value="51"/>
@@ -24878,220 +25358,5 @@
     <string name="2" value="安抚沼地精灵的怒火，并获得代表允许与鳄鱼同行的骑宠技能与马鞍1个"/>
     <int name="area" value="50"/>
     <string name="name" value="安抚沼地精灵 "/>
-  </imgdir>
-  <imgdir name="2367">
-    <string name="name" value="第七项任务 - 目击者"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <int name="autoStart" value="1"/>
-    <string name="showEffect" value="0"/>
-    <string name="0" value="从飞花院的西瓦那里收到了紧急联络。到底是什么事呢？"/>
-    <string name="1" value="暗影双刀的传说#b西瓦#k交给了我第7项任务。任务的内容是寻找先代黑暗领主失踪时的目击者。因为事情已经过去很久，所以寻找目击者好像会非常困难……应该去问谁呢？先去问问上次和我提到过先代黑暗领主的权达开吧。"/>
-    <string name="2" value="暗影双刀的传说#b西瓦#k交给了我第7项任务。任务的内容是寻找先代黑暗领主失踪时的目击者。因为事情已经过去很久，所以寻找目击者好像会非常困难。得知先代黑暗领主和崔斯坦是莫逆之交。去见见当时的目击者麦吉，问问到底看到了什么。"/>
-    <string name="demandSummary" value="#b“拿着钥匙的目击者”#k完成"/>
-    <string name="rewardSummary" value="经验值2,100\n可以执行“暗影双刀 - 达克鲁的日记”任务\n"/>
-  </imgdir>
-  <imgdir name="2362">
-    <string name="name" value="拜见雪姬小姐"/>
-    <string name="parent" value="访问飞花院"/>
-    <int name="order" value="3"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <string name="1" value="飞花院上层的延友告诉了我雪姬和现在的达克鲁“阵”，以及先代黑暗领主的故事。他说希望我能帮助雪姬，并让我去见见她。到雪姬的房间里去吧。\r\n#i3800009#"/>
-    <string name="2" value="飞花院上层的延友告诉了我雪姬和现在的达克鲁“阵”，以及先代黑暗领主的故事，并让我帮助雪姬。\r\n听完延友的话之后，进入雪姬的房间去拜见雪姬。雪姬看起来是一个具有奇妙魅力的女人……"/>
-  </imgdir>
-  <imgdir name="2365">
-    <string name="name" value="秀丽的初级修炼1"/>
-    <int name="area" value="30"/>
-    <string name="0" value="去见见猫头鹰秀丽吧。"/>
-    <string name="1" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场1]，[影子刀客]，[50个]"/>
-    <string name="2" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场1]，[影子刀客]，[50个]\r\n\r\n#k#n去修炼场1消灭了50个影子刀客，然后回到了秀丽那里。"/>
-    <string name="demandSummary" value="#o9001015# #a23651#
-"/>
-    <string name="rewardSummary" value="经验值700\n可以执行“秀丽的初级修炼2”任务\n"/>
-  </imgdir>
-  <imgdir name="2379">
-    <string name="name" value="第六项任务 - 清除痕迹3"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <int name="autoStart" value="1"/>
-    <string name="showEffect" value="0"/>
-    <string name="0" value="为了暗影双刀，必须按照红雅的指示行动。"/>
-    <string name="1" value="清除痕迹第3步……\r\n消灭#b蝙蝠#k，回收#b#t4032623:##k，然后交给红雅。"/>
-    <string name="2" value="消灭蝙蝠，回收了另一个证据。为了暗影双刀……"/>
-    <string name="summary" value="消灭废都地铁环乘区等地的蝙蝠，回收#b#t4032623##k"/>
-    <string name="demandSummary" value="#i4032623:# #t4032623:# #c4032623# / 5
-"/>
-    <string name="rewardSummary" value="经验值480\n可以执行“第六项任务 - 清除痕迹4”任务\n"/>
-  </imgdir>
-  <imgdir name="2352">
-    <string name="name" value="第二项任务 - 信任"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <int name="autoStart" value="1"/>
-    <string name="showEffect" value="0"/>
-    <string name="0" value="红雅发来了消息，说有新的任务。去废都见见红雅吧。"/>
-    <string name="1" value="红雅说上次转职的时候达克鲁没有把所有的技能教给我，看来是被他觉察到了什么奇怪的地方，雪姬小姐对此很不满意。\r\n因此第二项任务是#e#b“完美的伪装”#k#n。为了获得达克鲁的信任，去帮助达克鲁解决他的苦恼吧。"/>
-    <string name="2" value="红雅说上次转职的时候达克鲁没有把所有的技能教给我，看来是被他觉察到了什么奇怪的地方，雪姬小姐对此很不满意。\r\n因此第二项任务是#e#b“完美的伪装”#k#n。为了获得达克鲁的信任，帮他解决了一件头疼的事情，好像获得了他的信任。"/>
-    <string name="demandSummary" value="#b达克鲁的小小烦恼1 #k完成#b\n达克鲁的小小烦恼2#k完成"/>
-    <string name="rewardSummary" value="经验值300\n可以执行“第三项任务 - 调查”任务\n"/>
-  </imgdir>
-  <imgdir name="2377">
-    <string name="name" value="达克鲁的小小烦恼2"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <string name="0" value="听说达克鲁还有一个小小的烦恼……"/>
-    <string name="1" value="为了获得达克鲁的信任……接受达克鲁消灭#b木妖#k的委托吧。"/>
-    <string name="2" value="解决了达克鲁的烦恼，好像获得了他的信任。"/>
-    <string name="summary" value="通过#b坠落危险区#k的NPC#b炎海#k进入飞侠修炼场，消灭木妖。"/>
-    <string name="demandSummary" value="#o130100# #a23771#
-"/>
-    <string name="rewardSummary" value="经验值200"/>
-  </imgdir>
-  <imgdir name="2370">
-    <string name="name" value="秀丽的中级修炼"/>
-    <int name="area" value="30"/>
-    <string name="0" value="既然刚完成转职，应该去见见训练教官秀丽。"/>
-    <string name="1" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场3]，[影子双刀]，[70个]"/>
-    <string name="2" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场3]，[影子双刀]，[70个]\r\n\r\n#k#n去修炼场3消灭了70个影子双刀，然后回到了秀丽那里。"/>
-    <string name="demandSummary" value="#o9001017# #a23701#
-"/>
-    <string name="rewardSummary" value="经验值2,200"/>
-  </imgdir>
-  <imgdir name="2378">
-    <string name="name" value="第六项任务 - 清除痕迹2"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <int name="autoStart" value="1"/>
-    <string name="showEffect" value="0"/>
-    <string name="0" value="为了暗影双刀，必须按照红雅的指示行动。"/>
-    <string name="1" value="为了彻底地消灭证据，执行#b红雅#k的计划吧。\r\n消灭蓝水灵，回收5个#b#t4032621:##k。"/>
-    <string name="2" value="为了消灭证据，把#b#t4032621:##k交给了红雅。下一个任务又是什么呢……"/>
-    <string name="summary" value="去#b魔法森林大木林#k等地，消灭蓝水灵，回收#b#t4032621:##k"/>
-    <string name="demandSummary" value="#i4032621:# #t4032621:# #c4032621# / 5
-"/>
-    <string name="rewardSummary" value="经验值480\n可以执行“第六项任务 - 清除痕迹3”任务\n"/>
-  </imgdir>
-  <imgdir name="2374">
-    <string name="name" value="艾瑞克的密信"/>
-    <string name="parent" value="第八项任务 - 拜见"/>
-    <int name="order" value="3"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <string name="1" value="艾瑞克说他认可了暗影双刀，并写了一封密信，让我交给雪姬。不知道密信的内容是什么，这样就认可我们了吗？让我达到55级之后再去见雪姬，是什么意思呢？"/>
-    <string name="2" value="把艾瑞克的密信交给了雪姬。雪姬说我们终于成功地获得了认可，今后就能堂堂正正地出现在别人面前了。现在获得了艾瑞克的认可，达到70级、120级之后，就能和其他飞侠一样转职了。"/>
-    <string name="demandSummary" value="#i4032619:# #t4032619:# #c4032619# / 1
-"/>
-    <string name="rewardSummary" value="经验值40,000\r\n"/>
-  </imgdir>
-  <imgdir name="2372">
-    <string name="name" value="第八项任务 - 拜见"/>
-    <string name="parent" value="第八项任务 - 拜见"/>
-    <int name="order" value="1"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <int name="autoStart" value="1"/>
-    <string name="showEffect" value="0"/>
-    <string name="0" value="雪姬说有事要找我……"/>
-    <string name="1" value="好不容易摆脱了冲击，打起精神的雪姬说现在到了确定暗影双刀的未来之路的时候了。她说在黑暗中长大的暗影双刀必须获得冰峰雪域的飞侠长老#b艾瑞克#k的认可，成为被所有人认可的人。她让我作为她的使者，去拜见冰峰雪域的艾瑞克，寻找暗影双刀可以获得正式认可的道路……"/>
-    <string name="2" value="好不容易摆脱了冲击，打起精神的雪姬说现在到了确定暗影双刀的未来之路的时候了。她说在黑暗中长大的暗影双刀必须获得冰峰雪域的飞侠长老#b艾瑞克#k的认可，成为被所有人认可的人。她让我作为她的使者，去拜见冰峰雪域的艾瑞克，寻找暗影双刀可以获得正式认可的道路……让暗影双刀得到艾瑞克的认可的方法到底是什么呢？"/>
-    <string name="rewardSummary" value="经验值14,000\n可以执行“艾瑞克的考验”任务\n"/>
-  </imgdir>
-  <imgdir name="2364">
-    <string name="name" value="猫头鹰秀丽"/>
-    <int name="area" value="30"/>
-    <string name="0" value="雪姬说我刚刚转职，她有一个提议。"/>
-    <string name="1" value="雪姬说我刚刚转职，愿不愿意磨练一下自己的技能。修炼一下，试验一下刚学会的新技能，好像不是什么坏事。于是接受了提议，她让我去找飞花院地下的猫头鹰秀丽。她说它虽然不会说话，但可以通过单词卡片和人沟通，在暗影双刀的训练方面很有一套。让猫头鹰训练人？"/>
-    <string name="2" value="雪姬说我刚刚转职，愿不愿意磨练一下自己的技能。修炼一下，试验一下刚学会的新技能，好像不是什么坏事。于是接受了提议，她让我去找飞花院地下的猫头鹰秀丽。虽然不会说话，但可以通过单词卡片和人沟通的猫头鹰秀丽，第一印象好像没什么特别……"/>
-    <string name="demandSummary" value="和飞花院的猫头鹰#b秀丽#k对话"/>
-    <string name="rewardSummary" value="经验值700\n可以执行“秀丽的初级修炼1”任务\n"/>
-  </imgdir>
-  <imgdir name="2368">
-    <string name="name" value="拿着钥匙的目击者"/>
-    <int name="area" value="30"/>
-    <string name="0" value="权达开好像知道些什么，去见见他吧。"/>
-    <string name="1" value="向权达开询问了有关先代黑暗领主的事情。他说自己什么都不知道，但据说英雄崔斯坦和他是莫逆之交，让我去问很了解崔斯坦的#b勇士部落的麦吉#k。"/>
-    <string name="2" value="向权达开询问了有关先代黑暗领主的事情。他说自己什么都不知道，但据说英雄崔斯坦和他是莫逆之交，让我去问很了解崔斯坦的#b勇士部落的麦吉#k。麦吉好像非常惜字如金。他告诉了我他知道的有关先代黑暗领主的事情。"/>
-    <string name="demandSummary" value="和#b“麦吉”#k对话"/>
-    <string name="rewardSummary" value="经验值2,200"/>
-  </imgdir>
-  <imgdir name="2373">
-    <string name="name" value="艾瑞克的考验"/>
-    <string name="parent" value="第八项任务 - 拜见"/>
-    <int name="order" value="2"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <string name="1" value="艾瑞克答应如果能通过他的考试，就正式地认可暗影双刀。他的考试内容，是打猎雪原上的白色猎人#b白狼#k，然后把战利品交给他……"/>
-    <string name="2" value="艾瑞克答应如果能通过他的考试，就正式地认可暗影双刀。他的考试内容，是打猎雪原上的白色猎人#b白狼#k，然后把战利品交给他……打猎了白狼#b100头#k，将#b50个白狼之尾#k交给了艾瑞克，通过了考试。"/>
-    <string name="demandSummary" value="#i4000052:# #t4000052:# #c4000052# / 50
-#o5140000# #a23731#
-"/>
-    <string name="rewardSummary" value="经验值12,000\n可以执行“艾瑞克的密信”任务\n"/>
-  </imgdir>
-  <imgdir name="2366">
-    <string name="name" value="秀丽的初级修炼2"/>
-    <int name="area" value="30"/>
-    <string name="0" value="去见见猫头鹰秀丽。"/>
-    <string name="1" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场2]，[强壮影子刀客]，[60个]"/>
-    <string name="2" value="猫头鹰秀丽大叫了几声，叼出了三张单词卡片。\r\n\r\n#b#e[修炼场2]，[强壮影子刀客]，[60个]#k#n\r\n\r\n去修炼场2消灭了60个强壮影子刀客，然后回到了秀丽那里。"/>
-    <string name="demandSummary" value="#o9001016# #a23661#
-"/>
-    <string name="rewardSummary" value="经验值1,400"/>
-  </imgdir>
-  <imgdir name="2371">
-    <string name="name" value="延友的担忧"/>
-    <int name="area" value="30"/>
-    <string name="0" value="延友说他非常担心雪姬小姐，去见见延友吧。"/>
-    <string name="1" value="延友说雪姬小姐看了先代黑暗领主的日记之后，对所有事情都失去了欲望，因此他想送雪姬小姐一件礼物。搜集一支火野猪身上的郁金香，交给延友吧。"/>
-    <string name="2" value="延友说雪姬小姐看了先代黑暗领主的日记之后，对所有事情都失去了欲望，因此他想送雪姬小姐一件礼物。搜集了一支火野猪身上的郁金香，交给了延友。"/>
-    <string name="demandSummary" value="#i4032629:# #t4032629:# #c4032629# / 20
-"/>
-    <string name="rewardSummary" value="经验值2,500"/>
-  </imgdir>
-  <imgdir name="2363">
-    <string name="name" value="暗影双刀 - 觉醒的时刻"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <int name="autoStart" value="1"/>
-    <string name="showEffect" value="0"/>
-    <string name="0" value="飞花院的主人雪姬说时候到了。时候？"/>
-    <string name="1" value="飞花院的主人雪姬说时候终于到了，她想考验一下我，看看我是否已经准备好踏上暗影双刀之路。她说在飞花院上层的珠房里，击打并获得浑浊的玻璃珠之后，双击将其打碎，具有资格的人就可以得到慧眼……"/>
-    <string name="2" value="飞花院的主人雪姬说时候终于到了，她想考验一下我，看看我是否已经准备好踏上暗影双刀之路。她说在飞花院上层的珠房里，击打并获得浑浊的玻璃珠之后，双击将其打碎，具有资格的人就可以得到慧眼……获得慧眼之后，回到了雪姬那里。雪姬对我表示祝贺，说我终于觉醒成了暗影双刀。"/>
-    <string name="demandSummary" value="#i4032616:# #t4032616:# #c4032616# / 1
-"/>
-    <string name="rewardSummary" value="可以执行“猫头鹰秀丽”任务\n可以执行“第七项任务 - 目击者”任务\n"/>
-  </imgdir>
-  <imgdir name="2360">
-    <string name="name" value="西瓦的故事"/>
-    <string name="parent" value="访问飞花院"/>
-    <int name="order" value="1"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <int name="autoStart" value="1"/>
-    <string name="showEffect" value="0"/>
-    <string name="0" value="重新从消失的红雅那里收到了消息。时候终于到了吗？"/>
-    <string name="1" value="红雅说终于到了去飞花院的时候了，并告诉了我去飞花院的路。他让我到了飞花院之后，先去见见#b西瓦#k……"/>
-    <string name="2" value="红雅说终于到了去飞花院的时候了，并告诉了我去飞花院的路。他让我到了飞花院之后，先去见见#b西瓦#k……在飞花院1层见到了红雅所说的#b西瓦#k。"/>
-  </imgdir>
-  <imgdir name="2369">
-    <string name="name" value="暗影双刀 - 达克鲁的日记"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <int name="autoStart" value="1"/>
-    <string name="showEffect" value="0"/>
-    <string name="0" value="雪姬小姐直接和我联系，说有急事要找我。"/>
-    <string name="1" value="雪姬小姐说听了麦吉的话之后非常愤怒，连觉都睡不着。她决心和达克鲁开战，在正式开战之前，让我到达克鲁所在的酒吧的密室中，取回先代黑暗领主留下的遗物——一本日记。她说达克鲁也许设置了什么陷阱，但务必要把它拿回来……让我拿到日记并达到30级之后再去找她。"/>
-    <string name="2" value="雪姬小姐说听了麦吉的话之后非常愤怒，连觉都睡不着。她决心和达克鲁开战，在正式开战之前，让我到达克鲁所在的酒吧的秘密房间中，取回先代黑暗领主留下的遗物——一本日记。\r\n在废都酒吧的秘密房间里找到了先代黑暗领主的日记，但达克鲁的手下出现，向我发动攻击。好不容易消灭了他们，成功地偷到了日记。达到30级之后，拿着日记见到了雪姬小姐。她让我转职成了双刀客。"/>
-    <string name="demandSummary" value="#i4032617:# #t4032617:# #c4032617# / 1
-"/>
-  </imgdir>
-  <imgdir name="2361">
-    <string name="name" value="延友的故事"/>
-    <string name="parent" value="访问飞花院"/>
-    <int name="order" value="2"/>
-    <int name="area" value="10"/>
-    <string name="type" value="[必需]"/>
-    <string name="1" value="在飞花院，西瓦告诉了我暗影双刀的故事。说完之后，他让我去见见上层的#b延友#k，了解其他的情况。"/>
-    <string name="2" value="在飞花院，西瓦告诉了我暗影双刀的故事。说完之后，他让我去见见上层的#b延友#k，了解其他的情况。利用台阶到达了上层，见到了站在猫头鹰身上的#b延友#k。"/>
   </imgdir>
 </imgdir>

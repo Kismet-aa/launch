@@ -10222,6 +10222,1053 @@
     </imgdir>
     <imgdir name="1"/>
   </imgdir>
+  <imgdir name="2350">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057006"/>
+      <int name="lvmin" value="2"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="job">
+        <int name="0" value="0"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2351">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <int name="infoNumber" value="7635"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057006"/>
+      <int name="lvmin" value="9"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2350"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="0"/>
+        <int name="1" value="400"/>
+        <int name="2" value="410"/>
+        <int name="3" value="420"/>
+        <int name="4" value="430"/>
+        <int name="5" value="411"/>
+        <int name="6" value="421"/>
+        <int name="7" value="431"/>
+        <int name="8" value="412"/>
+        <int name="9" value="422"/>
+        <int name="10" value="432"/>
+        <int name="11" value="433"/>
+        <int name="12" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2352">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2353"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2377"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="10"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2351"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2353">
+    <imgdir name="1">
+      <int name="npc" value="1052001"/>
+      <imgdir name="mob">
+        <imgdir name="0">
+          <int name="id" value="120100"/>
+          <int name="count" value="10"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1052001"/>
+      <int name="lvmin" value="10"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2352"/>
+          <int name="state" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2354">
+    <imgdir name="1">
+      <int name="npc" value="1052103"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="12"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2352"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2355">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2356"/>
+          <int name="state" value="2"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="2357"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="14"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2383"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2356">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1002102"/>
+      <int name="lvmin" value="14"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2355"/>
+          <int name="state" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2357">
+    <imgdir name="1">
+      <int name="npc" value="1002102"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032620"/>
+          <int name="count" value="20"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="14"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2356"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2358">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <int name="infoNumber" value="2358"/>
+      <imgdir name="infoex">
+        <imgdir name="0">
+          <string name="value" value="211"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="16"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2386"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2359">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032622"/>
+          <int name="count" value="5"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="18"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2358"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2360">
+    <imgdir name="1">
+      <int name="npc" value="1057000"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="19"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2380"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2361">
+    <imgdir name="1">
+      <int name="npc" value="1057002"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057000"/>
+      <int name="lvmin" value="19"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2360"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2362">
+    <imgdir name="1">
+      <int name="npc" value="1056000"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057002"/>
+      <int name="lvmin" value="19"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2361"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2363">
+    <imgdir name="1">
+      <int name="npc" value="1056000"/>
+      <string name="endscript" value="q2363e"/>
+      <int name="lvmin" value="20"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032616"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1056000"/>
+      <int name="lvmin" value="19"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2362"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2364">
+    <imgdir name="1">
+      <int name="npc" value="1057003"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1056000"/>
+      <int name="lvmin" value="20"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2363"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2365">
+    <imgdir name="1">
+      <int name="npc" value="1057003"/>
+      <imgdir name="mob">
+        <imgdir name="0">
+          <int name="id" value="9001015"/>
+          <int name="count" value="50"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057003"/>
+      <int name="lvmin" value="20"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2364"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+        <int name="12" value="2100"/>
+        <int name="13" value="2110"/>
+        <int name="14" value="2111"/>
+        <int name="15" value="2112"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2366">
+    <imgdir name="1">
+      <int name="npc" value="1057003"/>
+      <imgdir name="mob">
+        <imgdir name="0">
+          <int name="id" value="9001016"/>
+          <int name="count" value="60"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057003"/>
+      <int name="lvmin" value="25"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2365"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2367">
+    <imgdir name="1">
+      <int name="npc" value="1056000"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2368"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057000"/>
+      <int name="lvmin" value="28"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2363"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2368">
+    <imgdir name="1">
+      <int name="npc" value="1022002"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9000008"/>
+      <int name="lvmin" value="28"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2367"/>
+          <int name="state" value="1"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2369">
+    <imgdir name="1">
+      <int name="npc" value="1056000"/>
+      <string name="endscript" value="q2369e"/>
+      <int name="lvmin" value="30"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032617"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1056000"/>
+      <int name="lvmin" value="29"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2367"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2370">
+    <imgdir name="1">
+      <int name="npc" value="1057003"/>
+      <imgdir name="mob">
+        <imgdir name="0">
+          <int name="id" value="9001017"/>
+          <int name="count" value="70"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057003"/>
+      <int name="lvmin" value="30"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2369"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2371">
+    <imgdir name="1">
+      <int name="npc" value="1057002"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032629"/>
+          <int name="count" value="20"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057002"/>
+      <int name="lvmin" value="30"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2369"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2372">
+    <imgdir name="1">
+      <int name="npc" value="2020011"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1056000"/>
+      <int name="lvmin" value="54"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2369"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2373">
+    <imgdir name="1">
+      <int name="npc" value="2020011"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000052"/>
+          <int name="count" value="50"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="mob">
+        <imgdir name="0">
+          <int name="id" value="5140000"/>
+          <int name="count" value="100"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="2020011"/>
+      <int name="lvmin" value="54"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2372"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2374">
+    <imgdir name="1">
+      <int name="npc" value="1056000"/>
+      <string name="endscript" value="q2374e"/>
+      <int name="lvmin" value="55"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032619"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="2020011"/>
+      <int name="lvmin" value="54"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2373"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032619"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2377">
+    <imgdir name="1">
+      <int name="npc" value="1052001"/>
+      <imgdir name="mob">
+        <imgdir name="0">
+          <int name="id" value="130100"/>
+          <int name="count" value="10"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1052001"/>
+      <int name="lvmin" value="10"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2353"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2378">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032621"/>
+          <int name="count" value="5"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="18"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2359"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2379">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032623"/>
+          <int name="count" value="5"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="18"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2378"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2380">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032624"/>
+          <int name="count" value="5"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="18"/>
+      <int name="subJobFlags" value="2"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2379"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2381">
+    <imgdir name="1">
+      <int name="npc" value="1052002"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1052103"/>
+      <int name="lvmin" value="12"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2354"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2382">
+    <imgdir name="1">
+      <int name="npc" value="9000008"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1052002"/>
+      <int name="lvmin" value="12"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2381"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2383">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9000008"/>
+      <int name="lvmin" value="12"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2382"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2384">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <imgdir name="mob">
+        <imgdir name="0">
+          <int name="id" value="4230102"/>
+          <int name="count" value="10"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="14"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2355"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2385">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000006"/>
+          <int name="count" value="10"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="16"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2384"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2386">
+    <imgdir name="1">
+      <int name="npc" value="1057001"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4000005"/>
+          <int name="count" value="10"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="1057001"/>
+      <int name="lvmin" value="16"/>
+      <int name="subJobFlags" value="2"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="2385"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
   <imgdir name="2400">
     <imgdir name="0">
       <imgdir name="job">
@@ -64967,6 +66014,330 @@
     </imgdir>
     <imgdir name="1"/>
   </imgdir>
+  <imgdir name="10610">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <string name="startscript" value="q10610s"/>
+      <int name="lvmin" value="20"/>
+      <int name="lvmax" value="29"/>
+      <int name="subJobFlags" value="2"/>
+      <string name="end" value="201009010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10611">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <string name="startscript" value="q10611s"/>
+      <int name="lvmin" value="30"/>
+      <int name="subJobFlags" value="2"/>
+      <string name="end" value="201009010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="10610"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10612">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <string name="startscript" value="q10612s"/>
+      <int name="lvmin" value="40"/>
+      <int name="subJobFlags" value="2"/>
+      <string name="end" value="201009010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10613">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <string name="startscript" value="q10613s"/>
+      <int name="lvmin" value="50"/>
+      <int name="subJobFlags" value="2"/>
+      <string name="end" value="201009010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="10612"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10614">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <string name="startscript" value="q10614s"/>
+      <int name="lvmin" value="60"/>
+      <int name="subJobFlags" value="2"/>
+      <string name="end" value="201009010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="10613"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10615">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <string name="startscript" value="q10615s"/>
+      <int name="lvmin" value="70"/>
+      <int name="subJobFlags" value="2"/>
+      <string name="end" value="201009010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="10614"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10616">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <string name="startscript" value="q10616s"/>
+      <int name="lvmin" value="80"/>
+      <int name="subJobFlags" value="2"/>
+      <string name="end" value="201009010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="10615"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10617">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <string name="startscript" value="q10617s"/>
+      <int name="lvmin" value="90"/>
+      <int name="subJobFlags" value="2"/>
+      <string name="end" value="201009010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="10616"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10618">
+    <imgdir name="1">
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <string name="startscript" value="q10618s"/>
+      <int name="lvmin" value="100"/>
+      <int name="subJobFlags" value="2"/>
+      <string name="end" value="201009010000"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="quest">
+        <imgdir name="0">
+          <int name="id" value="10617"/>
+          <int name="state" value="2"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="job">
+        <int name="0" value="400"/>
+        <int name="1" value="410"/>
+        <int name="2" value="420"/>
+        <int name="3" value="430"/>
+        <int name="4" value="411"/>
+        <int name="5" value="421"/>
+        <int name="6" value="431"/>
+        <int name="7" value="412"/>
+        <int name="8" value="422"/>
+        <int name="9" value="432"/>
+        <int name="10" value="433"/>
+        <int name="11" value="434"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10619">
+    <imgdir name="1">
+      <int name="npc" value="9010000"/>
+      <string name="endscript" value="q10619e"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="3994193"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010000"/>
+      <int name="lvmin" value="13"/>
+      <string name="start" value="201002190000"/>
+      <string name="end" value="201008180000"/>
+      <int name="dayByDay" value="1"/>
+      <int name="normalAutoStart" value="1"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="3994192"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="id" value="3994193"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10620">
+    <imgdir name="1">
+      <int name="npc" value="9010010"/>
+      <string name="endscript" value="q10620e"/>
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032630"/>
+          <int name="count" value="20"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="0">
+      <int name="npc" value="9010010"/>
+      <int name="lvmin" value="13"/>
+      <string name="end" value="201008180000"/>
+      <int name="interval" value="30"/>
+      <int name="normalAutoStart" value="1"/>
+    </imgdir>
+  </imgdir>
   <imgdir name="19000">
     <imgdir name="0">
       <imgdir name="item">
@@ -82510,659 +83881,6 @@
         </imgdir>
       </imgdir>
       <int name="npc" value="9330091"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2364">
-    <imgdir name="1">
-      <int name="npc" value="1057003"/>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1056000"/>
-      <int name="lvmin" value="20"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2363"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2352">
-    <imgdir name="1">
-      <int name="npc" value="1057001"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2353"/>
-          <int name="state" value="2"/>
-        </imgdir>
-        <imgdir name="1">
-          <int name="id" value="2377"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057001"/>
-      <int name="lvmin" value="10"/>
-      <int name="subJobFlags" value="2"/>
-      <int name="normalAutoStart" value="1"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2351"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2362">
-    <imgdir name="1">
-      <int name="npc" value="1056000"/>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057002"/>
-      <int name="lvmin" value="19"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2361"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2373">
-    <imgdir name="1">
-      <int name="npc" value="2020011"/>
-      <imgdir name="item">
-        <imgdir name="0">
-          <int name="id" value="4000052"/>
-          <int name="count" value="50"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="mob">
-        <imgdir name="0">
-          <int name="id" value="5140000"/>
-          <int name="count" value="100"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="2020011"/>
-      <int name="lvmin" value="54"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2372"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2367">
-    <imgdir name="1">
-      <int name="npc" value="1056000"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2368"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057000"/>
-      <int name="lvmin" value="28"/>
-      <int name="subJobFlags" value="2"/>
-      <int name="normalAutoStart" value="1"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2363"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2361">
-    <imgdir name="1">
-      <int name="npc" value="1057002"/>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057000"/>
-      <int name="lvmin" value="19"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2360"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2365">
-    <imgdir name="1">
-      <int name="npc" value="1057003"/>
-      <imgdir name="mob">
-        <imgdir name="0">
-          <int name="id" value="9001015"/>
-          <int name="count" value="50"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057003"/>
-      <int name="lvmin" value="20"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2364"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-        <int name="12" value="2100"/>
-        <int name="13" value="2110"/>
-        <int name="14" value="2111"/>
-        <int name="15" value="2112"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2368">
-    <imgdir name="1">
-      <int name="npc" value="1022002"/>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="9000008"/>
-      <int name="lvmin" value="28"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2367"/>
-          <int name="state" value="1"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2371">
-    <imgdir name="1">
-      <int name="npc" value="1057002"/>
-      <imgdir name="item">
-        <imgdir name="0">
-          <int name="id" value="4032629"/>
-          <int name="count" value="20"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057002"/>
-      <int name="lvmin" value="30"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2369"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2377">
-    <imgdir name="1">
-      <int name="npc" value="1052001"/>
-      <imgdir name="mob">
-        <imgdir name="0">
-          <int name="id" value="130100"/>
-          <int name="count" value="10"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1052001"/>
-      <int name="lvmin" value="10"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2353"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2378">
-    <imgdir name="1">
-      <int name="npc" value="1057001"/>
-      <imgdir name="item">
-        <imgdir name="0">
-          <int name="id" value="4032621"/>
-          <int name="count" value="5"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057001"/>
-      <int name="lvmin" value="18"/>
-      <int name="subJobFlags" value="2"/>
-      <int name="normalAutoStart" value="1"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2359"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2370">
-    <imgdir name="1">
-      <int name="npc" value="1057003"/>
-      <imgdir name="mob">
-        <imgdir name="0">
-          <int name="id" value="9001017"/>
-          <int name="count" value="70"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057003"/>
-      <int name="lvmin" value="30"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2369"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2360">
-    <imgdir name="1">
-      <int name="npc" value="1057000"/>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057001"/>
-      <int name="lvmin" value="19"/>
-      <int name="subJobFlags" value="2"/>
-      <int name="normalAutoStart" value="1"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2380"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2379">
-    <imgdir name="1">
-      <int name="npc" value="1057001"/>
-      <imgdir name="item">
-        <imgdir name="0">
-          <int name="id" value="4032623"/>
-          <int name="count" value="5"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057001"/>
-      <int name="lvmin" value="18"/>
-      <int name="subJobFlags" value="2"/>
-      <int name="normalAutoStart" value="1"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2378"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2369">
-    <imgdir name="1">
-      <int name="npc" value="1056000"/>
-      <string name="endscript" value="q2369e"/>
-      <int name="lvmin" value="30"/>
-      <imgdir name="item">
-        <imgdir name="0">
-          <int name="id" value="4032617"/>
-          <int name="count" value="1"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1056000"/>
-      <int name="lvmin" value="29"/>
-      <int name="subJobFlags" value="2"/>
-      <int name="normalAutoStart" value="1"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2367"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2374">
-    <imgdir name="1">
-      <int name="npc" value="1056000"/>
-      <string name="endscript" value="q2374e"/>
-      <int name="lvmin" value="55"/>
-      <imgdir name="item">
-        <imgdir name="0">
-          <int name="id" value="4032619"/>
-          <int name="count" value="1"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="2020011"/>
-      <int name="lvmin" value="54"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2373"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="item">
-        <imgdir name="0">
-          <int name="id" value="4032619"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2372">
-    <imgdir name="1">
-      <int name="npc" value="2020011"/>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1056000"/>
-      <int name="lvmin" value="54"/>
-      <int name="subJobFlags" value="2"/>
-      <int name="normalAutoStart" value="1"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2369"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2363">
-    <imgdir name="1">
-      <int name="npc" value="1056000"/>
-      <string name="endscript" value="q2363e"/>
-      <int name="lvmin" value="20"/>
-      <imgdir name="item">
-        <imgdir name="0">
-          <int name="id" value="4032616"/>
-          <int name="count" value="1"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1056000"/>
-      <int name="lvmin" value="19"/>
-      <int name="subJobFlags" value="2"/>
-      <int name="normalAutoStart" value="1"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2362"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2366">
-    <imgdir name="1">
-      <int name="npc" value="1057003"/>
-      <imgdir name="mob">
-        <imgdir name="0">
-          <int name="id" value="9001016"/>
-          <int name="count" value="60"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="0">
-      <int name="npc" value="1057003"/>
-      <int name="lvmin" value="25"/>
-      <int name="subJobFlags" value="2"/>
-      <imgdir name="quest">
-        <imgdir name="0">
-          <int name="id" value="2365"/>
-          <int name="state" value="2"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="job">
-        <int name="0" value="400"/>
-        <int name="1" value="410"/>
-        <int name="2" value="420"/>
-        <int name="3" value="430"/>
-        <int name="4" value="411"/>
-        <int name="5" value="421"/>
-        <int name="6" value="431"/>
-        <int name="7" value="412"/>
-        <int name="8" value="422"/>
-        <int name="9" value="432"/>
-        <int name="10" value="433"/>
-        <int name="11" value="434"/>
-      </imgdir>
     </imgdir>
   </imgdir>
 </imgdir>

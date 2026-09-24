@@ -4,6 +4,12 @@
         <string name="name" value="休闲椅"/>
         <string name="desc" value="坐在休闲椅上，每10秒可恢复HP\n50。"/>
     </imgdir>
+    <imgdir name="3800014">
+        <string name="name" value="废都酒吧"/>
+    </imgdir>
+    <imgdir name="3800015">
+        <string name="name" value="地铁售票处"/>
+    </imgdir>
     <imgdir name="3010001">
         <string name="name" value="蓝色木椅"/>
         <string name="desc" value="只有在明珠港制作贩卖的蓝色木\n椅。\n每10秒可恢复HP35。"/>

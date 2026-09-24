@@ -10961,6 +10961,15 @@
       <string name="tn" value=""/>
       <string name="pn" value="tp"/>
     </imgdir>
+    <imgdir name="51">
+      <string name="pn" value="dual00"/>
+      <int name="pt" value="1"/>
+      <int name="x" value="1141"/>
+      <int name="y" value="156"/>
+      <int name="tm" value="103050000"/>
+      <string name="tn" value="out00"/>
+      <int name="horizontalImpact" value="0"/>
+    </imgdir>
   </imgdir>
   <imgdir name="reactor">
   </imgdir>
@@ -15470,7 +15479,7 @@
       <int name="rx1" value="-1340"/>
       <int name="f" value="0"/>
       <string name="type" value="n"/>
-      <int name="fh" value="96"/>
+      <int name="fh" value="100"/>
     </imgdir>
     <imgdir name="15">
       <string name="id" value="9250043"/>
@@ -15644,6 +15653,32 @@
       <int name="f" value="0"/>
       <string name="type" value="n"/>
       <int name="fh" value="360"/>
+    </imgdir>
+    <imgdir name="29">
+        <string name="type" value="n"/>
+        <string name="id" value="1057001"/>
+        <int name="x" value="1238"/>
+        <int name="y" value="156"/>
+        <int name="mobTime" value="0"/>
+        <int name="f" value="0"/>
+        <int name="hide" value="0"/>
+        <int name="fh" value="354"/>
+        <int name="cy" value="156"/>
+        <int name="rx0" value="1188"/>
+        <int name="rx1" value="1288"/>
+    </imgdir>
+    <imgdir name="30">
+      <string name="type" value="n"/>
+      <string name="id" value="9010000"/>
+      <int name="x" value="-1520"/>
+      <int name="y" value="156"/>
+      <int name="cy" value="156"/>
+      <int name="rx0" value="-1643"/>
+      <int name="rx1" value="-1543"/>
+      <int name="f" value="0"/>
+      <int name="hide" value="0"/>
+      <int name="fh" value="80"/>
+      <int name="mobTime" value="0"/>
     </imgdir>
   </imgdir>
 </imgdir>

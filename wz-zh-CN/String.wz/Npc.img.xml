@@ -780,6 +780,55 @@
         <string name="func" value="飞侠转职官"/>
         <string name="n0" value="想成为飞侠的到这里来。。。"/>
     </imgdir>
+    <imgdir name="1055002">
+        <string name="name" value="泰和"/>
+        <string name="func" value="杂货商"/>
+        <string name="n0" value="你从来没见过这么闪闪发光的药水吧？"/>
+        <string name="n1" value="买一瓶试试你就知道好用了！"/>
+    </imgdir>
+    <imgdir name="1056000">
+        <string name="name" value="雪姬"/>
+        <string name="func" value="双刀转职官"/>
+        <string name="n0" value="安静……今天我都快被吵死了。"/>
+        <string name="n1" value="我们一定得回去。回到属于我们的地方去……"/>
+        <string name="d0" value="别着急，先镇静一下再说。来找我有什么事？"/>
+        <string name="d1" value="我并不埋怨什么，我有的只是憎恨……总有一天……一定会……我们会回到属于我们的地方。"/>
+    </imgdir>
+    <imgdir name="1057000">
+        <string name="name" value="西瓦"/>
+        <string name="n0" value="眨眼睛-"/>
+        <string name="n1" value="需要我帮忙吗？"/>
+        <string name="d0" value="我很有信心，这很重要。尤其是对我们这种人而言。"/>
+        <string name="d1" value="我很有信心，这很重要。尤其是对我们这种人而言。"/>
+    </imgdir>
+    <imgdir name="1057001">
+        <string name="name" value="红雅"/>
+        <string name="n0" value="……咳咳……"/>
+        <string name="n1" value="你觉得影子里藏了什么东西？"/>
+        <string name="d0" value="哼……有什么事情吗？"/>
+        <string name="d1" value="好久不见了，新人朋友。"/>
+    </imgdir>
+    <imgdir name="1057002">
+        <string name="name" value="延友"/>
+        <string name="n0" value="雪姬姐姐……不，我是说很担心雪姬大人。"/>
+        <string name="n1" value="哈！我现在正在修炼。"/>
+        <string name="d0" value="集中精神！！哈！"/>
+        <string name="d1" value="最近雪姬姐姐……不，是雪姬大人常常睡不好觉，我很担心。"/>
+    </imgdir>
+    <imgdir name="1057003">
+        <string name="name" value="秀丽"/>
+        <string name="n0" value="咕噜?!"/>
+        <string name="n1" value="咕噜咕噜咕噜咕噜咕噜噜！！！"/>
+        <string name="d0" value="咕噜！！"/>
+        <string name="d1" value="咕噜噜？！咕！！"/>
+    </imgdir>
+    <imgdir name="1057006">
+        <string name="name" value="身份不明的寄信人"/>
+        <string name="n0" value="……咳咳……"/>
+        <string name="n1" value="你觉得影子里藏了什么东西？"/>
+        <string name="d0" value="哼……有什么事情吗？"/>
+        <string name="d1" value="好久不见了，新人朋友。"/>
+    </imgdir>
     <imgdir name="1052002">
         <string name="name" value="后街吉姆"/>
         <string name="func" value="道具制造者"/>

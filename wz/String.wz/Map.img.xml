@@ -2891,6 +2891,51 @@
       <string name="streetName" value="Snow Island"/>
       <string name="mapName" value="Palace of the Master"/>
     </imgdir>
+    <imgdir name="103050000">
+      <string name="streetName" value=" 金银岛 "/>
+      <string name="mapName" value=" 废都后街 "/>
+    </imgdir>
+    <imgdir name="103050100">
+      <string name="streetName" value=" 金银岛 "/>
+      <string name="mapName" value=" 飞花院上层 "/>
+    </imgdir>
+    <imgdir name="103050101">
+      <string name="streetName" value=" 金银岛 "/>
+      <string name="mapName" value=" 雪姬的房间 "/>
+    </imgdir>
+    <imgdir name="103050200">
+      <string name="streetName" value=" 金银岛 "/>
+      <string name="mapName" value=" 飞花院下层 "/>
+    </imgdir>
+    <imgdir name="103050300">
+      <string name="streetName" value=" 金银岛 "/>
+      <string name="mapName" value=" 飞花院地下 "/>
+    </imgdir>
+    <imgdir name="103050400">
+      <string name="streetName" value=" 金银岛 "/>
+      <string name="mapName" value=" 飞花院地下监狱 "/>
+    </imgdir>
+    <imgdir name="103050310">
+      <string name="streetName" value=" 金银岛"/>
+      <string name="mapName" value=" 修炼场1"/>
+    </imgdir>
+    <imgdir name="103050340">
+      <string name="streetName" value=" 金银岛"/>
+      <string name="mapName" value=" 修炼场2"/>
+    </imgdir>
+    <imgdir name="103050370">
+      <string name="streetName" value=" 金银岛"/>
+      <string name="mapName" value=" 修炼场3"/>
+    </imgdir>
+    <imgdir name="910350000">
+      <string name="streetName" value=" 隐藏地图 "/>
+      <string name="mapName" value=" 珠房 "/>
+    </imgdir>
+    <imgdir name="910350100">
+      <string name="streetName" value=" 隐藏地图 "/>
+      <string name="mapName" value=" 先代黑暗领主的房间 "/>
+    </imgdir>
+
   </imgdir>
   <imgdir name="ossyria">
     <imgdir name="200000000">

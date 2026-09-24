@@ -1293,6 +1293,15 @@
     <imgdir name="9001000">
         <string name="name" value="武术教练的分身"/>
     </imgdir>
+    <imgdir name="9001015">
+        <string name="name" value="影子刀客"/>
+    </imgdir>
+    <imgdir name="9001016">
+        <string name="name" value="强壮影子刀客"/>
+    </imgdir>
+    <imgdir name="9001017">
+        <string name="name" value="影子双刀"/>
+    </imgdir>
     <imgdir name="9001001">
         <string name="name" value="汉斯的分身"/>
     </imgdir>

@@ -4,6 +4,12 @@
     <string name="name" value="The Relaxer"/>
     <string name="desc" value="Catch your breath and relax by sitting on this chair to recover 50 HP every 10 seconds.\n#cCannot be traded or dropped.#"/>
   </imgdir>
+  <imgdir name="3800014">
+    <string name="name" value="废都酒吧"/>
+  </imgdir>
+  <imgdir name="3800015">
+    <string name="name" value="地铁售票处"/>
+  </imgdir>
   <imgdir name="3010001">
     <string name="name" value="Sky-blue Wooden Chair"/>
     <string name="desc" value="A specially-made sky-blue wooden chair that&apos;s only available in Lith Harbor. Recover 35 HP every 10 seconds."/>

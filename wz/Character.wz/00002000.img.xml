@@ -414,7 +414,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="300"/>
+      <int name="delay" value="500"/>
     </imgdir>
     <imgdir name="1">
       <canvas name="body" format="1" scale="0">
@@ -452,7 +452,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="300"/>
+      <int name="delay" value="500"/>
     </imgdir>
     <imgdir name="2">
       <canvas name="body" format="1" scale="0">
@@ -490,7 +490,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="300"/>
+      <int name="delay" value="500"/>
     </imgdir>
   </imgdir>
   <imgdir name="swingO1">
@@ -654,7 +654,7 @@
     </imgdir>
     <imgdir name="1">
       <canvas name="body" format="1" scale="0">
-        <vector name="origin" x="28" y="30"/>
+        <vector name="origin" x="29" y="30"/>
         <imgdir name="map">
           <vector name="neck" x="-31" y="-28"/>
           <vector name="navel" x="-24" y="-17"/>
@@ -718,7 +718,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="160"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="1">
       <canvas name="body" format="1" scale="0">
@@ -732,7 +732,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="0"/>
-      <int name="delay" value="80"/>
+      <int name="delay" value="100"/>
     </imgdir>
     <imgdir name="2">
       <canvas name="body" format="1" scale="0">
@@ -746,7 +746,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="80"/>
+      <int name="delay" value="100"/>
     </imgdir>
     <imgdir name="3">
       <canvas name="body" format="1" scale="0">
@@ -769,7 +769,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="240"/>
+      <int name="delay" value="300"/>
     </imgdir>
   </imgdir>
   <imgdir name="swingT1">
@@ -997,7 +997,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="0"/>
-      <int name="delay" value="160"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="1">
       <canvas name="body" format="1" scale="0">
@@ -1019,7 +1019,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="150"/>
     </imgdir>
     <imgdir name="2">
       <canvas name="body" format="1" scale="0">
@@ -1041,7 +1041,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="150"/>
     </imgdir>
     <imgdir name="3">
       <canvas name="body" format="1" scale="0">
@@ -1063,7 +1063,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="160"/>
+      <int name="delay" value="200"/>
     </imgdir>
   </imgdir>
   <imgdir name="swingP1">
@@ -1239,7 +1239,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="80"/>
+      <int name="delay" value="100"/>
     </imgdir>
     <imgdir name="1">
       <canvas name="body" format="1" scale="0">
@@ -1269,7 +1269,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="160"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="2">
       <canvas name="body" format="1" scale="0">
@@ -1299,7 +1299,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="160"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="3">
       <canvas name="body" format="1" scale="0">
@@ -1321,7 +1321,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="160"/>
+      <int name="delay" value="200"/>
     </imgdir>
   </imgdir>
   <imgdir name="stabO1">
@@ -1437,7 +1437,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="200"/>
+      <int name="delay" value="250"/>
     </imgdir>
     <imgdir name="1">
       <canvas name="body" format="1" scale="0">
@@ -1459,7 +1459,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="150"/>
     </imgdir>
     <imgdir name="2">
       <canvas name="body" format="1" scale="0">
@@ -1481,7 +1481,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="240"/>
+      <int name="delay" value="300"/>
     </imgdir>
   </imgdir>
   <imgdir name="stabT1">
@@ -1674,14 +1674,14 @@
       <uol name="arm" value="../../swingPF/0/arm"/>
       <uol name="hand" value="../../swingPF/0/hand"/>
       <short name="face" value="1"/>
-      <int name="delay" value="80"/>
+      <int name="delay" value="100"/>
     </imgdir>
     <imgdir name="1">
       <uol name="body" value="../../swingPF/1/body"/>
       <uol name="arm" value="../../swingPF/1/arm"/>
       <uol name="hand" value="../../swingPF/1/hand"/>
       <short name="face" value="1"/>
-      <int name="delay" value="160"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="2">
       <canvas name="body" format="1" scale="0">
@@ -1711,14 +1711,14 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="160"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="3">
       <uol name="body" value="../../stabT1/2/body"/>
       <uol name="arm" value="../../stabT1/2/arm"/>
       <uol name="hand" value="../../stabT1/2/hand"/>
       <short name="face" value="1"/>
-      <int name="delay" value="160"/>
+      <int name="delay" value="200"/>
     </imgdir>
   </imgdir>
   <imgdir name="shoot1">
@@ -1906,7 +1906,7 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="240"/>
+      <int name="delay" value="300"/>
     </imgdir>
     <imgdir name="1">
       <canvas name="body" format="1" scale="0">
@@ -1928,13 +1928,13 @@
         <string name="group" value="skin"/>
       </canvas>
       <short name="face" value="1"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="150"/>
     </imgdir>
     <imgdir name="2">
       <uol name="body" value="../1/body"/>
       <uol name="arm" value="../1/arm"/>
       <short name="face" value="1"/>
-      <int name="delay" value="200"/>
+      <int name="delay" value="250"/>
     </imgdir>
   </imgdir>
   <imgdir name="proneStab">
@@ -2169,6 +2169,48 @@
       <short name="face" value="1"/>
     </imgdir>
   </imgdir>
+  <imgdir name="sit2">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <vector name="move" x="0" y="-45"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="sit3">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <vector name="move" x="0" y="-12"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="sit4">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <vector name="move" x="0" y="-100"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="sit5">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <vector name="move" x="0" y="-200"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="sit6">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <vector name="move" x="0" y="-17"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="sit7">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <vector name="move" x="0" y="-24"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="sit8">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <vector name="move" x="0" y="-17"/>
+    </imgdir>
+  </imgdir>
   <imgdir name="ladder">
     <imgdir name="0">
       <canvas name="body" format="1" scale="0">
@@ -2304,6 +2346,23 @@
     <imgdir name="0">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
+      <int name="delay" value="-500"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-500"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="500"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="alert4">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
       <int name="delay" value="-300"/>
     </imgdir>
     <imgdir name="1">
@@ -2315,23 +2374,6 @@
       <string name="action" value="alert"/>
       <int name="frame" value="2"/>
       <int name="delay" value="300"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="alert4">
-    <imgdir name="0">
-      <string name="action" value="alert"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-200"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="alert"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="-200"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="alert"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="200"/>
     </imgdir>
   </imgdir>
   <imgdir name="alert5">
@@ -2368,11 +2410,50 @@
       <int name="delay" value="330"/>
     </imgdir>
   </imgdir>
+  <imgdir name="alert7">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="360"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="300"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="rain">
+    <imgdir name="0">
+      <string name="action" value="stand1"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="swingT1"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingT1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-390"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingT1"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="stand1"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
   <imgdir name="paralyze">
     <imgdir name="0">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-320"/>
+      <int name="delay" value="-400"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="alert"/>
@@ -2413,7 +2494,7 @@
     <imgdir name="0">
       <string name="action" value="shootF"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-400"/>
+      <int name="delay" value="-480"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="shootF"/>
@@ -2430,7 +2511,7 @@
     <imgdir name="0">
       <string name="action" value="shootF"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-600"/>
+      <int name="delay" value="-900"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="swingO3"/>
@@ -2509,6 +2590,18 @@
       <string name="action" value="alert"/>
       <int name="frame" value="2"/>
       <int name="delay" value="240"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="magic6">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-300"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="360"/>
     </imgdir>
   </imgdir>
   <imgdir name="burster1">
@@ -2718,56 +2811,56 @@
     <imgdir name="3">
       <string name="action" value="stabOF"/>
       <int name="frame" value="2"/>
-      <int name="delay" value="360"/>
+      <int name="delay" value="720"/>
     </imgdir>
     <imgdir name="4">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="60"/>
+      <int name="delay" value="360"/>
     </imgdir>
     <imgdir name="5">
       <string name="action" value="alert"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
+      <int name="delay" value="360"/>
     </imgdir>
     <imgdir name="6">
       <string name="action" value="alert"/>
       <int name="frame" value="2"/>
-      <int name="delay" value="60"/>
+      <int name="delay" value="180"/>
     </imgdir>
   </imgdir>
   <imgdir name="meteor">
     <imgdir name="0">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-900"/>
+      <int name="delay" value="-360"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="alert"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-900"/>
+      <int name="delay" value="-1800"/>
     </imgdir>
     <imgdir name="2">
       <string name="action" value="alert"/>
       <int name="frame" value="2"/>
-      <int name="delay" value="900"/>
+      <int name="delay" value="1320"/>
     </imgdir>
   </imgdir>
   <imgdir name="blizzard">
     <imgdir name="0">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-900"/>
+      <int name="delay" value="-360"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="alert"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-900"/>
+      <int name="delay" value="-1800"/>
     </imgdir>
     <imgdir name="2">
       <string name="action" value="alert"/>
       <int name="frame" value="2"/>
-      <int name="delay" value="900"/>
+      <int name="delay" value="1320"/>
     </imgdir>
   </imgdir>
   <imgdir name="genesis">
@@ -3329,74 +3422,74 @@
     <imgdir name="0">
       <string name="action" value="swingP2"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="6" y="-14"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="swingP2"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="1" y="-20"/>
     </imgdir>
     <imgdir name="2">
       <string name="action" value="swingOF"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="6" y="-19"/>
     </imgdir>
     <imgdir name="3">
       <string name="action" value="swingT2"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <int name="flip" value="1"/>
       <vector name="move" x="-7" y="-35"/>
     </imgdir>
     <imgdir name="4">
       <string name="action" value="swingTF"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="8" y="-34"/>
     </imgdir>
     <imgdir name="5">
       <string name="action" value="swingTF"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="8" y="-35"/>
     </imgdir>
     <imgdir name="6">
       <string name="action" value="swingTF"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="8" y="-34"/>
     </imgdir>
     <imgdir name="7">
       <string name="action" value="swingTF"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="8" y="-28"/>
     </imgdir>
     <imgdir name="8">
       <string name="action" value="swingOF"/>
       <int name="frame" value="3"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="43" y="0"/>
     </imgdir>
     <imgdir name="9">
       <string name="action" value="swingOF"/>
       <int name="frame" value="3"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="43" y="1"/>
     </imgdir>
     <imgdir name="10">
       <string name="action" value="swingOF"/>
       <int name="frame" value="3"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="43" y="2"/>
     </imgdir>
     <imgdir name="11">
       <string name="action" value="swingOF"/>
       <int name="frame" value="3"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
       <vector name="move" x="43" y="3"/>
     </imgdir>
   </imgdir>
@@ -4756,12 +4849,12 @@
     <imgdir name="0">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-1380"/>
+      <int name="delay" value="-870"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="alert"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="600"/>
+      <int name="delay" value="360"/>
     </imgdir>
   </imgdir>
   <imgdir name="demolition">
@@ -4804,12 +4897,12 @@
     <imgdir name="0">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-500"/>
+      <int name="delay" value="-600"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="alert"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="500"/>
+      <int name="delay" value="660"/>
     </imgdir>
   </imgdir>
   <imgdir name="vampire">
@@ -5586,7 +5679,7 @@
       <int name="delay" value="210"/>
     </imgdir>
   </imgdir>
-  <imgdir name="superMagicmissile">
+  <imgdir name="fireCircle">
     <imgdir name="0">
       <string name="action" value="walk1"/>
       <int name="frame" value="1"/>
@@ -5629,7 +5722,7 @@
       <int name="delay" value="90"/>
     </imgdir>
   </imgdir>
-  <imgdir name="dragonSpark">
+  <imgdir name="lightingBolt">
     <imgdir name="0">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
@@ -5679,48 +5772,48 @@
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-23" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-35" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="2">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-40" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="3">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-42" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="4">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-43" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="5">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-44" y="0"/>
-      <int name="delay" value="480"/>
+      <int name="delay" value="360"/>
     </imgdir>
     <imgdir name="6">
       <string name="action" value="stabO1"/>
       <int name="frame" value="0"/>
       <vector name="move" x="-10" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="7">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
   </imgdir>
   <imgdir name="breathe_prepare">
@@ -5737,7 +5830,7 @@
       <int name="delay" value="1"/>
     </imgdir>
   </imgdir>
-  <imgdir name="infinityExplosion">
+  <imgdir name="blaze">
     <imgdir name="0">
       <string name="action" value="alert"/>
       <int name="frame" value="1"/>
@@ -5831,29 +5924,29 @@
       <string name="action" value="stabO2"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-19" y="0"/>
-      <int name="delay" value="90"/>
+      <int name="delay" value="60"/>
     </imgdir>
     <imgdir name="6">
       <string name="action" value="stabO2"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-21" y="0"/>
-      <int name="delay" value="90"/>
+      <int name="delay" value="60"/>
     </imgdir>
     <imgdir name="7">
       <string name="action" value="stabO2"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-22" y="0"/>
-      <int name="delay" value="360"/>
+      <int name="delay" value="240"/>
     </imgdir>
     <imgdir name="8">
       <string name="action" value="alert"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="90"/>
+      <int name="delay" value="60"/>
     </imgdir>
     <imgdir name="9">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="630"/>
+      <int name="delay" value="420"/>
     </imgdir>
   </imgdir>
   <imgdir name="dragonIceBreathe">
@@ -5861,42 +5954,42 @@
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-23" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-35" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="2">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-40" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="3">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-42" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="4">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-43" y="0"/>
-      <int name="delay" value="480"/>
+      <int name="delay" value="270"/>
     </imgdir>
     <imgdir name="5">
       <string name="action" value="stabO1"/>
       <int name="frame" value="0"/>
       <vector name="move" x="-10" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="6">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
   </imgdir>
   <imgdir name="magicFlare">
@@ -5984,7 +6077,7 @@
       <int name="delay" value="360"/>
     </imgdir>
   </imgdir>
-  <imgdir name="elementalRegistance">
+  <imgdir name="magicRegistance">
     <imgdir name="0">
       <string name="action" value="stand1"/>
       <int name="frame" value="0"/>
@@ -6088,7 +6181,7 @@
       <int name="delay" value="360"/>
     </imgdir>
   </imgdir>
-  <imgdir name="dragonShield">
+  <imgdir name="magicShield">
     <imgdir name="0">
       <string name="action" value="stand1"/>
       <int name="frame" value="0"/>
@@ -6116,147 +6209,67 @@
       <int name="delay" value="960"/>
     </imgdir>
   </imgdir>
-  <imgdir name="dragonFury">
-    <imgdir name="0">
-      <string name="action" value="alert"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-1440"/>
-      <vector name="move" x="8" y="0"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <vector name="move" x="25" y="0"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <vector name="move" x="27" y="0"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="3">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <vector name="move" x="28" y="0"/>
-      <int name="delay" value="-270"/>
-    </imgdir>
-    <imgdir name="4">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <vector name="move" x="29" y="0"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="5">
-      <string name="action" value="swingO3"/>
-      <int name="frame" value="0"/>
-      <vector name="move" x="16" y="0"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="6">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <vector name="move" x="-5" y="0"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="7">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <vector name="move" x="-11" y="0"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="8">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="-90"/>
-      <vector name="move" x="-13" y="0"/>
-    </imgdir>
-    <imgdir name="9">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="-90"/>
-      <vector name="move" x="-14" y="0"/>
-    </imgdir>
-    <imgdir name="10">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-14" y="0"/>
-    </imgdir>
-    <imgdir name="11">
-      <string name="action" value="alert"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="8" y="0"/>
-    </imgdir>
-    <imgdir name="12">
-      <string name="action" value="alert"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="360"/>
-      <vector name="move" x="8" y="0"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="dragonFly">
+  <imgdir name="killingWing">
     <imgdir name="0">
       <string name="action" value="stand1"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-360"/>
+      <int name="delay" value="-270"/>
     </imgdir>
     <imgdir name="1">
       <string name="action" value="swingO3"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
       <vector name="move" x="10" y="0"/>
     </imgdir>
     <imgdir name="2">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-11" y="0"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
     </imgdir>
     <imgdir name="3">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-13" y="0"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
     </imgdir>
     <imgdir name="4">
       <string name="action" value="stabO1"/>
       <int name="frame" value="1"/>
       <vector name="move" x="-13" y="0"/>
-      <int name="delay" value="-120"/>
+      <int name="delay" value="-90"/>
     </imgdir>
     <imgdir name="5">
       <string name="action" value="swingO1"/>
       <int name="frame" value="2"/>
       <vector name="move" x="22" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="6">
       <string name="action" value="swingO1"/>
       <int name="frame" value="2"/>
       <vector name="move" x="28" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="7">
       <string name="action" value="swingO1"/>
       <int name="frame" value="2"/>
       <vector name="move" x="29" y="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
     <imgdir name="8">
       <string name="action" value="swingO2"/>
       <int name="frame" value="2"/>
       <vector name="move" x="12" y="0"/>
-      <int name="delay" value="600"/>
+      <int name="delay" value="450"/>
     </imgdir>
     <imgdir name="9">
       <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="120"/>
+      <int name="delay" value="90"/>
     </imgdir>
   </imgdir>
-  <imgdir name="dragonAura">
+  <imgdir name="recoveryAura">
     <imgdir name="0">
       <string name="action" value="alert"/>
       <int name="frame" value="2"/>
@@ -6306,7 +6319,7 @@
       <vector name="move" x="1" y="0"/>
     </imgdir>
   </imgdir>
-  <imgdir name="dragonSkin">
+  <imgdir name="OnixBlessing">
     <imgdir name="0">
       <string name="action" value="stand1"/>
       <int name="frame" value="0"/>
@@ -6332,6 +6345,516 @@
       <string name="action" value="stand1"/>
       <int name="frame" value="0"/>
       <int name="delay" value="840"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="Earthquake">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-180"/>
+      <vector name="move" x="-3" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="-3" y="0"/>
+      <int name="delay" value="-360"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="-1" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="-4" y="0"/>
+      <int name="delay" value="-450"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="-12" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="-15" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="-16" y="0"/>
+      <int name="delay" value="180"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="-12" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="180"/>
+      <vector name="move" x="-7" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="soulStone">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="120"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="600"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="-2" y="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="-3" y="0"/>
+      <int name="delay" value="240"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="360"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="dragonThrust">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-540"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="-23" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="-40" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="-43" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="-44" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="-45" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-11" y="0"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="450"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="darkFog">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-360"/>
+      <vector name="move" x="8" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="8" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="10" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="11" y="0"/>
+      <int name="delay" value="-1800"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="9" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="10" y="0"/>
+      <int name="delay" value="630"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="ghostLettering">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="-180"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="-630"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="4" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="-2" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="-3" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="-4" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="360"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="slow">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="120"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="600"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="3" y="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="6" y="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="3" y="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="2"/>
+      <vector name="move" x="2" y="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="480"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="mapleHero">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="1350"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="720"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="Awakening">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="120"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="1" y="0"/>
+      <int name="delay" value="840"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="960"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="fly2">
+    <imgdir name="0">
+      <string name="action" value="fly"/>
+      <int name="frame" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="fly2Move">
+    <imgdir name="0">
+      <string name="action" value="fly"/>
+      <int name="frame" value="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="fly2Skill">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-150"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="stabTF"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-210"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="flameWheel">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+      <vector name="move" x="8" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="25" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="27" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="28" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="29" y="0"/>
+      <int name="delay" value="-450"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingO3"/>
+      <int name="frame" value="0"/>
+      <vector name="move" x="16" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="-5" y="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <vector name="move" x="-11" y="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-13" y="0"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="270"/>
+      <vector name="move" x="-14" y="0"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="360"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="swingD1">
+    <imgdir name="0">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-180"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="300"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="150"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="300"/>
+      <vector name="move" x="21" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="swingD2">
+    <imgdir name="0">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-180"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="300"/>
+      <vector name="move" x="-5" y="0"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="120"/>
+      <vector name="move" x="-10" y="0"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="330"/>
+      <vector name="move" x="-15" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="stabD1">
+    <imgdir name="0">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-180"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="240"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingO3"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="150"/>
+      <vector name="move" x="15" y="0"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="stabT1"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="330"/>
+      <vector name="move" x="5" y="0"/>
     </imgdir>
   </imgdir>
   <imgdir name="tripleStab">
@@ -6369,6 +6892,144 @@
       <string name="action" value="alert"/>
       <int name="frame" value="1"/>
       <int name="delay" value="150"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="flyingAssaulter">
+    <imgdir name="0">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="180"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="stabT1"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="stabT1"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="120"/>
+      <int name="flip" value="1"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="stabT1"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="450"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="360"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tornadoDash">
+    <imgdir name="0">
+      <string name="action" value="swingO3"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="8" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="swingO3"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="8" y="-2"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tornadoRush">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="30"/>
+      <int name="rotate" value="90"/>
+      <vector name="move" x="-15" y="0"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="60"/>
+      <int name="rotate" value="90"/>
+      <vector name="move" x="-15" y="0"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="60"/>
+      <int name="rotate" value="270"/>
+      <int name="flip" value="1"/>
+      <vector name="move" x="15" y="-44"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <int name="rotate" value="270"/>
+      <int name="flip" value="1"/>
+      <vector name="move" x="18" y="-30"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="60"/>
+      <int name="rotate" value="90"/>
+      <vector name="move" x="-15" y="0"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="60"/>
+      <int name="rotate" value="270"/>
+      <int name="flip" value="1"/>
+      <vector name="move" x="15" y="-44"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <int name="rotate" value="270"/>
+      <int name="flip" value="1"/>
+      <vector name="move" x="18" y="-25"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="90"/>
+      <int name="rotate" value="90"/>
+      <vector name="move" x="-15" y="0"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="150"/>
+      <vector name="move" x="32" y="0"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="330"/>
+      <vector name="move" x="25" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tornadoDashStop">
+    <imgdir name="0">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="400"/>
     </imgdir>
   </imgdir>
   <imgdir name="fatalBlow">
@@ -6596,6 +7257,23 @@
       <int name="delay" value="330"/>
     </imgdir>
   </imgdir>
+  <imgdir name="owlDead">
+    <imgdir name="0">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-120"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="840"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="450"/>
+    </imgdir>
+  </imgdir>
   <imgdir name="upperStab">
     <imgdir name="0">
       <string name="action" value="alert"/>
@@ -6617,55 +7295,6 @@
       <string name="action" value="swingPF"/>
       <int name="frame" value="2"/>
       <int name="delay" value="120"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="suddenRaid">
-    <imgdir name="0">
-      <string name="action" value="alert"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="alert"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="alert"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="3">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="4">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="5">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="-360"/>
-      <vector name="move" x="20" y="-50"/>
-    </imgdir>
-    <imgdir name="6">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="3"/>
-      <int name="delay" value="-330"/>
-      <vector name="move" x="20" y="0"/>
-    </imgdir>
-    <imgdir name="7">
-      <string name="action" value="alert"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="-210"/>
-    </imgdir>
-    <imgdir name="8">
-      <string name="action" value="alert"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="1350"/>
     </imgdir>
   </imgdir>
   <imgdir name="chainPull">
@@ -6801,23 +7430,6 @@
       <int name="delay" value="60"/>
     </imgdir>
   </imgdir>
-  <imgdir name="owlDead">
-    <imgdir name="0">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-120"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="840"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="swingO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="450"/>
-    </imgdir>
-  </imgdir>
   <imgdir name="monsterBombPrepare">
     <imgdir name="0">
       <string name="action" value="swingPF"/>
@@ -6873,6 +7485,62 @@
       <int name="delay" value="150"/>
     </imgdir>
   </imgdir>
+  <imgdir name="suddenRaid">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="-360"/>
+      <vector name="move" x="20" y="-50"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="-330"/>
+      <vector name="move" x="20" y="0"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-210"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="1350"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="finalCutPrepare">
+    <imgdir name="0">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="1200"/>
+    </imgdir>
+  </imgdir>
   <imgdir name="finalCut">
     <imgdir name="0">
       <string name="action" value="swingO1"/>
@@ -6885,128 +7553,298 @@
       <int name="delay" value="780"/>
     </imgdir>
   </imgdir>
-  <imgdir name="finalCutPrepare">
+  <imgdir name="revive">
     <imgdir name="0">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="1200"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="flyingAssaulter">
-    <imgdir name="0">
-      <string name="action" value="swingPF"/>
+      <string name="action" value="alert"/>
       <int name="frame" value="2"/>
-      <int name="delay" value="180"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="1">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="3"/>
-      <int name="delay" value="90"/>
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="2">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="3"/>
-      <int name="delay" value="90"/>
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="3">
-      <string name="action" value="stabT1"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="90"/>
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="4">
-      <string name="action" value="stabT1"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="120"/>
-      <int name="flip" value="1"/>
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="200"/>
     </imgdir>
     <imgdir name="5">
-      <string name="action" value="stabT1"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="450"/>
-    </imgdir>
-    <imgdir name="6">
-      <string name="action" value="swingO2"/>
+      <string name="action" value="alert"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="360"/>
+      <int name="delay" value="200"/>
     </imgdir>
   </imgdir>
-  <imgdir name="doubleJump">
+  <imgdir name="darkChain">
     <imgdir name="0">
-      <string name="action" value="sit"/>
+      <string name="action" value="swingO3"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="720"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="stabD1">
-    <imgdir name="0">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-180"/>
+      <int name="delay" value="-70"/>
+      <vector name="move" x="4" y="0"/>
     </imgdir>
     <imgdir name="1">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="240"/>
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="-70"/>
+      <vector name="move" x="11" y="0"/>
     </imgdir>
     <imgdir name="2">
-      <string name="action" value="swingO3"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="150"/>
-      <vector name="move" x="15" y="0"/>
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-70"/>
+      <vector name="move" x="9" y="0"/>
     </imgdir>
     <imgdir name="3">
-      <string name="action" value="stabT1"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="330"/>
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-70"/>
       <vector name="move" x="5" y="0"/>
     </imgdir>
-  </imgdir>
-  <imgdir name="swingD1">
-    <imgdir name="0">
+    <imgdir name="4">
       <string name="action" value="swingO2"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-180"/>
+      <int name="delay" value="-350"/>
+      <vector name="move" x="5" y="0"/>
     </imgdir>
-    <imgdir name="1">
-      <string name="action" value="swingO2"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="300"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="swingO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="150"/>
-    </imgdir>
-    <imgdir name="3">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="3"/>
-      <int name="delay" value="300"/>
-      <vector name="move" x="21" y="0"/>
+    <imgdir name="5">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="420"/>
+      <vector name="move" x="13" y="0"/>
     </imgdir>
   </imgdir>
-  <imgdir name="swingD2">
+  <imgdir name="superBody">
     <imgdir name="0">
-      <string name="action" value="swingO2"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-180"/>
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-60"/>
     </imgdir>
     <imgdir name="1">
-      <string name="action" value="swingO2"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="300"/>
-      <vector name="move" x="-5" y="0"/>
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-600"/>
     </imgdir>
     <imgdir name="2">
-      <string name="action" value="swingO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="120"/>
-      <vector name="move" x="-10" y="0"/>
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="300"/>
     </imgdir>
     <imgdir name="3">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="420"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="finishAttack">
+    <imgdir name="0">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-270"/>
+      <vector name="move" x="3" y="0"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-29" y="0"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-34" y="0"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-35" y="0"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="180"/>
+      <vector name="move" x="-36" y="0"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-45" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="finishAttack_link">
+    <imgdir name="0">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-60"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-60"/>
+      <vector name="move" x="3" y="0"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-60"/>
+      <vector name="move" x="3" y="0"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-60"/>
+      <vector name="move" x="3" y="0"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-29" y="0"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-34" y="0"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-35" y="0"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-36" y="0"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="swingO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-45" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="finishAttack_link2">
+    <imgdir name="0">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+      <vector name="move" x="3" y="0"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-60"/>
+      <vector name="move" x="4" y="0"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-60"/>
+      <vector name="move" x="4" y="0"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-60"/>
+      <vector name="move" x="4" y="0"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-29" y="0"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-34" y="0"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-35" y="0"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-37" y="0"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-37" y="0"/>
+    </imgdir>
+    <imgdir name="11">
       <string name="action" value="swingOF"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="330"/>
-      <vector name="move" x="-15" y="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-38" y="0"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-44" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="swingRes">
+    <imgdir name="0">
+      <uol name="body" value="../../swingO2/2/body"/>
+      <uol name="arm" value="../../swingO2/2/arm"/>
+      <short name="face" value="1"/>
+      <int name="delay" value="350"/>
     </imgdir>
   </imgdir>
   <imgdir name="tripleBlow">
@@ -7274,230 +8112,60 @@
       <vector name="move" x="30" y="0"/>
     </imgdir>
   </imgdir>
-  <imgdir name="finishAttack_link">
+  <imgdir name="darkSpear">
     <imgdir name="0">
-      <string name="action" value="stabO1"/>
+      <string name="action" value="swingO2"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-30"/>
+      <int name="delay" value="-90"/>
+      <vector name="move" x="6" y="0"/>
     </imgdir>
     <imgdir name="1">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-60"/>
-      <vector name="move" x="1" y="0"/>
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-90"/>
+      <vector name="move" x="10" y="0"/>
     </imgdir>
     <imgdir name="2">
       <string name="action" value="stabO1"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-60"/>
-      <vector name="move" x="3" y="0"/>
+      <int name="delay" value="-90"/>
+      <vector name="move" x="14" y="0"/>
     </imgdir>
     <imgdir name="3">
       <string name="action" value="stabO1"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-60"/>
-      <vector name="move" x="3" y="0"/>
+      <int name="delay" value="-90"/>
+      <vector name="move" x="17" y="0"/>
     </imgdir>
     <imgdir name="4">
       <string name="action" value="stabO1"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-60"/>
-      <vector name="move" x="3" y="0"/>
-    </imgdir>
-    <imgdir name="5">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-29" y="0"/>
-    </imgdir>
-    <imgdir name="6">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-34" y="0"/>
-    </imgdir>
-    <imgdir name="7">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-35" y="0"/>
-    </imgdir>
-    <imgdir name="8">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-36" y="0"/>
-    </imgdir>
-    <imgdir name="9">
-      <string name="action" value="swingO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-45" y="0"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="finishAttack_link2">
-    <imgdir name="0">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-30"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-30"/>
-      <vector name="move" x="1" y="0"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-30"/>
-      <vector name="move" x="3" y="0"/>
-    </imgdir>
-    <imgdir name="3">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-60"/>
-      <vector name="move" x="4" y="0"/>
-    </imgdir>
-    <imgdir name="4">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-60"/>
-      <vector name="move" x="4" y="0"/>
+      <int name="delay" value="-90"/>
+      <vector name="move" x="19" y="0"/>
     </imgdir>
     <imgdir name="5">
       <string name="action" value="stabO1"/>
       <int name="frame" value="0"/>
-      <int name="delay" value="-60"/>
-      <vector name="move" x="4" y="0"/>
+      <int name="delay" value="-90"/>
+      <vector name="move" x="20" y="0"/>
     </imgdir>
     <imgdir name="6">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-29" y="0"/>
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+      <vector name="move" x="20" y="0"/>
     </imgdir>
     <imgdir name="7">
       <string name="action" value="stabO2"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-34" y="0"/>
+      <int name="delay" value="120"/>
+      <vector name="move" x="13" y="0"/>
     </imgdir>
     <imgdir name="8">
       <string name="action" value="stabO2"/>
       <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-35" y="0"/>
-    </imgdir>
-    <imgdir name="9">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-37" y="0"/>
-    </imgdir>
-    <imgdir name="10">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-37" y="0"/>
-    </imgdir>
-    <imgdir name="11">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-38" y="0"/>
-    </imgdir>
-    <imgdir name="12">
-      <string name="action" value="alert"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <vector name="move" x="-44" y="0"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="tornadoDashStop">
-    <imgdir name="0">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="400"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="tornadoRush">
-    <imgdir name="0">
-      <string name="action" value="alert"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="0"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="30"/>
-      <int name="rotate" value="90"/>
-      <vector name="move" x="-15" y="0"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="60"/>
-      <int name="rotate" value="90"/>
-      <vector name="move" x="-15" y="0"/>
-    </imgdir>
-    <imgdir name="3">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="60"/>
-      <int name="rotate" value="270"/>
-      <int name="flip" value="1"/>
-      <vector name="move" x="15" y="-44"/>
-    </imgdir>
-    <imgdir name="4">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <int name="rotate" value="270"/>
-      <int name="flip" value="1"/>
-      <vector name="move" x="18" y="-30"/>
-    </imgdir>
-    <imgdir name="5">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="60"/>
-      <int name="rotate" value="90"/>
-      <vector name="move" x="-15" y="0"/>
-    </imgdir>
-    <imgdir name="6">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="60"/>
-      <int name="rotate" value="270"/>
-      <int name="flip" value="1"/>
-      <vector name="move" x="15" y="-44"/>
-    </imgdir>
-    <imgdir name="7">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="60"/>
-      <int name="rotate" value="270"/>
-      <int name="flip" value="1"/>
-      <vector name="move" x="18" y="-25"/>
-    </imgdir>
-    <imgdir name="8">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="90"/>
-      <int name="rotate" value="90"/>
-      <vector name="move" x="-15" y="0"/>
-    </imgdir>
-    <imgdir name="9">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="3"/>
-      <int name="delay" value="150"/>
-      <vector name="move" x="32" y="0"/>
-    </imgdir>
-    <imgdir name="10">
-      <string name="action" value="swingOF"/>
-      <int name="frame" value="3"/>
-      <int name="delay" value="330"/>
-      <vector name="move" x="25" y="0"/>
+      <int name="delay" value="960"/>
+      <vector name="move" x="12" y="0"/>
     </imgdir>
   </imgdir>
   <imgdir name="cyclone_pre">
@@ -7587,126 +8255,6 @@
       <int name="flip" value="1"/>
     </imgdir>
   </imgdir>
-  <imgdir name="cyclone_after">
-    <imgdir name="0">
-      <string name="action" value="swingO2"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="1" y="-13"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="swingTF"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="1" y="-12"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="swingO2"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-6" y="-11"/>
-      <int name="flip" value="1"/>
-    </imgdir>
-    <imgdir name="3">
-      <string name="action" value="swingO2"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="1" y="-9"/>
-    </imgdir>
-    <imgdir name="4">
-      <string name="action" value="swingTF"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="1" y="-5"/>
-    </imgdir>
-    <imgdir name="5">
-      <string name="action" value="alert"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-5" y="1"/>
-      <int name="flip" value="1"/>
-    </imgdir>
-    <imgdir name="6">
-      <string name="action" value="alert"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-1" y="2"/>
-    </imgdir>
-    <imgdir name="7">
-      <string name="action" value="alert"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="0" y="1"/>
-    </imgdir>
-    <imgdir name="8">
-      <string name="action" value="alert"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="90"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="finishAttack">
-    <imgdir name="0">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-90"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-90"/>
-      <vector name="move" x="1" y="0"/>
-    </imgdir>
-    <imgdir name="2">
-      <string name="action" value="stabO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="-270"/>
-      <vector name="move" x="3" y="0"/>
-    </imgdir>
-    <imgdir name="3">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-29" y="0"/>
-    </imgdir>
-    <imgdir name="4">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-34" y="0"/>
-    </imgdir>
-    <imgdir name="5">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-35" y="0"/>
-    </imgdir>
-    <imgdir name="6">
-      <string name="action" value="stabO2"/>
-      <int name="frame" value="1"/>
-      <int name="delay" value="180"/>
-      <vector name="move" x="-36" y="0"/>
-    </imgdir>
-    <imgdir name="7">
-      <string name="action" value="swingO1"/>
-      <int name="frame" value="0"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="-45" y="0"/>
-    </imgdir>
-  </imgdir>
-  <imgdir name="tornadoDash">
-    <imgdir name="0">
-      <string name="action" value="swingO3"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="8" y="0"/>
-    </imgdir>
-    <imgdir name="1">
-      <string name="action" value="swingO3"/>
-      <int name="frame" value="2"/>
-      <int name="delay" value="90"/>
-      <vector name="move" x="8" y="-2"/>
-    </imgdir>
-  </imgdir>
   <imgdir name="cyclone">
     <imgdir name="0">
       <string name="action" value="swingO2"/>
@@ -7783,6 +8331,2319 @@
       <int name="delay" value="90"/>
       <vector name="move" x="-6" y="-11"/>
       <int name="flip" value="1"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="cyclone_after">
+    <imgdir name="0">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="1" y="-13"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="swingTF"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="1" y="-12"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-6" y="-11"/>
+      <int name="flip" value="1"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingO2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="1" y="-9"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingTF"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="1" y="-5"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-5" y="1"/>
+      <int name="flip" value="1"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="-1" y="2"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="0" y="1"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="lasergun">
+    <imgdir name="0">
+      <string name="action" value="shoot2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="360"/>
+      <vector name="move" x="2" y="0"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="shoot2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="siege_pre">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="siege">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="siege_stand">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="150"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="150"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="siege_after">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_pre">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="14">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="15">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="16">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_walk">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_stand">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="150"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="150"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_prone">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="300"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_after">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_laser">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-120"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="14">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="15">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_siegepre">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_siegeattack">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_siegestand">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="150"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="150"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_siegeafter">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_msummon">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="270"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_rbooster_pre">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="14">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="15">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="16">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="17">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="18">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="19">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="20">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="21">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_rbooster_after">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="14">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="15">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="16">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="17">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="18">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="19">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="20">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="21">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="22">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="23">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="24">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="25">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_msummon2">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="540"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="4140"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="960"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="tank_mRush">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="rbooster_pre">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="rbooster">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="rbooster_after">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="gatlingshot2">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="810"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="doubleJump">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="720"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="knockback">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-450"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="600"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="swallow_pre">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-810"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="swallow_loop">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="270"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="swallow">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-810"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="450"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="swallow_attack">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-120"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="600"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="drillrush">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <string name="delay" value="810"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="giant">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="mbooster">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="crossRoad">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-480"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="840"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="nemesis">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-840"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-840"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="1560"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="wildbeast">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="1530"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="sonicBoom">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-1260"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="720"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="earthslug">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-660"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="570"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="rpunch">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-450"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="660"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="msummon">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="14">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="15">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="16">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="17">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="18">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="19">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="20">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="msummon2">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="14">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="15">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="16">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="17">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="18">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="19">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="20">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="21">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="22">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="23">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="24">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="25">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="26">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="27">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="28">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="29">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="30">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="31">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="32">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="33">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="34">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="35">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="36">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="37">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="38">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="39">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="40">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="41">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="42">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="43">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="44">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="45">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="46">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="47">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="48">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="49">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="50">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="51">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="52">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="53">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="54">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="55">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="flashRain">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-1320"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="1320"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="clawCut">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-450"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="1080"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="mine">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="1350"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="ride">
+    <imgdir name="0">
+      <string name="action" value="stand1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="jump"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="jump"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="720"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="getoff">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="jump"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="360"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="240"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="120"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="stand2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="240"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="capture">
+    <imgdir name="0">
+      <string name="action" value="shoot2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="shoot2"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="shoot2"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="270"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="shoot2"/>
+      <int name="frame" value="4"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="2" y="0"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="shoot2"/>
+      <int name="frame" value="4"/>
+      <int name="delay" value="90"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="shoot2"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="360"/>
+      <vector name="move" x="1" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="proneStab_jaguar">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-200"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="400"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="braveslash">
+    <imgdir name="0">
+      <string name="action" value="swingP2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-30"/>
+      <vector name="move" x="18" y="0"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+      <vector name="move" x="32" y="0"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+      <vector name="move" x="34" y="0"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-30"/>
+      <vector name="move" x="36" y="0"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingT1"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="10" y="0"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingT1"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="150"/>
+      <vector name="move" x="8" y="0"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="swingT2"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="8" y="0"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="swingTF"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-21" y="0"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="swingTF"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="150"/>
+      <vector name="move" x="-21" y="0"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+      <vector name="move" x="-23" y="0"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="stabO1"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="180"/>
+      <vector name="move" x="-25" y="0"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="chargeblow">
+    <imgdir name="1">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-300"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="stabO2"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="300"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="ride2">
+    <imgdir name="0">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="jump"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="jump"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="14">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="15">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="getoff2">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="240"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="240"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="240"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="jump"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="jump"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="60"/>
+    </imgdir>
+    <imgdir name="7">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="8">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="9">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="10">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="11">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="12">
+      <string name="action" value="swingPF"/>
+      <int name="frame" value="3"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="13">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="14">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+    <imgdir name="15">
+      <string name="action" value="alert"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="30"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="flamethrower_pre2">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="flamethrower2">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="flamethrower_after2">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="flamethrower_pre">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="flamethrower">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="flamethrower_after">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="gatlingshot">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="810"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="battlecharge">
+    <imgdir name="0">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="-110"/>
+    </imgdir>
+    <imgdir name="1">
+      <string name="action" value="swingOF"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="-110"/>
+      <vector name="move" x="0" y="-52"/>
+    </imgdir>
+    <imgdir name="2">
+      <string name="action" value="stabT1"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="-110"/>
+      <vector name="move" x="0" y="-80"/>
+    </imgdir>
+    <imgdir name="3">
+      <string name="action" value="stabT1"/>
+      <int name="frame" value="2"/>
+      <int name="delay" value="-110"/>
+      <int name="flip" value="1"/>
+      <vector name="move" x="0" y="-84"/>
+    </imgdir>
+    <imgdir name="4">
+      <string name="action" value="stabT1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="100"/>
+    </imgdir>
+    <imgdir name="5">
+      <string name="action" value="stabT1"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="90"/>
+    </imgdir>
+    <imgdir name="6">
+      <string name="action" value="alert"/>
+      <int name="frame" value="1"/>
+      <int name="delay" value="150"/>
+    </imgdir>
+  </imgdir>
+  <imgdir name="mRush">
+    <imgdir name="0">
+      <string name="action" value="sit"/>
+      <int name="frame" value="0"/>
+      <int name="delay" value="180"/>
     </imgdir>
   </imgdir>
 </imgdir>

@@ -8712,6 +8712,1143 @@
     <imgdir name="0"/>
     <imgdir name="1"/>
   </imgdir>
+  <imgdir name="2350">
+    <imgdir name="0">
+      <string name="0" value="#b收信人：#h0#\r\n寄信人：……#k\r\n\r\n是否打开信件？"/>
+      <string name="1" value="#b- #e#h0##n收 -\r\n“呵呵呵……#h0#……你好吗？该不会光顾着玩新手的游戏，而忘了自己是谁了吧？绝对不能忘了自己曾经发誓要成为#e暗影双刀#n……我们很快就会再次见面。等你达到9级之后，我会重新和你联系。别担心……我们一直在注视着你，我们不会忘记联系你的。呵呵呵呵”\r\n- 关注着你的某人 -"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="把信放进了口袋。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="2351">
+    <imgdir name="0">
+      <string name="0" value="#b收信人：#h0#\r\n寄信人：……#k\r\n\r\n是否打开信件？"/>
+      <string name="1" value="#b- #h0#收 -\r\n&apos;#h0#……这段时间，我一直在关注着你。虽然你还不够成熟，但组织决定给你一次机会。\r\n现在我交给你第一项任务。在金银岛上有4个大的村庄和1个潜艇据点，射手村、魔法密林、勇士部落、废弃都市和诺特勒斯号……其中废弃都市是飞侠的村庄，由被称为[黑暗领主]的长老负责管理村庄和飞侠。但是……"/>
+      <string name="2" value="#b现在的达克鲁不是废都真正的主人。那个位子不是属于他的。我们的义务，是帮助主人夺回属于她的位子。她就是#e雪姬#n小姐。我们暗影双刀一直都和达克鲁处于对立关系，为了对付他们，我们正在搜集情报。你的第一项任务就是潜入达克鲁的组织，搜集他们的情报。这是一个困难而又危险的任务，但是可以很好地证明自己。"/>
+      <string name="3" value="“不论是谁，#b只要达到#b10级#k，达克鲁就都会接受他为弟子。因此只要不鲁莽行事，潜入他们的组织应该很容易。#k#e达到10级之后，你先转职成飞侠，然后再来找我#n#b。到时我会下达下一步的指令。”\r\n- 关注着你的某人 -"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+        <imgdir name="3">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="#bP.S - 我就在废都。其实就在你的身边……#k"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="把信放进了口袋。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="看你现在的样子，潜入任务一定成功了吧？没想到这么简单。但是……嗯……达克鲁果然不好对付。他好像没有把所有的东西都教给你。他好像没传授你几项技能。"/>
+      <string name="1" value="不过没关系。他虽然有点怀疑你，但还是让你转了职，说明他还无法确认。虽然不算完美，但这样可以说取得了成功。为了纪念你成功地完成第一项任务，我送你一件礼物。"/>
+      <imgdir name="yes">
+        <string name="0" value="从现在开始，才是你真正的任务。你要暂时以飞侠的身份活动，搜集达克鲁和飞侠们的动态。时机成熟之后，雪姬小姐会找你的。在这之前，你一定要彻底地隐藏自己的身份，和其他飞侠那样行动。你知道我说的是什么意思吧？"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="default">
+          <string name="0" value="#h0#，竟然被你认出了我。不过你应该没有忘记你的任务吧？我不是说过吗？为了接近达克鲁，你必须暂时成为他的部下。快去装作普通新手，告诉他想转职成为飞侠。伪装是潜入的第一步。明白了吗？"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2352">
+    <imgdir name="0">
+      <string name="0" value="关于你潜入的事情，我已经向雪姬小姐做了报告。她说你能成功潜入，是一件好事，但是达克鲁没有把所有的技能都教给你，这一点很奇怪。\r\n所以我们确定了你的第二项任务。怎么样？做好准备了吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="第二项任务是为了今后可以自由活动，必须获得达克鲁的信任。怎么才能获得他的信任？连这都要我告诉你？嗯……如果你能解决他的烦恼，他对你的信任应该就会提高一点。好好干。任务完成后，别忘了向我报告。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="干嘛那么紧张？紧张也没办法帮你逃避任务，不是吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="怎么样，#b#h0##k？获得达克鲁的信任了吗？\r\n#L0##b不知道，好像对我的印象好了一点。#l\n#k"/>
+      <string name="1" value="是吧？很好，这次的任务就到此结束。过于表现自己可能也会露出马脚，一定要注意。"/>
+      <imgdir name="yes">
+        <string name="0" value="下一个任务最好等你达到12级之后再做。在那之前，一定要像现在一样，尽量不要引人注目……要经常注意有没有人跟踪。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1"/>
+        <imgdir name="quest">
+          <string name="0" value="第二项任务是为了今后可以自由活动，必须获得达克鲁的信任。怎么才能获得他的信任？连这都要我告诉你？嗯……如果你能解决他的烦恼，他对你的信任应该就会提高一点。好好干。任务完成后，别忘了向我报告。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2353">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="有什么事吗？\r\n#L0##b你的脸色看起来不太好。有什么苦恼吗……#l\n#k"/>
+      <string name="1" value="没什么。没什么特别的事情，你回去吧。\r\n#L0##b虽然没什么特别的事情，但我想陪你聊聊天。#l\n#k"/>
+      <string name="2" value="你可真是个奇怪的人。一般我从不拒绝和别人说话，但今天不行。我有很多事情需要想，需要处理。最近废都发生了很多琐屑的事件，特别是小偷蘑菇仔，非常让人头疼。\r\n#L0##b小偷蘑菇仔……我好像听说过。不仅偷东西，还经常搞恶作剧，让所有的人都非常痛苦。#l\n#k"/>
+      <string name="3" value="没错，你也知道。偷走的东西都是小东西，没有引起什么大的问题，但是因为它的恶作剧，这里的人都非常痛苦，所以一定要抓住它。但是金银岛有那么多的蘑菇仔，没办法一一进行调查……真让人郁闷。\r\n#L0##b这件事就交给我吧。反正我暂时没事，想到金银岛各地去逛逛。这件事我想试试看。#l\n#k"/>
+      <string name="4" value="真的吗？这件事也许会很麻烦。如果你坚持的话，我就相信你一次吧。"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="4">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="你先去调查#b10个蘑菇仔#k，看看它们身上有什么东西。如果是小偷蘑菇仔的话，也许会有犯罪时使用的面具。对了，最近在#b六岔路口#k经常看到它们。你到那里去看看吧。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="大家都觉得这件事很麻烦，所以不愿意去做。看来你也不例外。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="终于回来啦。找到可疑的蘑菇仔了吗？\r\n#L0##b嗯……没发现可疑的蘑菇仔。很遗憾，没有任何的成果。#l\n#k"/>
+      <string name="1" value="是吗？没关系。我早就知道没这么容易找到的。不管怎样，你愿意站出来帮助我，看来是个比较值得信任的人。你帮了我的大忙。"/>
+      <imgdir name="yes">
+        <string name="0" value="今后有什么事情的话，我会向你请求帮助的。那就拜托你了。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="你先去调查#b10个蘑菇仔#k，看看它们身上有什么东西。如果是小偷蘑菇仔的话，也许会有犯罪时使用的面具。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2354">
+    <imgdir name="0">
+      <string name="0" value="快过来。我叫你过来，是有件事要告诉你。你还记得，我之前说过废都的真正主人是雪姬小姐吧？原因是达克鲁用不正当的方法占据了黑暗领主的位置。他是杀害先代黑暗领主的杀人犯！但是这件事只有几个人知道。因为达克鲁表面上带着善良和正义的假面具。"/>
+      <string name="1" value="我们必须解开达克鲁的面具，让先代黑暗领主唯一的血肉雪姬小姐回到废都。但是达克鲁深得废都居民的信任，大家都被狡猾的达克鲁的虚伪的面孔给欺骗了。如果不打破这种信任，我们就绝不可能夺回废都。"/>
+      <string name="2" value="所以我们想进行第一步工作，以解开达克鲁的面具。我想把第一个任务交给你。怎么样？你愿意接受吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="很好。我们首先要做的，就是了解人们对达克鲁的看法。当然，由于他一直带着假面具，大部分人都很信任他。但是一定有人会对他的身份表示怀疑。我们就是要挖掘出这些东西。"/>
+        <string name="1" value="你去见见废都的居民，听听他们的意见，然后向我报告。嗯……你先去见见#b内拉#k吧。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="如果没有自信的话，你可以不参加这次的计划。像你这么懦弱的人，对我们的任务不会有任何的帮助。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="你好！今天的天气很不错，对吧？也许是因为天气好的缘故，夕阳也看上去更美了。\r\n#L0##b达克鲁也很喜欢夕阳……#l\n#k"/>
+      <string name="1" value="因为达克鲁深爱着废都。达克鲁虽然看上去有点死板，但是我知道他一直怀着一颗热爱废都的心！"/>
+      <imgdir name="yes">
+        <string name="0" value="但是不知道为什么他一直待在废都酒吧里不出来。他会等所有的人全都睡着之后偷偷出来吗？这种神秘感是达克鲁的魅力所在，不过他是不是隐藏着什么大秘密呢？"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="你最好先去听听扎着两个可爱的辫子的#b内拉#k是怎么说的。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2355">
+    <imgdir name="0">
+      <string name="0" value="喂，这里，这里。嘘！小声点。最近达克鲁好像察觉到了我们的存在。虽然他们不动声色，但好像已经开始对我们进行调查。当然，我们决定采取更迅速的行动。这次的任务虽然很危险，但却非常重要。你准备好了吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="根据我们获得的情报， #b#p1002102##k接到了达克鲁的密信，已经开始对我们进行调查了。他们也许感觉到之前发生的事件背后有人指使。当然，这种情况我们已经预料到了。"/>
+        <string name="1" value="你的任务是接近#b#p1002102#，了解他知道了些什么，接下去打算怎么做#k。要想知道这些，你最好成为他的手下。也就是说，你必须成为“双面间谍”。你先去和他对话，然后再来找我。他就在地铁#b#m103020200##k。他虽然外表是个清洁工，但能力在废都是数一数二的。你一定要小心。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="干嘛那么紧张？紧张也没办法帮你逃避任务，不是吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="呵呵呵……那个愚蠢的艺丝，很容易就被骗过去了吧？呵呵呵呵……真是辛苦你了。你的出色表现，我一定会转告给雪姬小姐的。啊，一不小心声音大了一点。周围也许会有人在监视我们，今天你先回去吧。今后必须更加小心才行。"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="quest">
+          <string name="0" value="你的任务是#b接近艺丝，了解他知道了些什么，接下去打算怎么做#k。要想知道这些，你最好成为他的手下。也就是说，你必须成为“双面间谍”。你先去和他对话，然后再来找我。周围人杂眼多，一定要随时保持警惕。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2356">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="你有什么事吗？我只是个普通的清洁工。\r\n#L0##b我正在金银岛旅行，远远地看到你，就过来看看。我在达克鲁听到了很多关于你的事情，听说你最近很忙。达克鲁让我来问问你需不需要帮忙。#l\n#k"/>
+      <string name="1" value="达克鲁？那你知道那件事了吗？\r\n#L0##b虽然是绝密消息，不过我全知道。从最近发生的事件推测，我大概可以猜得到。#l\n#k"/>
+      <string name="2" value="呼～没错。我正在为这件事头疼呢。他们好像比我们想象的隐藏得更深。必须调查清楚他们是谁，他们的目的又是什么。你……愿意帮帮我吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="他们已经潜入废都，这已经用不着怀疑。他们巧妙地隐藏了自己，但是却骗不过我的眼睛。我发现了一个可疑的人。就是那个一天到晚站在爵士酒吧前面，监视着来往的人的家伙。我觉得他是最可疑。"/>
+        <string name="1" value="你帮我去看看那个家伙到底隐藏着什么东西。你知道我说的是谁吗？就是那个家伙。戴着斗笠，用让人不快的眼神看着来往的人的那个家伙。名字好像是#b红雅#k？就是他。他的眼神里好像隐藏着什么……"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="如果你听达克鲁说起过，就应该知道这件事是多么重要。不是吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="怎么样？你去和他说话了吗？\r\n#L0##b你好像受到了怀疑。他说觉得你很可疑。#l\n#k"/>
+      <string name="1" value="嗯～是吗？看来他的脑袋还不算坏嘛。所以他派你来套我的话？那么我们应该回应一下。"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="你帮我去看看那个家伙到底隐藏着什么东西。你知道我说的是谁吗？就是那个家伙。爵士酒吧前面戴着斗笠，用让人不快的眼神看着来往的人的那个家伙。名字好像是#b红雅#k……他的眼神里好像隐藏着什么。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2357">
+    <imgdir name="0">
+      <string name="0" value="呵呵呵，我想到了一个好主意。你想听听吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="捕捉蝙蝠和小幽灵，就可以获得秘密地图。要说是什么地图……那就是我事先藏起来的假地图。搜集20张秘密地图，就可以拼成一张标着错误地点的地图。你去搜集20张假地图，然后交给愚蠢的艺丝，呵呵呵。"/>
+        <string name="1" value="别担心。因为那是假地图，估计会把他们引到勇士部落的某个山谷中去。但是愚蠢的艺丝一定会深信不疑。怎么样？很棒的计划吧？你去搜集#b20张秘密地图#k，然后交给他。之后就等着看好戏吧。对了，#r蝙蝠#k和#r小幽灵#k在废都地铁1号线那边有很多，你去那边看看吧。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="真的是很好的主意。你不想听听吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="你去和那个可疑的家伙说话了吗？\r\n#L0##b是的，我得到了这个东西。好像是哪里的地图……#l\n#k"/>
+      <string name="1" value="是吗？让我看看。咦，这是！！你发现了很重要的东西。这是标记着他们的根据地的秘密地图。设计得真巧妙，需要20张叠在一起才能看到。让我来看看是什么位置……离这里不远。就在勇士部落。必须马上对那里进行搜索才行。真是辛苦你了。"/>
+      <imgdir name="yes">
+        <string name="0" value="我会在达克鲁面前好好地夸奖你的。你立了大功。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="别担心。因为那是假地图，估计会把他们引到勇士部落的某个山谷中去。但是愚蠢的艺丝一定会深信不疑。怎么样？很棒的计划吧？你去蝙蝠和小幽灵身上搜集#b20张秘密地图#k，然后交给他。之后就等着看好戏吧。"/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="你去和那个可疑的家伙说话了吗？"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2358">
+    <imgdir name="0">
+      <string name="0" value="时机终于成熟了，现在我们必须让大家知道达克鲁的真面目。来，拿着这些海报。我们要让所有人都知道达克鲁的真面目。你去把海报贴在显眼的位置。这就是这次的任务。你能做到吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="很好。贴完海报之后，你再到达克鲁的废都酒吧里去安装炸弹。把炸弹放在吧台的蓝色酒瓶后面就行。这不是杀伤性炸弹，你用不着担心。安装这个炸弹，是为了吸引人们的注意力。宣告为了惩罚达克鲁，我们又回来了。"/>
+        <string name="1" value="你把它贴在废都废弃工地和地铁售票处。对墙壁进行调查，就能找到可以贴海报的地方。\r\n#i03800089# #i3800015#"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="干嘛那么紧张？紧张也没办法帮你逃避任务，不是吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="辛苦你了。过一会儿炸弹就会爆炸。你快躲起来吧。在这里晃来晃去的话，说不定会被人发现。"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="default">
+          <string name="0" value="在废都废弃工地和地铁售票处贴完海报之后，你再到达克鲁的爵士酒吧里去安装炸弹。把炸弹放在吧台的蓝色酒瓶后面就行。这不是杀伤性炸弹，你用不着担心。安装这个炸弹，是为了吸引人们的注意力。宣告为了惩罚达克鲁，我们又回来了。\r\n#i03800089# #i3800015# #i3800014#"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2359">
+    <imgdir name="0">
+      <string name="0" value="由于之前的海报和炸弹事件，把废都闹了个底翻天。达克鲁终于发觉了我们的存在。如果继续留在这里，一定会暴露身份。上面下令让我们暂时撤退。但是在撤退之前，必须要进行守卫工作。这件事你能负责处理吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="这段时间我们为了让怪物的行动变得异常，在几种怪物身上放置了暗影双刀的印章。既然决定要撤退，就必须消灭之前出现异常举动的怪物，把印章回收回来，消灭证据。"/>
+        <string name="1" value="你先去消灭#b#o1120100##k，回收#b5个#k#b#t4032622##k。三眼章鱼在废都坠落危险区和废弃工地等地都可以找到。没时间了。一定要抓紧时间！"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="干嘛那么紧张？紧张也没办法帮你逃避任务，不是吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="真快！好了，快把印章给我。"/>
+      <imgdir name="yes">
+        <string name="0" value="还没结束。还有其他的印章需要回收。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="印章还没回收回来吗？没时间了。要快！"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2360">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="等了很久了吧？时候终于到了。雪姬小姐想见你。现在马上到废都来。我会把你送到飞花院。\r\n#L0##b飞花院？#l\n#k"/>
+      <string name="1" value="哎呀！忘了告诉你了。那是我们暗影双刀居住的地方，名叫#b飞花院#k。因此有些人也把我们叫做#b飞花团#k。总之，雪姬小姐就在那里。但是那里不是谁都可以去的，必须通过我才能过去。你现在获得了到那里去的资格。快到废都来找我吧。"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="我来把你送过去。详细的情况，你去问飞花院的#b西瓦#k吧。他是传说中的人物，据说会破坏掉碰到的一切东西。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="你想继续待在这里吗？还有事情没有完成吗？但是别忘了，你是暗影双刀。总有一天你得回到飞花院。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="哦，欢迎光临。我收到了红雅的消息。但是你怎么看起来这么弱啊？你叫#b#h0##k，对吧？我也听说了一些关于你的事情。身手很不错嘛。好的～我来简单介绍一下。"/>
+      <string name="1" value="首先我来介绍一下我们暗影双刀。我们是为了实现雪姬小姐的意志而聚集起来的一群人。达克鲁的所作所为太猖狂了。他成为黑暗领主的过程也充满了谜团。所有的事情都遮盖着一层纱……\r\n雪姬小姐认为是阵，他……啊！那是达克鲁的真名，是他暗杀了现代黑暗领主。所有的证据都指向他。"/>
+      <string name="2" value="所以我们认为阵没有资格成为废都的主人。我们所做的事情，就是为了改变这一切，夺回黑暗领主的位置，为先代黑暗领主报仇雪恨。"/>
+      <string name="3" value="所以我们把自己推到了悬崖边上，放下了盾牌，拿起了剑。虽然我们的每一天都很痛苦，没有人理解我们，但实现我们的正义的日子很快就要到来了。"/>
+      <string name="4" value="我好像太激动了。我想说的就是这些。其余的你去听延友的介绍吧。#b延友#k在上层，你上去看看吧。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="1"/>
+        <imgdir name="2"/>
+        <imgdir name="3"/>
+        <imgdir name="4"/>
+        <imgdir name="npc">
+          <string name="0" value="我来把你送过去。详细的情况，你去问飞花院的#b西瓦#k吧。他是传说中的人物，据说会破坏掉碰到的一切东西。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2361">
+    <imgdir name="0">
+      <string name="0" value="我好像太激动了。我想说的就是这些。其余的你去听延友的介绍吧。#b延友#k在上层，你上去看看吧。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="你应该去见见延友，向她了解更多的情况。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="你好，#b#h0##k，我叫延友。我经常听红雅哥哥说起你的事情。你能来到这里，一定是已经见过西瓦哥哥了吧？"/>
+      <string name="1" value="那样的话，我好像没什么好跟你说的了。不过关于雪姬姐姐，我有些事情要拜托你。\r\n你可能已经知道了，雪姬姐姐是先代黑暗领主的女儿。她和慈祥的先代黑暗领主……还有“阵”一起，度过了幸福的童年。“阵”是先代黑暗领主的得意弟子。"/>
+      <string name="2" value="但是有一天，先代黑暗领主却失踪了，什么话都没有留下。雪姬姐姐一直等着，希望父亲能够回来。而“阵”为了寻找老师，离开了村子。"/>
+      <string name="3" value="之后没过多久，“阵”就回来了，带着先代黑暗领主的遗物……并传达了他的死讯。人们把“阵”任命为下一任黑暗领主。但是雪姬姐姐无法理解发生的这一切，认为这一切都是谎言。"/>
+      <string name="4" value="但是有一天，有个过路的旅行者带来了一个惊人的消息，他说是“阵”害死了先代黑暗领主。从那时开始，雪姬姐姐决心复仇。她说要让“阵”让出黑暗领主的位子，把先代黑暗领主被害的真相告诉所有人。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="1"/>
+        <imgdir name="2"/>
+        <imgdir name="3"/>
+        <imgdir name="4"/>
+        <imgdir name="npc">
+          <string name="0" value="我没什么好说的了。其余的你去听延友的介绍吧。#b延友#k在上层，你上去看看吧。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2362">
+    <imgdir name="0">
+      <string name="0" value="我也不知道真相到底是什么。但是我最在意的，是雪姬姐姐因此很痛苦。虽然她表面上看上去很坚强，但是不管和达克鲁对抗还是不和他对抗，姐姐都很痛苦。#h0#，希望你能帮帮姐姐。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="你去见见姐姐吧。右边尽头就是姐姐的房间，姐姐就在里面。\r\n#i3800009#"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="我想你应该可以帮到她……"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="你终于来啦，#b#h0##k。我正在等你。这段时间，我经常听到你的事情。能够见到你，真让人激动。让你大老远地过来，真是辛苦了。我对你抱有很高的期待。希望你作为暗影双刀，能够更加努力。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="npc">
+          <string name="0" value="你去见见姐姐吧。右边尽头就是姐姐的房间，姐姐就在里面。r\n#i3800009#"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2363">
+    <imgdir name="0">
+      <string name="0" value="#b#h0##k，现在到了你觉醒为暗影双刀的时候了。做好心理准备了吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="很好。我很欣赏你的这种自信。要想觉醒成为暗影双刀，必须满足2个条件。\r\n第一，必须达到20级以上。\r\n第二，必须得到真正有资格的人才能拥有的传说中的宝物#b慧眼#k。"/>
+        <string name="1" value="慧眼是给人带来洞察力的宝物，它只会出现在主人的面前。从这里出去之后，沿着走廊向左走，可以到达珠房。在珠房里有很多放在垫子上的珠子。攻击那些珠子，珠子就会掉下来，并变得浑浊。"/>
+        <string name="2" value="打碎浑浊的珠子，可以获得慧眼。当然，如果你有资格成为慧眼的主人的话。慧眼很难得到，所以你必须努力，明白了吗？那就祝你好运。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="做好心理准备之后，请你过来找我。希望你不要让我等待太久。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="很好。我很欣赏你的这种自信。要想觉醒成为暗影双刀，必须满足2个条件。\r\n第一，必须达到20级以上。\r\n第二，必须得到真正有资格的人才能拥有的传说中的宝物#b慧眼#k。"/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="很好。我很欣赏你的这种自信。要想觉醒成为暗影双刀，必须满足2个条件。\r\n第一，必须达到20级以上。\r\n第二，必须得到真正有资格的人才能拥有的传说中的宝物#b慧眼#k。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2364">
+    <imgdir name="0">
+      <string name="0" value="现在你已经迈出了暗影双刀的第一步，你不想练习一下新技能吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="在飞花院地下，有一只我的宠物猫头鹰#b秀丽#k。虽然它不会说话，但是可以通过单词卡片和人交流。他是个很出色的训练教官。感兴趣的话，你可以去看看。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="如果你想继续一个人修炼，也没什么不可以……不过那会很困难。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="咕噜？咕噜噜噜噜噜噜！！\r\n#L0##b你在说什么啊？……#l\n#k"/>
+      <string name="1" value="咕噜，咕噜，咕噜！"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1"/>
+        <imgdir name="npc">
+          <string name="0" value="在飞花院地下，有一只我的宠物猫头鹰#b秀丽#k。虽然它不会说话，但是可以通过单词卡片和人交流。他是个很出色的训练教官。感兴趣的话，你可以去看看。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2365">
+    <imgdir name="0">
+      <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场1]，[影子刀客]，[50个]"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="咕噜噜噜噜噜～\r\n#b(秀丽伸出翅膀指着右边，好像是让我赶快过去。)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="咕~~~~!!!!!!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="咕噜～！咕噜噜噜噜！！\r\n#b(秀丽好像很高兴的样子，张开了翅膀。)#k"/>
+      <imgdir name="yes">
+        <string name="0" value="咕噜噜？！咕咕！\r\n#b(秀丽又叼出了3张单词卡片。)\r\n\r\n#e[下一次] ，[修炼]，[25级]"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="mob">
+          <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场1]，[影子刀客]，[50个]"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2366">
+    <imgdir name="0">
+      <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场2]，[强壮影子刀客]，[60个]"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="咕噜噜噜噜噜～\r\n#b(秀丽伸出翅膀指着右边，好像是让我赶快过去。)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="咕~~~~!!!!!!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="咕噜～！咕噜噜噜噜！！\r\n#b(秀丽好像很高兴的样子，张开了翅膀。)"/>
+      <imgdir name="yes">
+        <string name="0" value="咕噜噜？！咕咕！\r\n#b(秀丽叼出了2张单词卡片。)\r\n\r\n#e[秀丽]，[结束！]"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="mob">
+          <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场2]，[强壮影子刀客]，[60个]"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2367">
+    <imgdir name="0">
+      <string name="0" value="这段时间一直很闲吧？我有一个新任务要交给你。这是第七项任务。你应该已经听延友说过了……雪姬小姐正在调查先代黑暗领主的死因，因此希望能找到目击者。只要有了目击者，达克鲁就没什么话好说了。这次的任务就是寻找目击了先代黑暗领主死因的目击者。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="是不是觉得没什么头绪？这是很久以前的事情，你最好去问问年纪比较大的人。权达开的消息好像很灵通，由于工作上的原因，他需要和很多不同的人见面，我想最好先去问问他。任务完成后，你直接去向雪姬小姐报告。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="干嘛那么紧张？紧张也没办法帮你逃避任务，不是吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="听说这次的任务交给你负责。找到目击者了吗？\r\n#L0##b我去问了问勇士部落的麦吉。听说他和先代黑暗领主的好朋友崔斯坦关系很好，说不定知道什么有关先代黑暗领主的事情。#l\n#k"/>
+      <string name="1" value="是的，很有可能。\r\n#L0##b你从他那里打听到什么没有？ 他说先代黑暗领主接到了崔斯坦的邀请，和他一起到被诅咒的寺院封印魔王蝙蝠怪。但是他和崔斯坦走散了，当麦吉和崔斯坦到达的时候，看到的是先代黑暗领主冰冷的尸体。#l\n#k"/>
+      <string name="2" value="这么说，他什么都没看见？\r\n#L0##b他们在那里…看到了那个人，浑身都是血…#l\n#k"/>
+      <string name="3" value="他是谁…\r\n#L0##b他们说看见一个名字叫&quot;阵&quot;的少年站在那里#l\n#k"/>
+      <string name="4" value="果然…是他! 这一切的悲剧,都是从他开始的。既然找到了目击者，时候终于到了，我报仇的时候…"/>
+      <imgdir name="yes">
+        <string name="0" value="我想……我想一个人待一会儿。你先回去吧。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="4"/>
+        <imgdir name="default">
+          <string name="0" value="这是很久以前的事情，你最好去问问年纪比较大的人。权达开的消息好像很灵通，由于工作上的原因，他需要和很多不同的人见面，我想最好先去问问他。任务完成后，你直接去向雪姬小姐报告。"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="这是很久以前的事情，你最好去问问年纪比较大的人。权达开的消息好像很灵通，由于工作上的原因，他需要和很多不同的人见面，我想最好先去问问他。任务完成后，你直接去向雪姬小姐报告。"/>
+        </imgdir>
+        <imgdir name="quest">
+          <string name="0" value="我通过西瓦交给你的任务完成了吗？真希望能快点知道结果。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2368">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="快过来！好久不见！今天你来有什么事吗？是找到什么宝物箱了吗？\r\n#L0##b之前你跟我说过先代黑暗领主的事情，对吧？我想了解一下详细的情况……#l\n#k"/>
+      <string name="1" value="你想知道有关先代黑暗领主的事情？嗯……这个……我也知道得不是很多……啊！听说先代黑暗领主和英雄崔斯坦是莫逆之交！崔斯坦曾经到废都来找过先代黑暗领主。你可以去问问#b勇士部落的麦吉#k。听说他和崔斯坦的关系很好，说不定会知道有关先代黑暗领主的事情。"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="麦吉经常待在勇士部落最高的悬崖上，应该很容易找到。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="这个嘛……除了麦吉之外，我想不起别的人了。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="有什么事吗？如果不是什么重要的事情，请不要来妨碍我冥想。\r\n#L0##b我有件事想问你。#l\n#k"/>
+      <string name="1" value="问题？希望你问得简单一点。\r\n#L0##b你知道先代黑暗领主的事情吗？#l\n#k"/>
+      <string name="2" value="先代黑暗领主？你是谁，为什么要问我这些？你到底是什么人……\r\n#L0##b我是受他的女儿之托而来。#l\n#k"/>
+      <string name="3" value="他的女儿……好吧，我就把我知道的告诉你吧。但是我知道的不一定就是事实，因为连我也不知道那天的真相。\r\n#L0##b明白。#l\n#k"/>
+      <string name="4" value="当时，为了封印醒来的魔王蝙蝠怪，我和崔斯坦一起出发前往被诅咒的寺院，并向崔斯坦的好友先代黑暗领主发出了求助的信息。但是在经过火焰之地的时候，我们遭到了凶恶的野猪们的袭击，被拖了很长的时间。等我们赶到被诅咒的寺院的时候，看到先代黑暗领主的尸体躺在地上，旁边站着一个拿着剑的浑身是血的少年。我知道的只是这些。"/>
+      <imgdir name="yes">
+        <string name="0" value="不知道到底发生了什么事，少年一言不发，只说自己叫“阵”之后，就抱着先代黑暗领主的身体消失了。那是我最后一次见到他们。在那之后，就再也没有听到过少年和先代黑暗领主的消息。后来，特里斯坦封印了魔王蝙蝠怪，但自己也牺牲了。人们只记住了特里斯坦。我知道的已经全部告诉你了。你回去吧。我很累……如果你还有话说，就和那个叫女儿的人说吧。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="answer" value="1"/>
+        </imgdir>
+        <imgdir name="4"/>
+        <imgdir name="npc">
+          <string name="0" value="麦吉经常待在勇士部落最高的悬崖上，应该很容易找到。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2369">
+    <imgdir name="0">
+      <string name="0" value="自从你告诉我麦吉说的话之后，我就一天都没有睡过好觉。我决心从现在开始正式向达克鲁宣战。我一定要让他流着眼泪在我面前忏悔！但是……在这之前……我想拜托你一件事。你应该不会拒绝我吧？"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="达克鲁现在还不知道自己的命运，在他所在的地方有一间密室。那个房间里有我父亲留下的#b日记#k。那里很快就会变成战场，请你帮我把那本日记拿回来。\r\n要想进入密室，必须进入#b废都酒吧#k吧台后面的一扇不起眼的小门。请小心不要让达克鲁发觉。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="是你让我的心情无法平静。既然我决定发动战争，这就是全体暗影双刀的事情。你还不明白吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="我应该跟你说过，让你达到30级以后再来找我的吧？"/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="达克鲁现在还不知道自己的命运，在他所在的地方有一间密室。那个房间里有我父亲留下的#b日记#k。那里很快就会变成战场，请你帮我把那本日记拿回来。\r\n要想进入密室，必须进入#b废都酒吧#k吧台后面的一扇不起眼的小门。请小心不要让达克鲁发觉。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2370">
+    <imgdir name="0">
+      <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场3]，[影子双刀]，[70个]"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="咕噜噜噜噜噜～\r\n#b(秀丽伸出翅膀指着右边，好像是让我赶快过去。)"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="咕~~~~!!!!!!"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="咕噜？! 咕噜噜噜噜！！\r\n#b(秀丽好像很高兴的样子，张开了翅膀。)"/>
+      <imgdir name="yes">
+        <string name="0" value="咕噜噜？！咕咕！"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="mob">
+          <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场3]，[影子双刀]，[70个]"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2371">
+    <imgdir name="0">
+      <string name="0" value="你好，#b#h0##k……雪姬姐姐看了先代黑暗领主的日记之后，一直闭门不出，什么人都不想见。姐姐应该需要一些时间来调整自己的心情，对吧？在先代黑暗领主去世之前，姐姐和“阵”的关系一直很好……喜欢的人突然变成了憎恨的对象，让她感到非常痛苦。"/>
+      <string name="1" value="但是现在得知那种憎恨全都是因为误会……我担心姐姐会失去活下去的勇气。所以我想为雪姬姐姐准备一份礼物，你愿意帮我吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="1"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="姐姐喜欢养花，尤其喜欢黄色的郁金香。据说火焰之地的火野猪喜欢黄色郁金香，经常把它带在身上。请你帮我去火野猪身上搜集#b20个#k#b黄色郁金香#k。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="我担心姐姐会一直这样不吃不喝。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="哇-！这些郁金香真的很新鲜。看到这些花之后，姐姐一定会打起精神来的。谢谢你帮助我。#h0#，我以后一定会报答你的。"/>
+      <imgdir name="yes">
+        <string name="0" value="需要帮助的时候，请跟我说。我希望能报答你的恩惠。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="item">
+          <string name="0" value="据说火焰之地的火野猪喜欢黄色郁金香，经常把它带在身上。请你帮我去火野猪身上搜集#b20个#k#b黄色郁金香#k。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2372">
+    <imgdir name="0">
+      <string name="0" value="我好像彷徨了太长的时间。事实上，现在我都不知道到底什么是真相……你走了之后，我想了很多。但是我还不能去见达克鲁。还有，我必须为暗影双刀的将来考虑。"/>
+      <string name="1" value="这段时间，我一直都想着如何推翻达克鲁，虽然我们一直躲在阴暗处，得不到人们的认可，但我没有太在意。但是现在我们必须获得所有人的认可。请你马上到#b冰峰雪域#k的长老公馆去见见#b艾瑞克#k。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="1"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="如果他能认可我们，暗影双刀就有了新的未来。请你作为我的……不，作为我们的使者，去见见他。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="身为暗影双刀，你也感觉很彷徨吗？好吧，我给你一点时间。相信等你平静下来之后，一定会来找我的……"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="你让我感觉既熟悉又陌生。你到底是谁？\r\n#L0##b我代表全体暗影双刀，来这里找你。#l\n#k"/>
+      <string name="1" value="暗影双刀……我知道你们。非常特别的飞侠……在憎恨的阴影中长大的人……你来找我有什么事吗？\r\n#L0##b我来找你，是想让你认可我们的存在。#l\n#k"/>
+      <string name="2" value="想得到我的认可……吗？……你们不是和正统继承人达克鲁一向势不两立吗？让我怎么能认可你们呢？\r\n#L0##b这一切全都是因为误会。我们决定开拓新的未来。反对达克鲁的事情，现在已经画上了休止符。所有的误会都已经解开。#l\n#k"/>
+      <string name="3" value="新的未来……有意思。好吧，我给你一个机会。"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="3"/>
+        <imgdir name="npc">
+          <string name="0" value="如果他能认可我们，暗影双刀就有了新的未来。请你作为我的……不，作为我们的使者，去见见他。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2373">
+    <imgdir name="0">
+      <string name="0" value="如果你能通过我的考试，我就认可你和暗影双刀。如果能得到我的认可，你们就能开始全新的人生了。你愿意接受我的考试吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="生活在冰峰雪域的雪原上的#b白狼#k是有名的白色猎人。它们之所以被称为猎人，是因为它们非常凶残、非常危险。它们给冰峰雪域的居民们造成了很多危害。你去消灭#b100只白狼#k，然后搜集#b50个白狼之尾#k作为战利品带回来。这就是我的考试。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="你不愿意接受考试？刚才的气魄到哪里去了？总之，如果你不愿意接受考试，我就无法认可你们。是你自己拒绝了我给你的机会。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="你做到了。看来我只能认可你的努力和意志了。雪姬……她好像培养了一群了不起的人才。好吧。我在此正式认可你和暗影双刀。但是请不要过分自满。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="item">
+          <string name="0" value="生活在冰峰雪域的雪原上的#b白狼#k是有名的白色猎人。它们之所以被称为猎人，是因为它们非常凶残、非常危险。它们给冰峰雪域的居民们造成了很多危害。你去消灭100只白狼，然后搜集#b50个白狼之尾#k作为战利品带回来。这就是我的考试。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2374">
+    <imgdir name="0">
+      <string name="0" value="帮我把这封信交给雪姬。你一定很想知道其中的内容吧？等你把信交给雪姬之后就知道了。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="希望你能安全地回到金银岛。我觉得回去见雪姬之前，你最好先升到55级。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="这是你自己努力得到的东西，你想放弃吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="default">
+          <string name="0" value="别忘了一定要升到55级以上……"/>
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="帮我把信交给雪姬。"/>
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="拿到艾瑞克的回信了吗？"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="lost">
+        <string name="0" value="你把我的信给弄丢了。没想到你这么不小心。我再给你写一封，这次一定要放好。"/>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2377">
+    <imgdir name="0">
+      <string name="0" value="对了，刚好想起来，有件事我想拜托你。你愿意帮我吗？问题是那些#b木妖#k。它们平时很乖，但有时也会给人捣乱。"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="你去帮我教训一下那些木妖。在上次去过的#b废都坠落危险区#k，可以见到#b炎海#k教官。他负责帮助低等级的飞侠们进行修炼。通过他进入飞侠修炼场，就能见到#b木妖#k了。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="你……我刚刚开始对你有点信任，你连这点小事都不愿意帮我吗？真让人失望。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="这么快就解决了吗？没想到你还挺能干的。"/>
+      <imgdir name="yes">
+        <string name="0" value="很好。希望你继续努力。今后能继续为飞侠做事。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="mob">
+          <string name="0" value="#b木妖#k的事情还没处理好吗？这对你来说太难了吗？"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2378">
+    <imgdir name="0">
+      <string name="0" value="现在放心还太早。各个地方还有很多剩下的印章。准备好执行下一个任务了吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="好的，你去消灭#b#o1210103##k，回收#b5个#k#b#t4032621##k。蓝水灵可以在#b魔法森林的大木林#k地区找到。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="不要像个胆小鬼一样。其他任务你不是都完成了吗？如果中途放弃，雪姬小姐是绝对不会允许的。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="#t4032621#拿回来了吗？"/>
+      <imgdir name="yes">
+        <string name="0" value="好的，你做的很好。完成任务的速度也越来越快了。非常好。呵呵。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="item">
+          <string name="0" value="必须回收#b5个#k#b#t4032621:##k。快！"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2379">
+    <imgdir name="0">
+      <string name="0" value="多亏了你，撤退计划差不多快完成了。你做好执行下一个任务的准备了吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="这次要对付的家伙叫#b蝙蝠#k。这次还是回收#b5个#k#b#t4032623:##k。蝙蝠在废都地铁环乘区聚居生活。快点出发吧！"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="什么？你想放弃？请你想想暗影双刀的未来。你必须完成这个任务！"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="哦，#b#t4032623##k全部收回来了吗？"/>
+      <imgdir name="yes">
+        <string name="0" value="太好了。老实说，我也没想到你能完成得这么出色。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0"/>
+        <imgdir name="item">
+          <string name="0" value="#b5个#t4032623##k还没找到吗？你一定可以做到。快去搜集吧。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2380">
+    <imgdir name="0">
+      <string name="0" value="好的，现在只剩下最后一个任务了。只要完成了这个任务，我们就能完美地撤退了。准备好了吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="这次的对象是#b黑木妖#k。在勇士部落的#b北部岩山地区#k可以见到它们。你去消灭它们，回收#b5个#t4032624##k。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="干嘛那么紧张？紧张也没办法帮你逃避任务，不是吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="很好，终于完成了。快把最后的印章交给我吧。"/>
+      <imgdir name="yes">
+        <string name="0" value="让我们就在这里分手吧。我要先把印章送回去。不过你很快就会收到消息的。为什么？你是真不知道还是装糊涂？你为暗影双刀做了这么多事情，雪姬一定不会把你放着不管的。你很快就会正式成为暗影双刀，我们很快就会再见面的。再见。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="我说过，是#b5个#t4032624##k。你没听清楚我的话吗？快点去回收。没时间了！"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2381">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="但是不知道为什么他一直待在废都酒吧里不出来。他会等所有的人全都睡着之后偷偷出来吗？\r\n#L0##b我也不知道。#l\n#k"/>
+      <string name="1" value="这种神秘感是达克鲁的魅力所在，不过他是不是隐藏着什么大秘密呢？啊，当然我当然不会因为这种事情而对他表示不满，但是我对别人的秘密很感兴趣，所以我才会问你。你愿意帮我打听一下吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="最近村里的人对小偷蘑菇仔议论纷纷，不知道是不是出了什么事。你能帮我去问问#b后街吉姆#k吗？"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="你听完了我的话，却不愿意接受我的请求吗？我还以为我们已经是好朋友了呢……"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="嗨！你想知道什么呢？别担心。在这里，我可是消息灵通人士。我知道你不会无缘无故地跑来找我的！\r\n#L0##b没什么别的事情。因为你对后街的事情比较了解，所以想问问你知不知道小偷蘑菇仔的事情。#l\n#k"/>
+      <string name="1" value="怎么？你大老远地跑过来，就是想问这种事？"/>
+      <imgdir name="yes">
+        <string name="0" value="小偷蘑菇仔嘛……听了之后你可能会很失望，其实它没什么了不起的。最多是制造制造恶作剧，是个很无聊的家伙。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="关于小偷蘑菇仔的事情，你最好去问问#b后街吉姆#k。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2382">
+    <imgdir name="0">
+      <string name="0" value="从某一天开始，它就在废都各地大肆盗窃。但奇怪的是，谁都不知道它偷走了什么东西。不久前，它还把手伸向了达克鲁的东西……达克鲁之所以会气急败坏地抓它，可能就是因为这件事……"/>
+      <string name="1" value="有趣的是，达克鲁并没有透露丢失的是什么东西。总之，最近在废都的居民中间，有些人对达克鲁没能抓到小偷蘑菇仔非常不满。当然，他们不敢当面说出来。"/>
+      <string name="2" value="好了，情报就是这些！再见，朋友！什么？你想知道达克鲁的年龄？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="那你最好去问问#b权达开#k。那样的话，说不定就能知道达克鲁的年龄。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="是我听错了吗？没事的话，就快走吧！"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="你找我有事？真是的，你想和我说什么啊？\r\n#L0##b达克鲁的年纪有多大了？#l\n#k"/>
+      <string name="1" value="达克鲁的年纪？偶尔也会有人来问我这个问题。外地人都以为达克鲁是一个人，其实达克鲁是黑暗领主的意思，是指废都的长老。"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="我不是说过了吗？达克鲁的年龄你应该去问#b权达开#k。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2383">
+    <imgdir name="0">
+      <string name="0" value="现在的黑暗领主……是第8代吗？好像是的。先代黑暗领主突然消失后，他的弟子就成为了新的黑暗领主，人们称他为达克鲁。他的年龄应该不大。"/>
+      <string name="1" value="现在想起来，先代黑暗领主突然失踪的事情，至今还有很多疑点。某一天，他突然消失了。他好像有一个女儿，那个孩子之后也失去了消息。这件事真的很奇怪。\r\n"/>
+      <string name="2" value="等等，你不就是红雅一直在寻找的#h0#吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="2">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="我的记忆力果然没错。快去见见#b红雅#k吧。他好像有什么急事找你。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="#h0#，红雅应该是在找你。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <int name="ask" value="1"/>
+      <string name="0" value="好的，他们对达克鲁的看法怎样？\r\n#L0##b大家都很信任达克鲁，但由于最近发生的小偷蘑菇仔事件和之前的先代黑暗领主突然失踪的事件，人们好像对他抱有很多疑问。#l\n#k"/>
+      <string name="1" value="很好，我们得到了非常有用的情报。俗话说，千里之堤，溃于蚁穴。辛苦你了。这次任务完成得非常漂亮。你先回去，等待接受下一个任务。"/>
+      <imgdir name="yes">
+        <string name="0" value="如果被人看到你和我说话，说不定会引起别人的怀疑。暂时你必须装作不认识我！"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+        <imgdir name="npc">
+          <string name="0" value="#b红雅#k正在急着找你。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2384">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="糟了，糟了。这可怎么办呢？\r\n#L0##b发生什么事了？你的脸色看上去不太好。#l\n#k"/>
+      <string name="1" value="雪姬小姐最近一直睡不着觉，我非常担心。她说晚上经常梦见幽灵，让她没办法睡觉。我暂时必须待在这里，你能帮我去让那些幽灵睡觉吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="她好像是梦见叫做幽灵的东西。进入废都地铁深处，就可以看到#b幽灵#k。呃，你只要把那里的幽灵消灭掉就行。"/>
+        <string name="1" value="如果你没办法让它们睡觉的话，去那里消灭掉#r10个幽灵#k也行。当然，怎么选择是你的自由。我相信你。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="你一点都不担心雪姬小姐吗？"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="啊，你成功地让幽灵睡觉了吗？当然，把它们消灭掉也可以，呵呵。"/>
+      <imgdir name="yes">
+        <string name="0" value="好的，让你大老远地跑一趟，真是辛苦了。喝一杯凉爽的药水吧。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="mob">
+          <string name="0" value="我不是让你去让幽灵睡觉的吗？没有自信的话，消灭掉#r10个幽灵#k也可以！进入废都地铁深处，应该就能见到它们了。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2385">
+    <imgdir name="0">
+      <string name="0" value="#h0#！你这么快就听说了吗？是的，虽然消灭了幽灵，但雪姬小姐还是睡不着。看来好像是因为身体太弱了。我想为小姐准备一点补药，你觉得怎么样？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="从很久以前开始，废都的居民们中间就流传着一种效果非常好的补药。那就是用三眼章鱼触角煮的汤。据说用新鲜的三眼章鱼触角经过四天四夜熬成的汤，连死人喝了都能活过来。"/>
+        <string name="1" value="我想给小姐熬制补药，你去帮我搜集#b10个三眼章鱼触角#k吧。到右边的……工地去，应该就能看到三眼章鱼。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="小姐生病了的话，我们所有的努力就白费了。"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="这么快就搜集到三眼章鱼触角了吗？材料的新鲜程度非常重要。快把东西给我吧。"/>
+      <imgdir name="yes">
+        <string name="0" value="哦，我还是第一次看到这么新鲜的三眼章鱼触角。接下去就是要花四天四夜时间熬药了。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="从这里往右走，在工地那里可以看到很多#r三眼章鱼#k。你去帮我搜集#b10个三眼章鱼触角#k."/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="2386">
+    <imgdir name="0">
+      <int name="ask" value="1"/>
+      <string name="0" value="#h0#，你来的正好。\r\n#L0##b有什么事吗？#l\n#k"/>
+      <string name="1" value="我想了一下，差点忘了一件非常重要的事。补药中必须要添加药草。我要在这里照看补药，你能快点帮我去搜集一些药草吗？"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+          <int name="answer" value="1"/>
+          <int name="flip" value="1"/>
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="你从废都右边的传送口出去，经过六岔路口，到达勇士部落风沙山丘之后，可以看到很多黑木妖。你去那里打猎#r黑木妖#k，搜集#b10个叶子#k。必须在药熬好之前回来。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="没有药草的话，就没办法熬制补药……"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <string name="0" value="啊！回来啦。我怕火灭掉，所以一直在这里扇风。快把药草给我。"/>
+      <imgdir name="yes">
+        <string name="0" value="呼，这样就行了。我得赶快把药熬好，给雪姬小姐送过去。接下去我还有一个任务要交给你，你过一会儿再来找我吧。"/>
+      </imgdir>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="item">
+          <string name="0" value="从废都右边的传送口出去，经过六岔路口，到达勇士部落风沙山丘之后，就能看到黑木妖了。你去帮我打猎#r黑木妖#k，搜集#b10个叶子#k。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
   <imgdir name="2400">
     <imgdir name="0">
       <string name="0" value="祝贺你来进行战士的转职！在你身上，我看到了一名堂堂正正的战士的影子。但是目前好像还差了一点。为了成为强大的战士，你最好先去修炼场进行修炼。我来告诉你修炼场在什么地方。怎么样？"/>
@@ -58113,6 +59250,107 @@
     <imgdir name="0"/>
     <imgdir name="1"/>
   </imgdir>
+  <imgdir name="10610">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="10611">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="10612">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="10613">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="10614">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="10615">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="10616">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="10617">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="10618">
+    <imgdir name="0">
+    </imgdir>
+    <imgdir name="1">
+    </imgdir>
+  </imgdir>
+  <imgdir name="10619">
+    <imgdir name="0">
+      <string name="0" value="你好！大家翘首以盼的新职业#b#e暗影双刀#n#k终于发布了。比影子更快！比黑暗更强！敬请期待暗影双刀今后的表现。"/>
+      <string name="1" value="如果你能在15分钟内保管好我给你的黑色羽毛，就可以变成发光的羽毛。到时把羽毛还给我，我可以在#b经验值2倍增益#k和#b掉落率2倍增益#k中，为你施加想要的增益。\r\n#i2450018# #t2450018#\n#i2022694# #t2022694#"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+        <imgdir name="1">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="那就让我们开始吧！"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="每天可以参加一次，请不要错过机会～"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="如果你能在15分钟内保管好我给你的黑色羽毛，就可以变成发光的羽毛。到时把羽毛还给我，我可以在#b经验值2倍增益#k和#b掉落率2倍增益#k中，为你施加想要的增益。\r\n#i2450018# #t2450018# or #i2022694# #t2022694#"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
+  <imgdir name="10620">
+    <imgdir name="0">
+      <string name="0" value="传说中的暗影双刀终于出现了！关于飞花团和暗影双刀，还有很多未解之谜，但是我卡珊德拉大人一定会把它们一一解开！呵呵呵呵呵！我的情报员们已经去搜集他们的情报了。#b#h0#！#k我看你好像很闲的样子，你能帮我一个忙吗？辛苦费非常丰厚，不过要看我的心情。"/>
+      <imgdir name="stop">
+        <imgdir name="0">
+        </imgdir>
+      </imgdir>
+      <imgdir name="yes">
+        <string name="0" value="我忠实的情报员们把搜集到的和暗影双刀及飞花团有关的#b一级秘密#k藏在了怪物身上。要是被别人知道了的话，就糟了。你去帮我把那些文件拿回来。一次回收#b20个#k应该就差不多了。我的情报员们会利用冒险岛的所有怪物隐藏文件，所以搜索范围可能有点大。你在打猎的时候一定要小心一点。"/>
+      </imgdir>
+      <imgdir name="no">
+        <string name="0" value="我本来想给你一个赚钱的机会，没想到你这么不珍惜机会！"/>
+      </imgdir>
+    </imgdir>
+    <imgdir name="1">
+      <imgdir name="stop">
+        <imgdir name="item">
+          <string name="0" value="我忠实的情报员们把搜集到的和暗影双刀及飞花团有关的#b一级秘密#k藏在了怪物身上。要是被别人知道了的话，就糟了。你去帮我把那些文件拿回来。一次回收#b20个#k应该就差不多了。我的情报员们会利用冒险岛的所有怪物隐藏文件，所以搜索范围可能有点大。你在打猎的时候一定要小心一点。"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+  </imgdir>
   <imgdir name="19000">
     <imgdir name="0"/>
     <imgdir name="1"/>
@@ -68461,585 +69699,6 @@
       </imgdir>
       <imgdir name="yes">
         <string name="0" value="相信有了鳄鱼相伴，比起一般的旅游应该开心100倍吧！"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2367">
-    <imgdir name="0">
-      <string name="0" value="这段时间一直很闲吧？我有一个新任务要交给你。这是第七项任务。你应该已经听延友说过了……雪姬小姐正在调查先代黑暗领主的死因，因此希望能找到目击者。只要有了目击者，达克鲁就没什么话好说了。这次的任务就是寻找目击了先代黑暗领主死因的目击者。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="是不是觉得没什么头绪？这是很久以前的事情，你最好去问问年纪比较大的人。权达开的消息好像很灵通，由于工作上的原因，他需要和很多不同的人见面，我想最好先去问问他。任务完成后，你直接去向雪姬小姐报告。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="干嘛那么紧张？紧张也没办法帮你逃避任务，不是吗？"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <int name="ask" value="1"/>
-      <string name="0" value="听说这次的任务交给你负责。找到目击者了吗？\r\n#L0##b我去问了问勇士部落的麦吉。听说他和先代黑暗领主的好朋友崔斯坦关系很好，说不定知道什么有关先代黑暗领主的事情。#l\n#k"/>
-      <string name="1" value="是的，很有可能。\r\n#L0##b你从他那里打听到什么没有？ 他说先代黑暗领主接到了崔斯坦的邀请，和他一起到被诅咒的寺院封印魔王蝙蝠怪。但是他和崔斯坦走散了，当麦吉和崔斯坦到达的时候，看到的是先代黑暗领主冰冷的尸体。#l\n#k"/>
-      <string name="2" value="这么说，他什么都没看见？\r\n#L0##b他们在那里…看到了那个人，浑身都是血…#l\n#k"/>
-      <string name="3" value="他是谁…\r\n#L0##b他们说看见一个名字叫&quot;阵&quot;的少年站在那里#l\n#k"/>
-      <string name="4" value="果然…是他! 这一切的悲剧,都是从他开始的。既然找到了目击者，时候终于到了，我报仇的时候…"/>
-      <imgdir name="yes">
-        <string name="0" value="我想……我想一个人待一会儿。你先回去吧。"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="1">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="2">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="3">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="4"/>
-        <imgdir name="default">
-          <string name="0" value="这是很久以前的事情，你最好去问问年纪比较大的人。权达开的消息好像很灵通，由于工作上的原因，他需要和很多不同的人见面，我想最好先去问问他。任务完成后，你直接去向雪姬小姐报告。"/>
-        </imgdir>
-        <imgdir name="npc">
-          <string name="0" value="这是很久以前的事情，你最好去问问年纪比较大的人。权达开的消息好像很灵通，由于工作上的原因，他需要和很多不同的人见面，我想最好先去问问他。任务完成后，你直接去向雪姬小姐报告。"/>
-        </imgdir>
-        <imgdir name="quest">
-          <string name="0" value="我通过西瓦交给你的任务完成了吗？真希望能快点知道结果。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2371">
-    <imgdir name="0">
-      <string name="0" value="你好，#b#h0##k……雪姬姐姐看了先代黑暗领主的日记之后，一直闭门不出，什么人都不想见。姐姐应该需要一些时间来调整自己的心情，对吧？在先代黑暗领主去世之前，姐姐和“阵”的关系一直很好……喜欢的人突然变成了憎恨的对象，让她感到非常痛苦。"/>
-      <string name="1" value="但是现在得知那种憎恨全都是因为误会……我担心姐姐会失去活下去的勇气。所以我想为雪姬姐姐准备一份礼物，你愿意帮我吗？"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="1"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="姐姐喜欢养花，尤其喜欢黄色的郁金香。据说火焰之地的火野猪喜欢黄色郁金香，经常把它带在身上。请你帮我去火野猪身上搜集#b20个#k#b黄色郁金香#k。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="我担心姐姐会一直这样不吃不喝。"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="哇-！这些郁金香真的很新鲜。看到这些花之后，姐姐一定会打起精神来的。谢谢你帮助我。#h0#，我以后一定会报答你的。"/>
-      <imgdir name="yes">
-        <string name="0" value="需要帮助的时候，请跟我说。我希望能报答你的恩惠。"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="item">
-          <string name="0" value="据说火焰之地的火野猪喜欢黄色郁金香，经常把它带在身上。请你帮我去火野猪身上搜集#b20个#k#b黄色郁金香#k。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2360">
-    <imgdir name="0">
-      <int name="ask" value="1"/>
-      <string name="0" value="等了很久了吧？时候终于到了。雪姬小姐想见你。现在马上到废都来。我会把你送到飞花院。\r\n#L0##b飞花院？#l\n#k"/>
-      <string name="1" value="哎呀！忘了告诉你了。那是我们暗影双刀居住的地方，名叫#b飞花院#k。因此有些人也把我们叫做#b飞花团#k。总之，雪姬小姐就在那里。但是那里不是谁都可以去的，必须通过我才能过去。你现在获得了到那里去的资格。快到废都来找我吧。"/>
-      <imgdir name="stop">
-        <imgdir name="0">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="1"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="我来把你送过去。详细的情况，你去问飞花院的#b西瓦#k吧。他是传说中的人物，据说会破坏掉碰到的一切东西。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="你想继续待在这里吗？还有事情没有完成吗？但是别忘了，你是暗影双刀。总有一天你得回到飞花院。"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="哦，欢迎光临。我收到了红雅的消息。但是你怎么看起来这么弱啊？你叫#b#h0##k，对吧？我也听说了一些关于你的事情。身手很不错嘛。好的～我来简单介绍一下。"/>
-      <string name="1" value="首先我来介绍一下我们暗影双刀。我们是为了实现雪姬小姐的意志而聚集起来的一群人。达克鲁的所作所为太猖狂了。他成为黑暗领主的过程也充满了谜团。所有的事情都遮盖着一层纱……\r\n雪姬小姐认为是阵，他……啊！那是达克鲁的真名，是他暗杀了现代黑暗领主。所有的证据都指向他。"/>
-      <string name="2" value="所以我们认为阵没有资格成为废都的主人。我们所做的事情，就是为了改变这一切，夺回黑暗领主的位置，为先代黑暗领主报仇雪恨。"/>
-      <string name="3" value="所以我们把自己推到了悬崖边上，放下了盾牌，拿起了剑。虽然我们的每一天都很痛苦，没有人理解我们，但实现我们的正义的日子很快就要到来了。"/>
-      <string name="4" value="我好像太激动了。我想说的就是这些。其余的你去听延友的介绍吧。#b延友#k在上层，你上去看看吧。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="1"/>
-        <imgdir name="2"/>
-        <imgdir name="3"/>
-        <imgdir name="4"/>
-        <imgdir name="npc">
-          <string name="0" value="我来把你送过去。详细的情况，你去问飞花院的#b西瓦#k吧。他是传说中的人物，据说会破坏掉碰到的一切东西。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2361">
-    <imgdir name="0">
-      <string name="0" value="我好像太激动了。我想说的就是这些。其余的你去听延友的介绍吧。#b延友#k在上层，你上去看看吧。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="你应该去见见延友，向她了解更多的情况。"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="你好，#b#h0##k，我叫延友。我经常听红雅哥哥说起你的事情。你能来到这里，一定是已经见过西瓦哥哥了吧？"/>
-      <string name="1" value="那样的话，我好像没什么好跟你说的了。不过关于雪姬姐姐，我有些事情要拜托你。\r\n你可能已经知道了，雪姬姐姐是先代黑暗领主的女儿。她和慈祥的先代黑暗领主……还有“阵”一起，度过了幸福的童年。“阵”是先代黑暗领主的得意弟子。"/>
-      <string name="2" value="但是有一天，先代黑暗领主却失踪了，什么话都没有留下。雪姬姐姐一直等着，希望父亲能够回来。而“阵”为了寻找老师，离开了村子。"/>
-      <string name="3" value="之后没过多久，“阵”就回来了，带着先代黑暗领主的遗物……并传达了他的死讯。人们把“阵”任命为下一任黑暗领主。但是雪姬姐姐无法理解发生的这一切，认为这一切都是谎言。"/>
-      <string name="4" value="但是有一天，有个过路的旅行者带来了一个惊人的消息，他说是“阵”害死了先代黑暗领主。从那时开始，雪姬姐姐决心复仇。她说要让“阵”让出黑暗领主的位子，把先代黑暗领主被害的真相告诉所有人。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="1"/>
-        <imgdir name="2"/>
-        <imgdir name="3"/>
-        <imgdir name="4"/>
-        <imgdir name="npc">
-          <string name="0" value="我没什么好说的了。其余的你去听延友的介绍吧。#b延友#k在上层，你上去看看吧。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2365">
-    <imgdir name="0">
-      <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场1]，[影子刀客]，[50个]"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="咕噜噜噜噜噜～\r\n#b(秀丽伸出翅膀指着右边，好像是让我赶快过去。)"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="咕~~~~!!!!!!"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="咕噜～！咕噜噜噜噜！！\r\n#b(秀丽好像很高兴的样子，张开了翅膀。)#k"/>
-      <imgdir name="yes">
-        <string name="0" value="咕噜噜？！咕咕！\r\n#b(秀丽又叼出了3张单词卡片。)\r\n\r\n#e[下一次] ，[修炼]，[25级]"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="mob">
-          <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场1]，[影子刀客]，[50个]"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2363">
-    <imgdir name="0">
-      <string name="0" value="#b#h0##k，现在到了你觉醒为暗影双刀的时候了。做好心理准备了吗？"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="很好。我很欣赏你的这种自信。要想觉醒成为暗影双刀，必须满足2个条件。\r\n第一，必须达到20级以上。\r\n第二，必须得到真正有资格的人才能拥有的传说中的宝物#b慧眼#k。"/>
-        <string name="1" value="慧眼是给人带来洞察力的宝物，它只会出现在主人的面前。从这里出去之后，沿着走廊向左走，可以到达珠房。在珠房里有很多放在垫子上的珠子。攻击那些珠子，珠子就会掉下来，并变得浑浊。"/>
-        <string name="2" value="打碎浑浊的珠子，可以获得慧眼。当然，如果你有资格成为慧眼的主人的话。慧眼很难得到，所以你必须努力，明白了吗？那就祝你好运。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="做好心理准备之后，请你过来找我。希望你不要让我等待太久。"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <imgdir name="stop">
-        <imgdir name="default">
-          <string name="0" value="很好。我很欣赏你的这种自信。要想觉醒成为暗影双刀，必须满足2个条件。\r\n第一，必须达到20级以上。\r\n第二，必须得到真正有资格的人才能拥有的传说中的宝物#b慧眼#k。"/>
-        </imgdir>
-        <imgdir name="item">
-          <string name="0" value="很好。我很欣赏你的这种自信。要想觉醒成为暗影双刀，必须满足2个条件。\r\n第一，必须达到20级以上。\r\n第二，必须得到真正有资格的人才能拥有的传说中的宝物#b慧眼#k。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2366">
-    <imgdir name="0">
-      <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场2]，[强壮影子刀客]，[60个]"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="咕噜噜噜噜噜～\r\n#b(秀丽伸出翅膀指着右边，好像是让我赶快过去。)"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="咕~~~~!!!!!!"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="咕噜～！咕噜噜噜噜！！\r\n#b(秀丽好像很高兴的样子，张开了翅膀。)"/>
-      <imgdir name="yes">
-        <string name="0" value="咕噜噜？！咕咕！\r\n#b(秀丽叼出了2张单词卡片。)\r\n\r\n#e[秀丽]，[结束！]"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="mob">
-          <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场2]，[强壮影子刀客]，[60个]"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2368">
-    <imgdir name="0">
-      <int name="ask" value="1"/>
-      <string name="0" value="快过来！好久不见！今天你来有什么事吗？是找到什么宝物箱了吗？\r\n#L0##b之前你跟我说过先代黑暗领主的事情，对吧？我想了解一下详细的情况……#l\n#k"/>
-      <string name="1" value="你想知道有关先代黑暗领主的事情？嗯……这个……我也知道得不是很多……啊！听说先代黑暗领主和英雄崔斯坦是莫逆之交！崔斯坦曾经到废都来找过先代黑暗领主。你可以去问问#b勇士部落的麦吉#k。听说他和崔斯坦的关系很好，说不定会知道有关先代黑暗领主的事情。"/>
-      <imgdir name="stop">
-        <imgdir name="0">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="1"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="麦吉经常待在勇士部落最高的悬崖上，应该很容易找到。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="这个嘛……除了麦吉之外，我想不起别的人了。"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <int name="ask" value="1"/>
-      <string name="0" value="有什么事吗？如果不是什么重要的事情，请不要来妨碍我冥想。\r\n#L0##b我有件事想问你。#l\n#k"/>
-      <string name="1" value="问题？希望你问得简单一点。\r\n#L0##b你知道先代黑暗领主的事情吗？#l\n#k"/>
-      <string name="2" value="先代黑暗领主？你是谁，为什么要问我这些？你到底是什么人……\r\n#L0##b我是受他的女儿之托而来。#l\n#k"/>
-      <string name="3" value="他的女儿……好吧，我就把我知道的告诉你吧。但是我知道的不一定就是事实，因为连我也不知道那天的真相。\r\n#L0##b明白。#l\n#k"/>
-      <string name="4" value="当时，为了封印醒来的魔王蝙蝠怪，我和崔斯坦一起出发前往被诅咒的寺院，并向崔斯坦的好友先代黑暗领主发出了求助的信息。但是在经过火焰之地的时候，我们遭到了凶恶的野猪们的袭击，被拖了很长的时间。等我们赶到被诅咒的寺院的时候，看到先代黑暗领主的尸体躺在地上，旁边站着一个拿着剑的浑身是血的少年。我知道的只是这些。"/>
-      <imgdir name="yes">
-        <string name="0" value="不知道到底发生了什么事，少年一言不发，只说自己叫“阵”之后，就抱着先代黑暗领主的身体消失了。那是我最后一次见到他们。在那之后，就再也没有听到过少年和先代黑暗领主的消息。后来，特里斯坦封印了魔王蝙蝠怪，但自己也牺牲了。人们只记住了特里斯坦。我知道的已经全部告诉你了。你回去吧。我很累……如果你还有话说，就和那个叫女儿的人说吧。"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0">
-          <int name="answer" value="1"/>
-        </imgdir>
-        <imgdir name="1">
-          <int name="answer" value="1"/>
-        </imgdir>
-        <imgdir name="2">
-          <int name="answer" value="1"/>
-        </imgdir>
-        <imgdir name="3">
-          <int name="answer" value="1"/>
-        </imgdir>
-        <imgdir name="4"/>
-        <imgdir name="npc">
-          <string name="0" value="麦吉经常待在勇士部落最高的悬崖上，应该很容易找到。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2352">
-    <imgdir name="0">
-      <string name="0" value="关于你潜入的事情，我已经向雪姬小姐做了报告。她说你能成功潜入，是一件好事，但是达克鲁没有把所有的技能都教给你，这一点很奇怪。\r\n所以我们确定了你的第二项任务。怎么样？做好准备了吗？"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="第二项任务是为了今后可以自由活动，必须获得达克鲁的信任。怎么才能获得他的信任？连这都要我告诉你？嗯……如果你能解决他的烦恼，他对你的信任应该就会提高一点。好好干。任务完成后，别忘了向我报告。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="干嘛那么紧张？紧张也没办法帮你逃避任务，不是吗？"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <int name="ask" value="1"/>
-      <string name="0" value="怎么样，#b#h0##k？获得达克鲁的信任了吗？\r\n#L0##b不知道，好像对我的印象好了一点。#l\n#k"/>
-      <string name="1" value="是吧？很好，这次的任务就到此结束。过于表现自己可能也会露出马脚，一定要注意。"/>
-      <imgdir name="yes">
-        <string name="0" value="下一个任务最好等你达到12级之后再做。在那之前，一定要像现在一样，尽量不要引人注目……要经常注意有没有人跟踪。"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="1"/>
-        <imgdir name="quest">
-          <string name="0" value="第二项任务是为了今后可以自由活动，必须获得达克鲁的信任。怎么才能获得他的信任？连这都要我告诉你？嗯……如果你能解决他的烦恼，他对你的信任应该就会提高一点。好好干。任务完成后，别忘了向我报告。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2370">
-    <imgdir name="0">
-      <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场3]，[影子双刀]，[70个]"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="咕噜噜噜噜噜～\r\n#b(秀丽伸出翅膀指着右边，好像是让我赶快过去。)"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="咕~~~~!!!!!!"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="咕噜？! 咕噜噜噜噜！！\r\n#b(秀丽好像很高兴的样子，张开了翅膀。)"/>
-      <imgdir name="yes">
-        <string name="0" value="咕噜噜？！咕咕！"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="mob">
-          <string name="0" value="咕噜？\r\n#b(秀丽叼出了3张单词卡片)\r\n\r\n#e[修炼场3]，[影子双刀]，[70个]"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2379">
-    <imgdir name="0">
-      <string name="0" value="多亏了你，撤退计划差不多快完成了。你做好执行下一个任务的准备了吗？"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="这次要对付的家伙叫#b蝙蝠#k。这次还是回收#b5个#k#b#t4032623:##k。蝙蝠在废都地铁环乘区聚居生活。快点出发吧！"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="什么？你想放弃？请你想想暗影双刀的未来。你必须完成这个任务！"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="哦，#b#t4032623##k全部收回来了吗？"/>
-      <imgdir name="yes">
-        <string name="0" value="太好了。老实说，我也没想到你能完成得这么出色。"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="item">
-          <string name="0" value="#b5个#t4032623##k还没找到吗？你一定可以做到。快去搜集吧。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2362">
-    <imgdir name="0">
-      <string name="0" value="我也不知道真相到底是什么。但是我最在意的，是雪姬姐姐因此很痛苦。虽然她表面上看上去很坚强，但是不管和达克鲁对抗还是不和他对抗，姐姐都很痛苦。#h0#，希望你能帮帮姐姐。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="你去见见姐姐吧。右边尽头就是姐姐的房间，姐姐就在里面。\r\n#i3800009#"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="我想你应该可以帮到她……"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="你终于来啦，#b#h0##k。我正在等你。这段时间，我经常听到你的事情。能够见到你，真让人激动。让你大老远地过来，真是辛苦了。我对你抱有很高的期待。希望你作为暗影双刀，能够更加努力。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="npc">
-          <string name="0" value="你去见见姐姐吧。右边尽头就是姐姐的房间，姐姐就在里面。r\n#i3800009#"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2378">
-    <imgdir name="0">
-      <string name="0" value="现在放心还太早。各个地方还有很多剩下的印章。准备好执行下一个任务了吗？"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="好的，你去消灭#b#o1210103##k，回收#b5个#k#b#t4032621##k。蓝水灵可以在#b魔法森林的大木林#k地区找到。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="不要像个胆小鬼一样。其他任务你不是都完成了吗？如果中途放弃，雪姬小姐是绝对不会允许的。"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="#t4032621#拿回来了吗？"/>
-      <imgdir name="yes">
-        <string name="0" value="好的，你做的很好。完成任务的速度也越来越快了。非常好。呵呵。"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="item">
-          <string name="0" value="必须回收#b5个#k#b#t4032621:##k。快！"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2364">
-    <imgdir name="0">
-      <string name="0" value="现在你已经迈出了暗影双刀的第一步，你不想练习一下新技能吗？"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="在飞花院地下，有一只我的宠物猫头鹰#b秀丽#k。虽然它不会说话，但是可以通过单词卡片和人交流。他是个很出色的训练教官。感兴趣的话，你可以去看看。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="如果你想继续一个人修炼，也没什么不可以……不过那会很困难。"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <int name="ask" value="1"/>
-      <string name="0" value="咕噜？咕噜噜噜噜噜噜！！\r\n#L0##b你在说什么啊？……#l\n#k"/>
-      <string name="1" value="咕噜，咕噜，咕噜！"/>
-      <imgdir name="stop">
-        <imgdir name="0">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="1"/>
-        <imgdir name="npc">
-          <string name="0" value="在飞花院地下，有一只我的宠物猫头鹰#b秀丽#k。虽然它不会说话，但是可以通过单词卡片和人交流。他是个很出色的训练教官。感兴趣的话，你可以去看看。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2374">
-    <imgdir name="0">
-      <string name="0" value="帮我把这封信交给雪姬。你一定很想知道其中的内容吧？等你把信交给雪姬之后就知道了。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="希望你能安全地回到金银岛。我觉得回去见雪姬之前，你最好先升到55级。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="这是你自己努力得到的东西，你想放弃吗？"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <imgdir name="stop">
-        <imgdir name="default">
-          <string name="0" value="别忘了一定要升到55级以上……"/>
-        </imgdir>
-        <imgdir name="npc">
-          <string name="0" value="帮我把信交给雪姬。"/>
-        </imgdir>
-        <imgdir name="item">
-          <string name="0" value="拿到艾瑞克的回信了吗？"/>
-        </imgdir>
-      </imgdir>
-      <imgdir name="lost">
-        <string name="0" value="你把我的信给弄丢了。没想到你这么不小心。我再给你写一封，这次一定要放好。"/>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2373">
-    <imgdir name="0">
-      <string name="0" value="如果你能通过我的考试，我就认可你和暗影双刀。如果能得到我的认可，你们就能开始全新的人生了。你愿意接受我的考试吗？"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="生活在冰峰雪域的雪原上的#b白狼#k是有名的白色猎人。它们之所以被称为猎人，是因为它们非常凶残、非常危险。它们给冰峰雪域的居民们造成了很多危害。你去消灭#b100只白狼#k，然后搜集#b50个白狼之尾#k作为战利品带回来。这就是我的考试。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="你不愿意接受考试？刚才的气魄到哪里去了？总之，如果你不愿意接受考试，我就无法认可你们。是你自己拒绝了我给你的机会。"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="你做到了。看来我只能认可你的努力和意志了。雪姬……她好像培养了一群了不起的人才。好吧。我在此正式认可你和暗影双刀。但是请不要过分自满。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="item">
-          <string name="0" value="生活在冰峰雪域的雪原上的#b白狼#k是有名的白色猎人。它们之所以被称为猎人，是因为它们非常凶残、非常危险。它们给冰峰雪域的居民们造成了很多危害。你去消灭100只白狼，然后搜集#b50个白狼之尾#k作为战利品带回来。这就是我的考试。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2377">
-    <imgdir name="0">
-      <string name="0" value="对了，刚好想起来，有件事我想拜托你。你愿意帮我吗？问题是那些#b木妖#k。它们平时很乖，但有时也会给人捣乱。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="你去帮我教训一下那些木妖。在上次去过的#b废都坠落危险区#k，可以见到#b炎海#k教官。他负责帮助低等级的飞侠们进行修炼。通过他进入飞侠修炼场，就能见到#b木妖#k了。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="你……我刚刚开始对你有点信任，你连这点小事都不愿意帮我吗？真让人失望。"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <string name="0" value="这么快就解决了吗？没想到你还挺能干的。"/>
-      <imgdir name="yes">
-        <string name="0" value="很好。希望你继续努力。今后能继续为飞侠做事。"/>
-      </imgdir>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="mob">
-          <string name="0" value="#b木妖#k的事情还没处理好吗？这对你来说太难了吗？"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2369">
-    <imgdir name="0">
-      <string name="0" value="自从你告诉我麦吉说的话之后，我就一天都没有睡过好觉。我决心从现在开始正式向达克鲁宣战。我一定要让他流着眼泪在我面前忏悔！但是……在这之前……我想拜托你一件事。你应该不会拒绝我吧？"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="达克鲁现在还不知道自己的命运，在他所在的地方有一间密室。那个房间里有我父亲留下的#b日记#k。那里很快就会变成战场，请你帮我把那本日记拿回来。\r\n要想进入密室，必须进入#b废都酒吧#k吧台后面的一扇不起眼的小门。请小心不要让达克鲁发觉。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="是你让我的心情无法平静。既然我决定发动战争，这就是全体暗影双刀的事情。你还不明白吗？"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <imgdir name="stop">
-        <imgdir name="default">
-          <string name="0" value="我应该跟你说过，让你达到30级以后再来找我的吧？"/>
-        </imgdir>
-        <imgdir name="item">
-          <string name="0" value="达克鲁现在还不知道自己的命运，在他所在的地方有一间密室。那个房间里有我父亲留下的#b日记#k。那里很快就会变成战场，请你帮我把那本日记拿回来。\r\n要想进入密室，必须进入#b废都酒吧#k吧台后面的一扇不起眼的小门。请小心不要让达克鲁发觉。"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-  </imgdir>
-  <imgdir name="2372">
-    <imgdir name="0">
-      <string name="0" value="我好像彷徨了太长的时间。事实上，现在我都不知道到底什么是真相……你走了之后，我想了很多。但是我还不能去见达克鲁。还有，我必须为暗影双刀的将来考虑。"/>
-      <string name="1" value="这段时间，我一直都想着如何推翻达克鲁，虽然我们一直躲在阴暗处，得不到人们的认可，但我没有太在意。但是现在我们必须获得所有人的认可。请你马上到#b冰峰雪域#k的长老公馆去见见#b艾瑞克#k。"/>
-      <imgdir name="stop">
-        <imgdir name="0"/>
-        <imgdir name="1"/>
-      </imgdir>
-      <imgdir name="yes">
-        <string name="0" value="如果他能认可我们，暗影双刀就有了新的未来。请你作为我的……不，作为我们的使者，去见见他。"/>
-      </imgdir>
-      <imgdir name="no">
-        <string name="0" value="身为暗影双刀，你也感觉很彷徨吗？好吧，我给你一点时间。相信等你平静下来之后，一定会来找我的……"/>
-      </imgdir>
-    </imgdir>
-    <imgdir name="1">
-      <int name="ask" value="1"/>
-      <string name="0" value="你让我感觉既熟悉又陌生。你到底是谁？\r\n#L0##b我代表全体暗影双刀，来这里找你。#l\n#k"/>
-      <string name="1" value="暗影双刀……我知道你们。非常特别的飞侠……在憎恨的阴影中长大的人……你来找我有什么事吗？\r\n#L0##b我来找你，是想让你认可我们的存在。#l\n#k"/>
-      <string name="2" value="想得到我的认可……吗？……你们不是和正统继承人达克鲁一向势不两立吗？让我怎么能认可你们呢？\r\n#L0##b这一切全都是因为误会。我们决定开拓新的未来。反对达克鲁的事情，现在已经画上了休止符。所有的误会都已经解开。#l\n#k"/>
-      <string name="3" value="新的未来……有意思。好吧，我给你一个机会。"/>
-      <imgdir name="stop">
-        <imgdir name="0">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="1">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="2">
-          <int name="answer" value="1"/>
-          <int name="flip" value="1"/>
-        </imgdir>
-        <imgdir name="3"/>
-        <imgdir name="npc">
-          <string name="0" value="如果他能认可我们，暗影双刀就有了新的未来。请你作为我的……不，作为我们的使者，去见见他。"/>
-        </imgdir>
       </imgdir>
     </imgdir>
   </imgdir>
