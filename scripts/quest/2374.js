@@ -2,6 +2,8 @@
     Dual Blade quest 2374 -- English copy.
     Transcribed from scripts-zh-CN/quest/2374.js line by line: same guards, same quest calls,
     same ordering. Only the text differs.
+    Flow: the letter(4032619) is granted by Act group 0 and consumed by Act group 1 --
+    end() no longer removes it again.
     (Original notes, in Chinese:)
       暗影双刀三转任务 2374（艾瑞克的密信）
       对齐 gms-95：双刀(subJob=1) 55级 持艾瑞克密信(4032619) → 三转 432 双刀侠
@@ -10,29 +12,8 @@
 var status = -1;
 
 function start(mode, type, selection) {
-    if (mode == -1) {
-        qm.dispose();
-        return;
-    }
-    if (mode == 1) {
-        status++;
-    } else {
-        status--;
-    }
-    if (status == 0) {
-        if (qm.getPlayer().getSubJob() != 1) {
-            qm.sendOk("This is not the path for you.");
-            qm.dispose();
-            return;
-        }
-        qm.sendNext("(Eric places a sealed letter in your hand.) This is the key to the Dual Blader's path. Your skill stands at the point of transformation.");
-    } else if (status == 1) {
-        qm.sendAcceptDecline("When you are ready, bring this letter back. I will open the third advancement trial for you.");
-    } else if (status == 2) {
-        qm.forceStartQuest();
-        qm.sendNext("Finish Eric's trial and bring the letter back.");
-        qm.dispose();
-    }
+    // 2374 has no startscript, so the engine never calls start(); no-op guard only.
+    qm.dispose();
 }
 
 function end(mode, type, selection) {
@@ -57,7 +38,7 @@ function end(mode, type, selection) {
             qm.changeJobById(432);   // 3rd advancement -> Dual Blader
             qm.forceCompleteQuest();
             qm.gainExp(30000);
-            qm.gainItem(4032619, -1);  // consume Eric's letter
+            // the letter is consumed by Act group 1 of quest 2374; do not remove it again here
             qm.sendNext("Congratulations, Dual Blader. Your blades can now tear the dark apart.");
             qm.dispose();
         }

@@ -2,6 +2,8 @@
     Dual Blade quest 2363 -- English copy.
     Transcribed from scripts-zh-CN/quest/2363.js line by line: same guards, same quest calls,
     same ordering. Only the text differs.
+    Flow: the Glass Bead(2430071) is granted by Act group 0, breaking it grants the
+    Insight Eye(4032616), and the Eye is consumed by Act group 1 -- end() no longer removes it.
     (Original notes, in Chinese:)
       暗影双刀觉醒任务 2363（觉醒时刻）
       对齐 gms-95：双刀(subJob=1) 20级 持慧眼(4032616) 完成觉醒 → 转 430 见习刀客
@@ -10,36 +12,8 @@
 var status = -1;
 
 function start(mode, type, selection) {
-    if (mode == -1) {
-        qm.dispose();
-        return;
-    }
-    if (mode == 1) {
-        status++;
-    } else {
-        status--;
-    }
-    if (status == 0) {
-        if (qm.getPlayer().getSubJob() != 1) {
-            qm.sendOk("This is not the path for you.");
-            qm.dispose();
-            return;
-        }
-        qm.sendNext("(Snowlily studies your eyes.) You have passed every trial I set... I think it is time you learned the truth.");
-    } else if (status == 1) {
-        qm.sendNextPrev("Long ago there were warriors who wielded twin blades. They walked in the dark, guarding corners of this world no one knows. And now the one who inherits their will... is you.");
-    } else if (status == 2) {
-        qm.sendAcceptDecline("Take this Insight Eye; it will guide you onto the path of the Dual Blade. Will you accept this power and its burden?");
-    } else if (status == 3) {
-        if (!qm.canHold(4032616, 1)) {
-            qm.sendOk("Please make room in your inventory for the Insight Eye.");
-            qm.dispose();
-            return;
-        }
-        qm.gainItem(4032616, 1);
-        qm.sendNext("Very good. You are a Blade Recruit now. Go to Eric for the trial that follows.");
-        qm.dispose();
-    }
+    // 2363 has no startscript, so the engine never calls start(); no-op guard only.
+    qm.dispose();
 }
 
 function end(mode, type, selection) {
@@ -65,7 +39,7 @@ function end(mode, type, selection) {
             qm.changeJobById(430);   // awakening -> Blade Recruit
             qm.forceCompleteQuest();
             qm.gainExp(5000);
-            qm.gainItem(4032616, -1);  // consume the Insight Eye
+            qm.gainItem(4032616, -1);  // consume the Insight Eye (this quest has an endscript: Act group 1 never runs)
             qm.sendNext("Congratulations, Blade Recruit. From now on the twin blades and your fate are one.");
             qm.dispose();
         }

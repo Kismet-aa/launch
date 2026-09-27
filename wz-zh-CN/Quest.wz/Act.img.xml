@@ -6866,7 +6866,14 @@
     </imgdir>
   </imgdir>
   <imgdir name="2363">
-    <imgdir name="0"/>
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="2430071"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
     <imgdir name="1">
       <imgdir name="item">
         <imgdir name="0">
@@ -6908,7 +6915,14 @@
     </imgdir>
   </imgdir>
   <imgdir name="2369">
-    <imgdir name="0"/>
+    <imgdir name="0">
+      <imgdir name="item">
+        <imgdir name="0">
+          <int name="id" value="4032617"/>
+          <int name="count" value="1"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
     <imgdir name="1">
       <imgdir name="item">
         <imgdir name="0">

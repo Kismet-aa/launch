@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<imgdir name="9001019.img">
+  <imgdir name="info">
+    <int name="bodyAttack" value="1"/>
+    <int name="level" value="33"/>
+    <int name="maxHP" value="1500"/>
+    <int name="maxMP" value="60"/>
+    <int name="speed" value="10"/>
+    <int name="PADamage" value="246"/>
+    <int name="PDDamage" value="70"/>
+    <int name="MADamage" value="229"/>
+    <int name="MDDamage" value="80"/>
+    <int name="acc" value="25"/>
+    <int name="eva" value="8"/>
+    <int name="exp" value="0"/>
+    <int name="undead" value="0"/>
+    <int name="pushed" value="150"/>
+    <float name="fs" value="10.0"/>
+    <int name="summonType" value="1"/>
+    <int name="boss" value="1"/>
+    <int name="hpRecovery" value="15"/>
+    <int name="mpRecovery" value="10"/>
+    <int name="hideName" value="1"/>
+    <int name="mobType" value="6"/>
+  </imgdir>
+  <imgdir name="stand">
+    <canvas name="0" width="1" height="1">
+      <vector name="origin" x="0" y="0"/>
+    </canvas>
+  </imgdir>
+</imgdir>

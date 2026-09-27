@@ -2,7 +2,7 @@
     The unnamed sender (NPC 1057006)
     Where: not placed on any map; reaches the player by owl letter (2350/2351)
     Quests: gives 2 / takes 0
-    A selection goes to cm.startQuest / cm.completeQuest; whether the requirements are met is the server answering.
+    A selection goes to cm.startQuest / cm.completeQuest; the menu gates them through Quest.canStart/canComplete first.
 */
 var status = -1;
 
@@ -28,6 +28,32 @@ function dualMenuText(options) {
 }
 
 /** 此刻真正可接/可交的任务;条件是否满足由服务端回答。 */
+/** This NPC's id (the script file is named after it). */
+var kSelfNpcId = 1057006;
+
+/**
+ * Server-side check "can this quest be accepted right now" (level / prerequisite / item / NPC).
+ * NOTE: cm.startQuest actually calls forceStart (skips every requirement), so the gate must be here.
+ */
+function dualCanAccept(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canStart(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
+/** Server-side check "can this quest be handed in right now" (cm.completeQuest is forceComplete too). */
+function dualCanTake(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canComplete(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
 function dualBuildMenu() {
     var options = [];
     var picks = [];
@@ -37,11 +63,11 @@ function dualBuildMenu() {
             continue;                                  // 双刀专属,别的职业不显示
         }
         if (pick.kind == 'end') {
-            if (cm.isQuestStarted(pick.id)) {
+            if (dualCanTake(pick.id)) {
                 picks.push(pick);
                 options.push('Hand in: ' + pick.label);
             }
-        } else if (!cm.isQuestStarted(pick.id) && !cm.isQuestCompleted(pick.id)) {
+        } else if (dualCanAccept(pick.id)) {
             picks.push(pick);
             options.push('Accept: ' + pick.label);
         }
@@ -69,11 +95,20 @@ function dualPick(selection) {
     }
     var pick = duelPicks[selection];
     if (pick.kind == 'end') {
+        if (!dualCanTake(pick.id)) {
+            cm.sendOk('Cannot hand in yet - item, level or prerequisite requirements are not met.');
+            cm.dispose();
+            return;
+        }
         if (cm.completeQuest(pick.id)) {
             cm.sendOk('Quest complete. Well done.');
         } else {
             cm.sendOk('Something is still missing... come back once you have it.');
         }
+    } else if (!dualCanAccept(pick.id)) {
+        cm.sendOk('Cannot accept yet - level, job or prerequisite requirements are not met.');
+        cm.dispose();
+        return;
     } else if (cm.startQuest(pick.id)) {
         cm.sendOk('Quest accepted. Take care out there.');
     } else {

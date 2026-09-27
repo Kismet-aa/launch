@@ -8195,6 +8195,10 @@
         <string name="name" value="Crystal Chest"/>
         <string name="desc" value="A chest full of items that&apos;s sure to excite anyone who sees it. Open it by August 31st, 2009, or it&apos;ll disappear."/>
     </imgdir>
+    <imgdir name="2430071">
+        <string name="name" value="浑浊的玻璃珠"/>
+        <string name="desc" value="表面浑浊，看不到里面的玻璃珠。必须双击将它打碎，才能知道里面是什么东西。也许装的是慧眼。"/>
+    </imgdir>
     <imgdir name="2450000">
         <string name="name" value="Hunter&apos;s Luck"/>
         <string name="desc" value="For 30 minutes, doubles your EXP from hunting."/>

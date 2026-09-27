@@ -112,6 +112,19 @@
       <int name="rx0" value="-261" />
       <int name="rx1" value="-161" />
     </imgdir>
+    <imgdir name="1">
+      <string name="type" value="n" />
+      <string name="id" value="1057000" />
+      <int name="x" value="-120" />
+      <int name="y" value="149" />
+      <int name="mobTime" value="0" />
+      <int name="f" value="0" />
+      <int name="hide" value="0" />
+      <int name="fh" value="45" />
+      <int name="cy" value="152" />
+      <int name="rx0" value="-170" />
+      <int name="rx1" value="-70" />
+    </imgdir>
   </imgdir>
   <imgdir name="reactor">
   </imgdir>

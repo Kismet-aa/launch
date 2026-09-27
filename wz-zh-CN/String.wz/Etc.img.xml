@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <imgdir name="Etc.img" indent="2" media="NONE">
   <imgdir name="Etc">
+    <imgdir name="4032620">
+      <string name="name" value="秘密地图"/>
+      <string name="desc" value="标记着勇士部落某个地方的秘密地图碎片。搜集20个之后，好像可以拼成完整的地图。"/>
+    </imgdir>
+    <imgdir name="4032621">
+      <string name="name" value="蓝水灵的暗影双刀印章"/>
+      <string name="desc" value="设置在蓝水灵身上的暗影双刀印章。"/>
+    </imgdir>
+    <imgdir name="4032622">
+      <string name="name" value="三眼章鱼的暗影双刀印章"/>
+      <string name="desc" value="设置在三眼章鱼身上的暗影双刀印章。"/>
+    </imgdir>
+    <imgdir name="4032623">
+      <string name="name" value="蝙蝠的暗影双刀印章"/>
+      <string name="desc" value="设置在蝙蝠身上的暗影双刀印章。"/>
+    </imgdir>
+    <imgdir name="4032624">
+      <string name="name" value="黑木妖的暗影双刀印章"/>
+      <string name="desc" value="设置在黑木妖身上的暗影双刀印章。"/>
+    </imgdir>
+    <imgdir name="4032629">
+      <string name="name" value="一朵郁金香"/>
+      <string name="desc" value="火野猪心爱的黄色郁金香。搜集20朵，然后交给延友吧。"/>
+    </imgdir>
+    <imgdir name="4032616">
+      <string name="name" value="慧眼"/>
+      <string name="desc" value="可以洞察一切的传说中的东西。把它交给雪姬吧。"/>
+    </imgdir>
+    <imgdir name="4032617">
+      <string name="name" value="先代黑暗领主的日记本"/>
+      <string name="desc" value="雪姬的父亲先代黑暗领主留下的日记本。上面写着他生前的故事，但是用暗号写成，看不懂其中的内容。"/>
+    </imgdir>
+    <imgdir name="4032619">
+      <string name="name" value="寄给雪姬的信"/>
+      <string name="desc" value="长老艾瑞克寄给雪姬的信。为了保密，最好不要打开。"/>
+    </imgdir>
     <imgdir name="4000000">
       <string name="name" value="蓝色蜗牛壳"/>
       <string name="desc" value="蓝色蜗牛的壳。"/>

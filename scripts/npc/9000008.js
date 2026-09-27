@@ -22,6 +22,58 @@ function dualMenuText(options) {
 }
 
 /** 此刻真正可接/可交的任务;条件是否满足由服务端回答。 */
+/** This NPC's id (the script file is named after it). */
+var kSelfNpcId = 9000008;
+
+/**
+ * Server-side check "can this quest be accepted right now" (level / prerequisite / item / NPC).
+ * NOTE: cm.startQuest actually calls forceStart (skips every requirement), so the gate must be here.
+ */
+function dualCanAccept(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canStart(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
+/** Server-side check "can this quest be handed in right now" (cm.completeQuest is forceComplete too). */
+function dualCanTake(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canComplete(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
+/**
+ * 交付台词（取自 gms-95 Quest.wz/Say.img 组1；本服务端只有中文数据，英文脚本同样使用中文台词）。
+ * 转职任务（2363/2369/2374）无 Say 数据，台词取自任务脚本 end()。
+ */
+var dualEndLines = {
+    2382: '你找我有事？真是的，你想和我说什么啊？\r\n#L0##b达克鲁的年纪有多大了？#l\n#k\r\n\r\n达克鲁的年纪？偶尔也会有人来问我这个问题。外地人都以为达克鲁是一个人，其实达克鲁是黑暗领主的意思，是指废都的长老。'
+};
+
+/**
+ * 正常完成任务（替代 cm.completeQuest / forceComplete）：
+ *   cm.completeQuest 只改任务状态（不执行 Act、不跑脚本）→ 菜单交付是"假完成"，拿不到奖励，
+ *   有 endscript 的转职任务也不会转职。这里走 Quest.complete：过 canComplete 后执行 Act 组1
+ *   （发经验/物品、扣除物品）。转职任务由调用方先内联转职，物品消耗仍由 Act 负责。
+ * 返回 0=成功，-1=失败。
+ */
+function dualCompleteQuest(qid) {
+    try {
+        var Quest = Java.type('org.gms.server.quest.Quest');
+        Quest.getInstance(qid).complete(cm.getPlayer(), kSelfNpcId);
+        return 0;
+    } catch (e) {
+        return -1;
+    }
+}
+
+
 function dualBuildMenu() {
     var options = [];
     var picks = [];
@@ -31,11 +83,11 @@ function dualBuildMenu() {
             continue;                                  // 双刀专属,别的职业不显示
         }
         if (pick.kind == 'end') {
-            if (cm.isQuestStarted(pick.id)) {
+            if (dualCanTake(pick.id)) {
                 picks.push(pick);
                 options.push('Hand in: ' + pick.label);
             }
-        } else if (!cm.isQuestStarted(pick.id) && !cm.isQuestCompleted(pick.id)) {
+        } else if (dualCanAccept(pick.id)) {
             picks.push(pick);
             options.push('Accept: ' + pick.label);
         }
@@ -63,11 +115,31 @@ function dualPick(selection) {
     }
     var pick = duelPicks[selection];
     if (pick.kind == 'end') {
-        if (cm.completeQuest(pick.id)) {
-            cm.sendOk('Quest complete. Well done.');
-        } else {
-            cm.sendOk('Something is still missing... come back once you have it.');
+        if (!dualCanTake(pick.id)) {
+            cm.sendOk('Cannot hand in yet - item, level or prerequisite requirements are not met.');
+            cm.dispose();
+            return;
         }
+        if (pick.id == 2363 && cm.getPlayer().getSubJob() == 1) {
+            // advancement quest: item consumption is handled by Quest.complete (Act group 1)
+            cm.changeJobById(430);
+            cm.gainExp(5000);
+        } else if (pick.id == 2369 && cm.getPlayer().getSubJob() == 1) {
+            cm.changeJobById(431);
+            cm.gainExp(10000);
+        } else if (pick.id == 2374 && cm.getPlayer().getSubJob() == 1) {
+            cm.changeJobById(432);
+            cm.gainExp(30000);
+        }
+        if (dualCompleteQuest(pick.id) == 0) {
+            cm.sendOk(dualEndLines[pick.id] || 'Quest complete. Well done.');
+        } else {
+            cm.sendOk('Looks like something is still missing... come back once the requirements are met.');
+        }
+    } else if (!dualCanAccept(pick.id)) {
+        cm.sendOk('Cannot accept yet - level, job or prerequisite requirements are not met.');
+        cm.dispose();
+        return;
     } else if (cm.startQuest(pick.id)) {
         cm.sendOk('Quest accepted. Take care out there.');
     } else {

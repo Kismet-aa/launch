@@ -22,7 +22,60 @@ function dualMenuText(options) {
     return text;
 }
 
-/** 此刻真正可接/可交的任务;条件是否满足由服务端回答。 */
+/** 此刻真正可接/可交的任务;条件已由菜单用 Quest.canStart/canComplete 先把关。 */
+/** 本 NPC 的编号（脚本文件名即 NPC ID）。 */
+var kSelfNpcId = 1052001;
+
+/**
+ * 服务端判定"此刻真的能接"：等级 / 前置任务 / 物品 / NPC 条件全由 Quest.canStart 给出。
+ * 注意 cm.startQuest 实际走的是 forceStart（跳过所有条件），所以必须在这里先把关。
+ */
+function dualCanAccept(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canStart(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
+/** 服务端判定"此刻真的能交"：cm.completeQuest 同样是 forceComplete（跳过条件）。 */
+function dualCanTake(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canComplete(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
+/**
+ * 交付台词（取自 gms-95 Quest.wz/Say.img 组1；本服务端只有中文数据，英文脚本同样使用中文台词）。
+ * 转职任务（2363/2369/2374）无 Say 数据，台词取自任务脚本 end()。
+ */
+var dualEndLines = {
+    2353: '终于回来啦。找到可疑的蘑菇仔了吗？\r\n#L0##b嗯……没发现可疑的蘑菇仔。很遗憾，没有任何的成果。#l\n#k\r\n\r\n是吗？没关系。我早就知道没这么容易找到的。不管怎样，你愿意站出来帮助我，看来是个比较值得信任的人。你帮了我的大忙。\r\n\r\n今后有什么事情的话，我会向你请求帮助的。那就拜托你了。',
+    2377: '这么快就解决了吗？没想到你还挺能干的。\r\n\r\n很好。希望你继续努力。今后能继续为飞侠做事。'
+};
+
+/**
+ * 正常完成任务（替代 cm.completeQuest / forceComplete）：
+ *   cm.completeQuest 只改任务状态（不执行 Act、不跑脚本）→ 菜单交付是"假完成"，拿不到奖励，
+ *   有 endscript 的转职任务也不会转职。这里走 Quest.complete：过 canComplete 后执行 Act 组1
+ *   （发经验/物品、扣除物品）。转职任务由调用方先内联转职，物品消耗仍由 Act 负责。
+ * 返回 0=成功，-1=失败。
+ */
+function dualCompleteQuest(qid) {
+    try {
+        var Quest = Java.type('org.gms.server.quest.Quest');
+        Quest.getInstance(qid).complete(cm.getPlayer(), kSelfNpcId);
+        return 0;
+    } catch (e) {
+        return -1;
+    }
+}
+
+
 function dualBuildMenu() {
     var options = [];
     var picks = [];
@@ -32,11 +85,11 @@ function dualBuildMenu() {
             continue;                                  // 双刀专属,别的职业不显示
         }
         if (pick.kind == 'end') {
-            if (cm.isQuestStarted(pick.id)) {
+            if (dualCanTake(pick.id)) {
                 picks.push(pick);
                 options.push('交付：' + pick.label);
             }
-        } else if (!cm.isQuestStarted(pick.id) && !cm.isQuestCompleted(pick.id)) {
+        } else if (dualCanAccept(pick.id)) {
             picks.push(pick);
             options.push('接取：' + pick.label);
         }
@@ -64,11 +117,31 @@ function dualPick(selection) {
     }
     var pick = duelPicks[selection];
     if (pick.kind == 'end') {
-        if (cm.completeQuest(pick.id)) {
-            cm.sendOk('任务完成，辛苦了。');
+        if (!dualCanTake(pick.id)) {
+            cm.sendOk('还不能交付 —— 物品、等级或前置条件还没满足。');
+            cm.dispose();
+            return;
+        }
+        if (pick.id == 2363 && cm.getPlayer().getSubJob() == 1) {
+            // 转职任务：物品消耗由下面的 Quest.complete（Act 组1）负责，这里补转职与经验
+            cm.changeJobById(430);
+            cm.gainExp(5000);
+        } else if (pick.id == 2369 && cm.getPlayer().getSubJob() == 1) {
+            cm.changeJobById(431);
+            cm.gainExp(10000);
+        } else if (pick.id == 2374 && cm.getPlayer().getSubJob() == 1) {
+            cm.changeJobById(432);
+            cm.gainExp(30000);
+        }
+        if (dualCompleteQuest(pick.id) == 0) {
+            cm.sendOk(dualEndLines[pick.id] || '任务完成，辛苦了。');
         } else {
             cm.sendOk('看起来还差一些东西……条件满足之后再来找我。');
         }
+    } else if (!dualCanAccept(pick.id)) {
+        cm.sendOk('还不能接取 —— 等级、职业或前置条件还没满足。');
+        cm.dispose();
+        return;
     } else if (cm.startQuest(pick.id)) {
         cm.sendOk('任务已接下，路上小心。');
     } else {
@@ -113,8 +186,12 @@ spawnPnpcFee = 7000000;
 jobType = 4;
 
 function start() {
-    if (dualShowMenu()) {
-        return;
+    // 暗影双刀：老角色兜底 —— 已转职飞侠/双刀线且"第一项任务 - 潜入"(2351)仍在进行中时，
+    // 对话只补记"潜入成功"进度（修复"进度从未写入"的历史数据），
+    // 任务完成由玩家回红雅处手动交付（原版流程）。
+    // 2351 的 infoNumber=7635：进度必须写进 7635 的槽 0，交付校验查的也是它。
+    if (cm.getPlayer().getSubJob() == 1 && cm.getJobId() >= 400 && cm.isQuestStarted(2351)) {
+        cm.setQuestProgress(2351, 7635, "1");
     }
     const GameConstants = Java.type('org.gms.constants.game.GameConstants');
     if (parseInt(cm.getJobId() / 100) == jobType && cm.canSpawnPlayerNpc(GameConstants.getHallOfFameMapid(cm.getJob()))) {
@@ -152,6 +229,9 @@ function start() {
         } else if (cm.isQuestStarted(6141)) {
             cm.warp(910300000, 3);
         } else {
+            if (dualShowMenu()) {
+                return;
+            }
             cm.sendOk("你选择得很明智。");
             cm.dispose();
         }
@@ -223,6 +303,13 @@ function action(mode, type, selection) {
                     cm.gainItem(1472061, 1);
                     cm.gainItem(1332063, 1);
                     cm.resetStats();
+                    // 暗影双刀：转职飞侠只记录"潜入成功"的进度（这是 2351 交付的前置条件），
+                    // 随后由玩家回废都找红雅/寄信人手动交付（原版流程，交付时有官方台词）。
+                    // 2351 的 infoNumber=7635：第二参传 infoNumber，引擎会把值存进 7635 的槽 0，
+                    // 交付校验查的正是这里。
+                    if (cm.isQuestStarted(2351)) {
+                        cm.setQuestProgress(2351, 7635, "1");
+                    }
                 }
                 cm.sendNext("好的，从现在开始，你就是我们的一员了！你将在冒险岛过着流浪者的生活，但只要有耐心，很快你就会过上富裕的生活。好了，虽然不多，但我会传授给你一些我的能力... 哈啊啊啊！！");
             } else {

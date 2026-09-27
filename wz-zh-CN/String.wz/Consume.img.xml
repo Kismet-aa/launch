@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <imgdir name="Consume.img">
+    <imgdir name="2001502">
+        <string name="name" value="白色药水"/>
+        <string name="desc" value="红色药草精炼而成的高级浓缩药水。\n恢复HP约300。"/>
+    </imgdir>
     <imgdir name="2023000">
         <string name="name" value="Sharenian Grounds : Fortitude"/>
         <string name="desc" value="From the ancient remains, an unknown blessing grants you fortitude. Increases Weapon Attack &amp; Weapon Defense."/>
@@ -8194,6 +8198,10 @@
     <imgdir name="2430016">
         <string name="name" value="保温箱"/>
         <string name="desc" value="装满了祛散酷暑的东西的冰封箱\n。"/>
+    </imgdir>
+    <imgdir name="2430071">
+        <string name="name" value="浑浊的玻璃珠"/>
+        <string name="desc" value="表面浑浊，看不到里面的玻璃珠。必须双击将它打碎，才能知道里面是什么东西。也许装的是慧眼。"/>
     </imgdir>
     <imgdir name="2450000">
         <string name="name" value="幸运的狩猎"/>

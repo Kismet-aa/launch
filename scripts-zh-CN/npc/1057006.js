@@ -2,7 +2,7 @@
     身分不明的發信人（NPC 1057006）
     位置: 不站位:只通过猫头鹰送信(2350/2351)
     任务: 发放 2 条 / 交付 0 条
-    玩家点选后交给 cm.startQuest / cm.completeQuest,条件是否满足由服务端回答。
+    玩家点选后交给 cm.startQuest / cm.completeQuest,条件已由菜单用 Quest.canStart/canComplete 先把关。
 */
 var status = -1;
 
@@ -27,7 +27,33 @@ function dualMenuText(options) {
     return text;
 }
 
-/** 此刻真正可接/可交的任务;条件是否满足由服务端回答。 */
+/** 此刻真正可接/可交的任务;条件已由菜单用 Quest.canStart/canComplete 先把关。 */
+/** 本 NPC 的编号（脚本文件名即 NPC ID）。 */
+var kSelfNpcId = 1057006;
+
+/**
+ * 服务端判定"此刻真的能接"：等级 / 前置任务 / 物品 / NPC 条件全由 Quest.canStart 给出。
+ * 注意 cm.startQuest 实际走的是 forceStart（跳过所有条件），所以必须在这里先把关。
+ */
+function dualCanAccept(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canStart(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
+/** 服务端判定"此刻真的能交"：cm.completeQuest 同样是 forceComplete（跳过条件）。 */
+function dualCanTake(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canComplete(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
 function dualBuildMenu() {
     var options = [];
     var picks = [];
@@ -37,11 +63,11 @@ function dualBuildMenu() {
             continue;                                  // 双刀专属,别的职业不显示
         }
         if (pick.kind == 'end') {
-            if (cm.isQuestStarted(pick.id)) {
+            if (dualCanTake(pick.id)) {
                 picks.push(pick);
                 options.push('交付：' + pick.label);
             }
-        } else if (!cm.isQuestStarted(pick.id) && !cm.isQuestCompleted(pick.id)) {
+        } else if (dualCanAccept(pick.id)) {
             picks.push(pick);
             options.push('接取：' + pick.label);
         }
@@ -69,11 +95,20 @@ function dualPick(selection) {
     }
     var pick = duelPicks[selection];
     if (pick.kind == 'end') {
+        if (!dualCanTake(pick.id)) {
+            cm.sendOk('还不能交付 —— 物品、等级或前置条件还没满足。');
+            cm.dispose();
+            return;
+        }
         if (cm.completeQuest(pick.id)) {
             cm.sendOk('任务完成，辛苦了。');
         } else {
             cm.sendOk('看起来还差一些东西……条件满足之后再来找我。');
         }
+    } else if (!dualCanAccept(pick.id)) {
+        cm.sendOk('还不能接取 —— 等级、职业或前置条件还没满足。');
+        cm.dispose();
+        return;
     } else if (cm.startQuest(pick.id)) {
         cm.sendOk('任务已接下，路上小心。');
     } else {

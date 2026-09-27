@@ -2,7 +2,7 @@
     Snowlily (NPC 1056000)
     Where: Secret Flower Garden, Snowlily's room (103050101)
     Quests: gives 4 / takes 5
-    A selection goes to cm.startQuest / cm.completeQuest; whether the requirements are met is the server answering.
+    A selection goes to cm.startQuest / cm.completeQuest; the menu gates them through Quest.canStart/canComplete first.
 */
 var status = -1;
 
@@ -35,6 +35,62 @@ function dualMenuText(options) {
 }
 
 /** 此刻真正可接/可交的任务;条件是否满足由服务端回答。 */
+/** This NPC's id (the script file is named after it). */
+var kSelfNpcId = 1056000;
+
+/**
+ * Server-side check "can this quest be accepted right now" (level / prerequisite / item / NPC).
+ * NOTE: cm.startQuest actually calls forceStart (skips every requirement), so the gate must be here.
+ */
+function dualCanAccept(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canStart(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
+/** Server-side check "can this quest be handed in right now" (cm.completeQuest is forceComplete too). */
+function dualCanTake(qid) {
+    try {
+        var q = Java.type('org.gms.server.quest.Quest').getInstance(qid);
+        return q != null && q.canComplete(cm.getPlayer(), kSelfNpcId);
+    } catch (e) {
+        return false;
+    }
+}
+
+/**
+ * 交付台词（取自 gms-95 Quest.wz/Say.img 组1；本服务端只有中文数据，英文脚本同样使用中文台词）。
+ * 转职任务（2363/2369/2374）无 Say 数据，台词取自任务脚本 end()。
+ */
+var dualEndLines = {
+    2362: '你终于来啦，#b#h0##k。我正在等你。这段时间，我经常听到你的事情。能够见到你，真让人激动。让你大老远地过来，真是辛苦了。我对你抱有很高的期待。希望你作为暗影双刀，能够更加努力。',
+    2363: '（雪姬凝视着慧眼中流转的光芒。）时机已到。你愿意彻底觉醒为#b暗影双刀#k吗？\r\n\r\n恭喜你，见习刀客。从今往后，双刀将与你的命运同在。',
+    2367: '听说这次的任务交给你负责。找到目击者了吗？\r\n#L0##b我去问了问勇士部落的麦吉。听说他和先代黑暗领主的好朋友崔斯坦关系很好，说不定知道什么有关先代黑暗领主的事情。#l\n#k\r\n\r\n是的，很有可能。\r\n#L0##b你从他那里打听到什么没有？ 他说先代黑暗领主接到了崔斯坦的邀请，和他一起到被诅咒的寺院封印魔王蝙蝠怪。但是他和崔斯坦走散了，当麦吉和崔斯坦到达的时候，看到的是先代黑暗领主冰冷的尸体。#l\n#k\r\n\r\n这么说，他什么都没看见？\r\n#L0##b他们在那里…看到了那个人，浑身都是血…#l\n#k\r\n\r\n他是谁…\r\n#L0##b他们说看见一个名字叫"阵"的少年站在那里#l\n#k\r\n\r\n果然…是他! 这一切的悲剧,都是从他开始的。既然找到了目击者，时候终于到了，我报仇的时候…\r\n\r\n我想……我想一个人待一会儿。你先回去吧。',
+    2369: '你带回了达克鲁的日记。里面记载着双刀客的真谛——现在，接受进阶吧。\r\n\r\n恭喜你，双刀客。你的双刀之路愈发稳固。',
+    2374: '（艾瑞克审视着你手中的密信。）密信上沾染了黑暗之力……你已准备好成为双刀侠了。\r\n\r\n恭喜你，双刀侠。你的双刀已能撕裂黑暗。'
+};
+
+/**
+ * 正常完成任务（替代 cm.completeQuest / forceComplete）：
+ *   cm.completeQuest 只改任务状态（不执行 Act、不跑脚本）→ 菜单交付是"假完成"，拿不到奖励，
+ *   有 endscript 的转职任务也不会转职。这里走 Quest.complete：过 canComplete 后执行 Act 组1
+ *   （发经验/物品、扣除物品）。转职任务由调用方先内联转职，物品消耗仍由 Act 负责。
+ * 返回 0=成功，-1=失败。
+ */
+function dualCompleteQuest(qid) {
+    try {
+        var Quest = Java.type('org.gms.server.quest.Quest');
+        Quest.getInstance(qid).complete(cm.getPlayer(), kSelfNpcId);
+        return 0;
+    } catch (e) {
+        return -1;
+    }
+}
+
+
 function dualBuildMenu() {
     var options = [];
     var picks = [];
@@ -44,11 +100,11 @@ function dualBuildMenu() {
             continue;                                  // 双刀专属,别的职业不显示
         }
         if (pick.kind == 'end') {
-            if (cm.isQuestStarted(pick.id)) {
+            if (dualCanTake(pick.id)) {
                 picks.push(pick);
                 options.push('Hand in: ' + pick.label);
             }
-        } else if (!cm.isQuestStarted(pick.id) && !cm.isQuestCompleted(pick.id)) {
+        } else if (dualCanAccept(pick.id)) {
             picks.push(pick);
             options.push('Accept: ' + pick.label);
         }
@@ -76,11 +132,32 @@ function dualPick(selection) {
     }
     var pick = duelPicks[selection];
     if (pick.kind == 'end') {
-        if (cm.completeQuest(pick.id)) {
-            cm.sendOk('Quest complete. Well done.');
-        } else {
-            cm.sendOk('Something is still missing... come back once you have it.');
+        if (!dualCanTake(pick.id)) {
+            cm.sendOk('Cannot hand in yet - item, level or prerequisite requirements are not met.');
+            cm.dispose();
+            return;
         }
+        if (pick.id == 2363 && cm.getPlayer().getSubJob() == 1) {
+            // advancement quest: item consumption is handled by Quest.complete (Act group 1)
+            cm.changeJobById(430);
+            cm.gainExp(5000);
+            cm.gainItem(1342000, 1);   // 95's q2363e grants the Dual Blade "Nameless Sword"
+        } else if (pick.id == 2369 && cm.getPlayer().getSubJob() == 1) {
+            cm.changeJobById(431);
+            cm.gainExp(10000);
+        } else if (pick.id == 2374 && cm.getPlayer().getSubJob() == 1) {
+            cm.changeJobById(432);
+            cm.gainExp(30000);
+        }
+        if (dualCompleteQuest(pick.id) == 0) {
+            cm.sendOk(dualEndLines[pick.id] || 'Quest complete. Well done.');
+        } else {
+            cm.sendOk('Looks like something is still missing... come back once the requirements are met.');
+        }
+    } else if (!dualCanAccept(pick.id)) {
+        cm.sendOk('Cannot accept yet - level, job or prerequisite requirements are not met.');
+        cm.dispose();
+        return;
     } else if (cm.startQuest(pick.id)) {
         cm.sendOk('Quest accepted. Take care out there.');
     } else {
