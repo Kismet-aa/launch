@@ -1,523 +1,21 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<imgdir name="432.img" indent="2" media="NONE">
+<imgdir name="432.img">
   <imgdir name="info">
-    <canvas name="icon" format="1" scale="0">
+    <canvas name="icon" width="26" height="30">
       <vector name="origin" x="-4" y="30"/>
     </canvas>
   </imgdir>
   <imgdir name="skill">
-    <imgdir name="4321000">
-      <canvas name="icon" format="1" scale="0">
-        <vector name="origin" x="0" y="32"/>
-        <int name="z" value="0"/>
-      </canvas>
-      <canvas name="iconMouseOver" format="1" scale="0">
-        <vector name="origin" x="0" y="32"/>
-        <int name="z" value="0"/>
-      </canvas>
-      <canvas name="iconDisabled" format="1" scale="0">
-        <vector name="origin" x="0" y="32"/>
-        <int name="z" value="0"/>
-      </canvas>
-      <imgdir name="effect">
-        <canvas name="0" format="1" scale="0">
-          <vector name="origin" x="104" y="83"/>
-          <int name="delay" value="120"/>
-        </canvas>
-        <canvas name="1" format="1" scale="0">
-          <vector name="origin" x="95" y="90"/>
-          <int name="delay" value="120"/>
-        </canvas>
-        <canvas name="2" format="1" scale="0">
-          <vector name="origin" x="76" y="96"/>
-          <int name="delay" value="120"/>
-        </canvas>
-        <canvas name="3" format="1" scale="0">
-          <vector name="origin" x="52" y="103"/>
-          <int name="delay" value="120"/>
-        </canvas>
-        <canvas name="4" format="1" scale="0">
-          <vector name="origin" x="33" y="70"/>
-          <int name="delay" value="120"/>
-        </canvas>
-      </imgdir>
-      <imgdir name="special">
-        <canvas name="0" format="1" scale="0">
-          <vector name="origin" x="39" y="37"/>
-          <int name="delay" value="120"/>
-        </canvas>
-        <canvas name="1" format="1" scale="0">
-          <vector name="origin" x="39" y="34"/>
-          <int name="delay" value="120"/>
-        </canvas>
-      </imgdir>
-      <imgdir name="stopEffect">
-        <canvas name="0" format="1" scale="0">
-          <vector name="origin" x="3" y="40"/>
-          <int name="delay" value="150"/>
-        </canvas>
-        <canvas name="1" format="1" scale="0">
-          <vector name="origin" x="11" y="43"/>
-          <int name="delay" value="120"/>
-        </canvas>
-        <canvas name="2" format="1" scale="0">
-          <vector name="origin" x="15" y="43"/>
-          <int name="delay" value="120"/>
-        </canvas>
-        <canvas name="3" format="1" scale="0">
-          <vector name="origin" x="17" y="45"/>
-          <int name="delay" value="90"/>
-        </canvas>
-        <canvas name="4" format="1" scale="0">
-          <vector name="origin" x="17" y="49"/>
-          <int name="delay" value="90"/>
-        </canvas>
-        <canvas name="5" format="1" scale="0">
-          <vector name="origin" x="19" y="50"/>
-          <int name="delay" value="90"/>
-        </canvas>
-      </imgdir>
-      <int name="masterLevel" value="5"/>
-      <imgdir name="level">
-        <imgdir name="1">
-          <int name="mpCon" value="50"/>
-          <int name="x" value="140"/>
-          <int name="y" value="0"/>
-          <int name="u" value="155"/>
-          <int name="v" value="3"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h1"/>
-        </imgdir>
-        <imgdir name="2">
-          <int name="mpCon" value="50"/>
-          <int name="x" value="140"/>
-          <int name="y" value="0"/>
-          <int name="u" value="160"/>
-          <int name="v" value="3"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h2"/>
-        </imgdir>
-        <imgdir name="3">
-          <int name="mpCon" value="50"/>
-          <int name="x" value="140"/>
-          <int name="y" value="0"/>
-          <int name="u" value="165"/>
-          <int name="v" value="3"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h3"/>
-        </imgdir>
-        <imgdir name="4">
-          <int name="mpCon" value="48"/>
-          <int name="x" value="143"/>
-          <int name="y" value="0"/>
-          <int name="u" value="170"/>
-          <int name="v" value="3"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h4"/>
-        </imgdir>
-        <imgdir name="5">
-          <int name="mpCon" value="48"/>
-          <int name="x" value="143"/>
-          <int name="y" value="0"/>
-          <int name="u" value="175"/>
-          <int name="v" value="3"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h5"/>
-        </imgdir>
-        <imgdir name="6">
-          <int name="mpCon" value="48"/>
-          <int name="x" value="143"/>
-          <int name="y" value="0"/>
-          <int name="u" value="180"/>
-          <int name="v" value="4"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h6"/>
-        </imgdir>
-        <imgdir name="7">
-          <int name="mpCon" value="48"/>
-          <int name="x" value="143"/>
-          <int name="y" value="0"/>
-          <int name="u" value="185"/>
-          <int name="v" value="4"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h7"/>
-        </imgdir>
-        <imgdir name="8">
-          <int name="mpCon" value="46"/>
-          <int name="x" value="146"/>
-          <int name="y" value="0"/>
-          <int name="u" value="190"/>
-          <int name="v" value="4"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h8"/>
-        </imgdir>
-        <imgdir name="9">
-          <int name="mpCon" value="46"/>
-          <int name="x" value="146"/>
-          <int name="y" value="0"/>
-          <int name="u" value="195"/>
-          <int name="v" value="4"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h9"/>
-        </imgdir>
-        <imgdir name="10">
-          <int name="mpCon" value="46"/>
-          <int name="x" value="146"/>
-          <int name="y" value="0"/>
-          <int name="u" value="200"/>
-          <int name="v" value="4"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h10"/>
-        </imgdir>
-        <imgdir name="11">
-          <int name="mpCon" value="46"/>
-          <int name="x" value="146"/>
-          <int name="y" value="0"/>
-          <int name="u" value="205"/>
-          <int name="v" value="5"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h11"/>
-        </imgdir>
-        <imgdir name="12">
-          <int name="mpCon" value="44"/>
-          <int name="x" value="149"/>
-          <int name="y" value="0"/>
-          <int name="u" value="210"/>
-          <int name="v" value="5"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h12"/>
-        </imgdir>
-        <imgdir name="13">
-          <int name="mpCon" value="44"/>
-          <int name="x" value="149"/>
-          <int name="y" value="0"/>
-          <int name="u" value="215"/>
-          <int name="v" value="5"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h13"/>
-        </imgdir>
-        <imgdir name="14">
-          <int name="mpCon" value="44"/>
-          <int name="x" value="149"/>
-          <int name="y" value="0"/>
-          <int name="u" value="220"/>
-          <int name="v" value="5"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h14"/>
-        </imgdir>
-        <imgdir name="15">
-          <int name="mpCon" value="44"/>
-          <int name="x" value="149"/>
-          <int name="y" value="0"/>
-          <int name="u" value="225"/>
-          <int name="v" value="5"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h15"/>
-        </imgdir>
-        <imgdir name="16">
-          <int name="mpCon" value="42"/>
-          <int name="x" value="152"/>
-          <int name="y" value="0"/>
-          <int name="u" value="230"/>
-          <int name="v" value="6"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h16"/>
-        </imgdir>
-        <imgdir name="17">
-          <int name="mpCon" value="42"/>
-          <int name="x" value="152"/>
-          <int name="y" value="0"/>
-          <int name="u" value="235"/>
-          <int name="v" value="6"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h17"/>
-        </imgdir>
-        <imgdir name="18">
-          <int name="mpCon" value="42"/>
-          <int name="x" value="152"/>
-          <int name="y" value="0"/>
-          <int name="u" value="240"/>
-          <int name="v" value="6"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h18"/>
-        </imgdir>
-        <imgdir name="19">
-          <int name="mpCon" value="42"/>
-          <int name="x" value="152"/>
-          <int name="y" value="0"/>
-          <int name="u" value="245"/>
-          <int name="v" value="6"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h19"/>
-        </imgdir>
-        <imgdir name="20">
-          <int name="mpCon" value="40"/>
-          <int name="x" value="155"/>
-          <int name="y" value="0"/>
-          <int name="u" value="250"/>
-          <int name="v" value="6"/>
-          <int name="time" value="1"/>
-          <string name="hs" value="h20"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
-    <imgdir name="4321001">
-      <canvas name="icon" format="1" scale="0">
-        <vector name="origin" x="0" y="32"/>
-        <int name="z" value="0"/>
-      </canvas>
-      <canvas name="iconMouseOver" format="1" scale="0">
-        <vector name="origin" x="0" y="32"/>
-        <int name="z" value="0"/>
-      </canvas>
-      <canvas name="iconDisabled" format="1" scale="0">
-        <vector name="origin" x="0" y="32"/>
-        <int name="z" value="0"/>
-      </canvas>
-      <int name="weapon" value="33"/>
-      <int name="subWeapon" value="34"/>
-      <imgdir name="effect">
-        <canvas name="0" format="1" scale="0">
-          <vector name="origin" x="59" y="77"/>
-          <int name="delay" value="30"/>
-        </canvas>
-        <canvas name="1" format="1" scale="0">
-          <vector name="origin" x="59" y="77"/>
-          <int name="delay" value="120"/>
-        </canvas>
-        <canvas name="2" format="1" scale="0">
-          <vector name="origin" x="60" y="72"/>
-          <int name="delay" value="90"/>
-        </canvas>
-        <canvas name="3" format="1" scale="0">
-          <vector name="origin" x="61" y="76"/>
-          <int name="delay" value="90"/>
-        </canvas>
-        <canvas name="4" format="1" scale="0">
-          <vector name="origin" x="59" y="77"/>
-          <int name="delay" value="60"/>
-        </canvas>
-        <canvas name="5" format="1" scale="0">
-          <vector name="origin" x="65" y="77"/>
-          <int name="delay" value="60"/>
-        </canvas>
-        <canvas name="6" format="1" scale="0">
-          <vector name="origin" x="70" y="77"/>
-          <int name="delay" value="60"/>
-        </canvas>
-        <canvas name="7" format="1" scale="0">
-          <vector name="origin" x="70" y="78"/>
-          <int name="delay" value="60"/>
-        </canvas>
-        <canvas name="8" format="1" scale="0">
-          <vector name="origin" x="21" y="31"/>
-          <int name="delay" value="150"/>
-        </canvas>
-        <canvas name="9" format="1" scale="0">
-          <vector name="origin" x="21" y="37"/>
-          <int name="delay" value="150"/>
-        </canvas>
-        <canvas name="10" format="1" scale="0">
-          <vector name="origin" x="21" y="32"/>
-          <int name="delay" value="150"/>
-        </canvas>
-      </imgdir>
-      <imgdir name="hit">
-        <imgdir name="0">
-          <canvas name="0" format="1" scale="0">
-            <vector name="origin" x="81" y="35"/>
-            <int name="delay" value="90"/>
-          </canvas>
-          <canvas name="1" format="1" scale="0">
-            <vector name="origin" x="55" y="42"/>
-            <int name="delay" value="90"/>
-          </canvas>
-          <canvas name="2" format="1" scale="0">
-            <vector name="origin" x="54" y="47"/>
-            <int name="delay" value="90"/>
-          </canvas>
-          <canvas name="3" format="1" scale="0">
-            <vector name="origin" x="53" y="47"/>
-            <int name="delay" value="90"/>
-          </canvas>
-        </imgdir>
-      </imgdir>
-      <imgdir name="action">
-        <string name="0" value="tornadoRush"/>
-      </imgdir>
-      <imgdir name="level">
-        <imgdir name="1">
-          <int name="mpCon" value="12"/>
-          <int name="damage" value="195"/>
-          <int name="mobCount" value="3"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h1"/>
-        </imgdir>
-        <imgdir name="2">
-          <int name="mpCon" value="12"/>
-          <int name="damage" value="200"/>
-          <int name="mobCount" value="3"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h2"/>
-        </imgdir>
-        <imgdir name="3">
-          <int name="mpCon" value="12"/>
-          <int name="damage" value="205"/>
-          <int name="mobCount" value="3"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h3"/>
-        </imgdir>
-        <imgdir name="4">
-          <int name="mpCon" value="14"/>
-          <int name="damage" value="210"/>
-          <int name="mobCount" value="3"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h4"/>
-        </imgdir>
-        <imgdir name="5">
-          <int name="mpCon" value="14"/>
-          <int name="damage" value="215"/>
-          <int name="mobCount" value="3"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h5"/>
-        </imgdir>
-        <imgdir name="6">
-          <int name="mpCon" value="14"/>
-          <int name="damage" value="220"/>
-          <int name="mobCount" value="4"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h6"/>
-        </imgdir>
-        <imgdir name="7">
-          <int name="mpCon" value="14"/>
-          <int name="damage" value="225"/>
-          <int name="mobCount" value="4"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h7"/>
-        </imgdir>
-        <imgdir name="8">
-          <int name="mpCon" value="16"/>
-          <int name="damage" value="230"/>
-          <int name="mobCount" value="4"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h8"/>
-        </imgdir>
-        <imgdir name="9">
-          <int name="mpCon" value="16"/>
-          <int name="damage" value="235"/>
-          <int name="mobCount" value="4"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h9"/>
-        </imgdir>
-        <imgdir name="10">
-          <int name="mpCon" value="16"/>
-          <int name="damage" value="240"/>
-          <int name="mobCount" value="4"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h10"/>
-        </imgdir>
-        <imgdir name="11">
-          <int name="mpCon" value="16"/>
-          <int name="damage" value="245"/>
-          <int name="mobCount" value="4"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h11"/>
-        </imgdir>
-        <imgdir name="12">
-          <int name="mpCon" value="18"/>
-          <int name="damage" value="250"/>
-          <int name="mobCount" value="5"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h12"/>
-        </imgdir>
-        <imgdir name="13">
-          <int name="mpCon" value="18"/>
-          <int name="damage" value="255"/>
-          <int name="mobCount" value="5"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h13"/>
-        </imgdir>
-        <imgdir name="14">
-          <int name="mpCon" value="18"/>
-          <int name="damage" value="260"/>
-          <int name="mobCount" value="5"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h14"/>
-        </imgdir>
-        <imgdir name="15">
-          <int name="mpCon" value="18"/>
-          <int name="damage" value="265"/>
-          <int name="mobCount" value="5"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h15"/>
-        </imgdir>
-        <imgdir name="16">
-          <int name="mpCon" value="20"/>
-          <int name="damage" value="270"/>
-          <int name="mobCount" value="5"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h16"/>
-        </imgdir>
-        <imgdir name="17">
-          <int name="mpCon" value="20"/>
-          <int name="damage" value="275"/>
-          <int name="mobCount" value="5"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h17"/>
-        </imgdir>
-        <imgdir name="18">
-          <int name="mpCon" value="20"/>
-          <int name="damage" value="280"/>
-          <int name="mobCount" value="6"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h18"/>
-        </imgdir>
-        <imgdir name="19">
-          <int name="mpCon" value="20"/>
-          <int name="damage" value="285"/>
-          <int name="mobCount" value="6"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h19"/>
-        </imgdir>
-        <imgdir name="20">
-          <int name="mpCon" value="22"/>
-          <int name="damage" value="290"/>
-          <int name="mobCount" value="6"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
-          <string name="hs" value="h20"/>
-        </imgdir>
-      </imgdir>
-    </imgdir>
     <imgdir name="4321002">
-      <canvas name="icon" format="1" scale="0">
+      <canvas name="icon" width="32" height="32">
         <vector name="origin" x="0" y="32"/>
         <int name="z" value="0"/>
       </canvas>
-      <canvas name="iconMouseOver" format="1" scale="0">
+      <canvas name="iconMouseOver" width="32" height="32">
         <vector name="origin" x="0" y="32"/>
         <int name="z" value="0"/>
       </canvas>
-      <canvas name="iconDisabled" format="1" scale="0">
+      <canvas name="iconDisabled" width="32" height="32">
         <vector name="origin" x="0" y="32"/>
         <int name="z" value="0"/>
       </canvas>
@@ -525,29 +23,29 @@
         <string name="0" value="flashBang"/>
       </imgdir>
       <imgdir name="ball">
-        <canvas name="0" format="1" scale="0">
+        <canvas name="0" width="43" height="42">
           <vector name="origin" x="21" y="21"/>
           <int name="delay" value="30"/>
         </canvas>
-        <canvas name="1" format="1" scale="0">
+        <canvas name="1" width="44" height="42">
           <vector name="origin" x="22" y="21"/>
           <int name="delay" value="30"/>
         </canvas>
-        <canvas name="2" format="1" scale="0">
+        <canvas name="2" width="38" height="42">
           <vector name="origin" x="19" y="21"/>
           <int name="delay" value="30"/>
         </canvas>
       </imgdir>
       <imgdir name="hit">
-        <canvas name="0" format="1" scale="0">
+        <canvas name="0" width="77" height="68">
           <vector name="origin" x="40" y="39"/>
           <int name="delay" value="60"/>
         </canvas>
-        <canvas name="1" format="1" scale="0">
+        <canvas name="1" width="128" height="108">
           <vector name="origin" x="65" y="60"/>
           <int name="delay" value="60"/>
         </canvas>
-        <canvas name="2" format="1" scale="0">
+        <canvas name="2" width="143" height="126">
           <vector name="origin" x="76" y="75"/>
           <int name="delay" value="120"/>
           <int name="a0" value="255"/>
@@ -555,66 +53,66 @@
         </canvas>
       </imgdir>
       <imgdir name="special">
-        <canvas name="0" format="1" scale="0">
+        <canvas name="0" width="290" height="290">
           <vector name="origin" x="172" y="196"/>
           <int name="delay" value="120"/>
         </canvas>
-        <canvas name="1" format="1" scale="0">
+        <canvas name="1" width="304" height="291">
           <vector name="origin" x="167" y="208"/>
           <int name="delay" value="180"/>
         </canvas>
-        <canvas name="2" format="1" scale="0">
+        <canvas name="2" width="295" height="305">
           <vector name="origin" x="165" y="208"/>
           <int name="delay" value="180"/>
         </canvas>
-        <canvas name="3" format="1" scale="0">
+        <canvas name="3" width="279" height="300">
           <vector name="origin" x="159" y="203"/>
           <int name="delay" value="150"/>
         </canvas>
-        <canvas name="4" format="1" scale="0">
+        <canvas name="4" width="277" height="288">
           <vector name="origin" x="162" y="192"/>
           <int name="delay" value="150"/>
         </canvas>
-        <canvas name="5" format="1" scale="0">
+        <canvas name="5" width="279" height="189">
           <vector name="origin" x="165" y="122"/>
           <int name="delay" value="120"/>
         </canvas>
-        <canvas name="6" format="1" scale="0">
+        <canvas name="6" width="274" height="164">
           <vector name="origin" x="164" y="119"/>
           <int name="delay" value="120"/>
         </canvas>
-        <canvas name="7" format="1" scale="0">
+        <canvas name="7" width="75" height="72">
           <vector name="origin" x="-35" y="52"/>
           <int name="delay" value="120"/>
         </canvas>
         <int name="z" value="3"/>
       </imgdir>
       <imgdir name="mob">
-        <canvas name="0" format="1" scale="0">
+        <canvas name="0" width="46" height="48">
           <vector name="origin" x="23" y="52"/>
           <int name="delay" value="100"/>
         </canvas>
-        <canvas name="1" format="1" scale="0">
+        <canvas name="1" width="47" height="49">
           <vector name="origin" x="24" y="54"/>
           <int name="delay" value="100"/>
         </canvas>
-        <canvas name="2" format="1" scale="0">
+        <canvas name="2" width="44" height="49">
           <vector name="origin" x="24" y="55"/>
           <int name="delay" value="100"/>
         </canvas>
-        <canvas name="3" format="1" scale="0">
+        <canvas name="3" width="45" height="48">
           <vector name="origin" x="25" y="54"/>
           <int name="delay" value="100"/>
         </canvas>
-        <canvas name="4" format="1" scale="0">
+        <canvas name="4" width="45" height="47">
           <vector name="origin" x="25" y="52"/>
           <int name="delay" value="100"/>
         </canvas>
-        <canvas name="5" format="1" scale="0">
+        <canvas name="5" width="45" height="51">
           <vector name="origin" x="24" y="54"/>
           <int name="delay" value="100"/>
         </canvas>
-        <canvas name="6" format="1" scale="0">
+        <canvas name="6" width="48" height="50">
           <vector name="origin" x="25" y="55"/>
           <int name="delay" value="100"/>
         </canvas>
@@ -625,35 +123,35 @@
         <int name="skillLV" value="1"/>
         <imgdir name="11">
           <imgdir name="special">
-            <canvas name="0" format="1" scale="0">
+            <canvas name="0" width="435" height="286">
               <vector name="origin" x="172" y="199"/>
               <int name="delay" value="120"/>
             </canvas>
-            <canvas name="1" format="1" scale="0">
+            <canvas name="1" width="430" height="291">
               <vector name="origin" x="167" y="211"/>
               <int name="delay" value="180"/>
             </canvas>
-            <canvas name="2" format="1" scale="0">
+            <canvas name="2" width="428" height="298">
               <vector name="origin" x="165" y="211"/>
               <int name="delay" value="180"/>
             </canvas>
-            <canvas name="3" format="1" scale="0">
+            <canvas name="3" width="486" height="293">
               <vector name="origin" x="223" y="206"/>
               <int name="delay" value="150"/>
             </canvas>
-            <canvas name="4" format="1" scale="0">
+            <canvas name="4" width="486" height="282">
               <vector name="origin" x="223" y="195"/>
               <int name="delay" value="150"/>
             </canvas>
-            <canvas name="5" format="1" scale="0">
+            <canvas name="5" width="488" height="189">
               <vector name="origin" x="225" y="125"/>
               <int name="delay" value="120"/>
             </canvas>
-            <canvas name="6" format="1" scale="0">
+            <canvas name="6" width="490" height="164">
               <vector name="origin" x="227" y="122"/>
               <int name="delay" value="120"/>
             </canvas>
-            <canvas name="7" format="1" scale="0">
+            <canvas name="7" width="228" height="72">
               <vector name="origin" x="-35" y="55"/>
               <int name="delay" value="120"/>
             </canvas>
@@ -669,8 +167,8 @@
           <int name="x" value="66"/>
           <int name="time" value="10"/>
           <int name="cooltime" value="80"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h1"/>
         </imgdir>
         <imgdir name="2">
@@ -681,8 +179,8 @@
           <int name="x" value="67"/>
           <int name="time" value="10"/>
           <int name="cooltime" value="80"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h2"/>
         </imgdir>
         <imgdir name="3">
@@ -693,8 +191,8 @@
           <int name="x" value="68"/>
           <int name="time" value="10"/>
           <int name="cooltime" value="80"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h3"/>
         </imgdir>
         <imgdir name="4">
@@ -705,8 +203,8 @@
           <int name="x" value="69"/>
           <int name="time" value="12"/>
           <int name="cooltime" value="75"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h4"/>
         </imgdir>
         <imgdir name="5">
@@ -717,8 +215,8 @@
           <int name="x" value="70"/>
           <int name="time" value="12"/>
           <int name="cooltime" value="75"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h5"/>
         </imgdir>
         <imgdir name="6">
@@ -729,8 +227,8 @@
           <int name="x" value="71"/>
           <int name="time" value="12"/>
           <int name="cooltime" value="75"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h6"/>
         </imgdir>
         <imgdir name="7">
@@ -741,8 +239,8 @@
           <int name="x" value="72"/>
           <int name="time" value="12"/>
           <int name="cooltime" value="75"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h7"/>
         </imgdir>
         <imgdir name="8">
@@ -753,8 +251,8 @@
           <int name="x" value="73"/>
           <int name="time" value="14"/>
           <int name="cooltime" value="70"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h8"/>
         </imgdir>
         <imgdir name="9">
@@ -765,8 +263,8 @@
           <int name="x" value="74"/>
           <int name="time" value="14"/>
           <int name="cooltime" value="70"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h9"/>
         </imgdir>
         <imgdir name="10">
@@ -777,8 +275,8 @@
           <int name="x" value="75"/>
           <int name="time" value="14"/>
           <int name="cooltime" value="70"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h10"/>
         </imgdir>
         <imgdir name="11">
@@ -789,8 +287,8 @@
           <int name="x" value="76"/>
           <int name="time" value="14"/>
           <int name="cooltime" value="70"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h11"/>
         </imgdir>
         <imgdir name="12">
@@ -801,8 +299,8 @@
           <int name="x" value="77"/>
           <int name="time" value="16"/>
           <int name="cooltime" value="65"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h12"/>
         </imgdir>
         <imgdir name="13">
@@ -813,8 +311,8 @@
           <int name="x" value="78"/>
           <int name="time" value="16"/>
           <int name="cooltime" value="65"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h13"/>
         </imgdir>
         <imgdir name="14">
@@ -825,8 +323,8 @@
           <int name="x" value="79"/>
           <int name="time" value="16"/>
           <int name="cooltime" value="65"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h14"/>
         </imgdir>
         <imgdir name="15">
@@ -837,8 +335,8 @@
           <int name="x" value="80"/>
           <int name="time" value="16"/>
           <int name="cooltime" value="65"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h15"/>
         </imgdir>
         <imgdir name="16">
@@ -849,8 +347,8 @@
           <int name="x" value="81"/>
           <int name="time" value="18"/>
           <int name="cooltime" value="60"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h16"/>
         </imgdir>
         <imgdir name="17">
@@ -861,8 +359,8 @@
           <int name="x" value="82"/>
           <int name="time" value="18"/>
           <int name="cooltime" value="60"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h17"/>
         </imgdir>
         <imgdir name="18">
@@ -873,8 +371,8 @@
           <int name="x" value="83"/>
           <int name="time" value="18"/>
           <int name="cooltime" value="60"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h18"/>
         </imgdir>
         <imgdir name="19">
@@ -885,8 +383,8 @@
           <int name="x" value="84"/>
           <int name="time" value="18"/>
           <int name="cooltime" value="60"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h19"/>
         </imgdir>
         <imgdir name="20">
@@ -897,22 +395,22 @@
           <int name="x" value="85"/>
           <int name="time" value="20"/>
           <int name="cooltime" value="55"/>
-          <vector name="lt" x="0" y="0"/>
-          <vector name="rb" x="0" y="0"/>
+          <vector name="lt" x="-220" y="-110"/>
+          <vector name="rb" x="208" y="20"/>
           <string name="hs" value="h20"/>
         </imgdir>
       </imgdir>
     </imgdir>
     <imgdir name="4321003">
-      <canvas name="icon" format="1" scale="0">
+      <canvas name="icon" width="32" height="32">
         <vector name="origin" x="0" y="32"/>
         <int name="z" value="0"/>
       </canvas>
-      <canvas name="iconMouseOver" format="1" scale="0">
+      <canvas name="iconMouseOver" width="32" height="32">
         <vector name="origin" x="0" y="32"/>
         <int name="z" value="0"/>
       </canvas>
-      <canvas name="iconDisabled" format="1" scale="0">
+      <canvas name="iconDisabled" width="32" height="32">
         <vector name="origin" x="0" y="32"/>
         <int name="z" value="0"/>
       </canvas>
@@ -997,6 +495,509 @@
           <int name="mpCon" value="12"/>
           <string name="hs" value="h20"/>
         </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="4321001">
+      <canvas name="icon" width="32" height="32">
+        <vector name="origin" x="0" y="32"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <canvas name="iconMouseOver" width="32" height="32">
+        <vector name="origin" x="0" y="32"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <canvas name="iconDisabled" width="32" height="32">
+        <vector name="origin" x="0" y="32"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <int name="weapon" value="33"/>
+      <int name="subWeapon" value="34"/>
+      <imgdir name="effect">
+        <canvas name="0" width="154" height="120">
+          <vector name="origin" x="59" y="77"/>
+          <int name="delay" value="30"/>
+        </canvas>
+        <canvas name="1" width="331" height="101">
+          <vector name="origin" x="59" y="77"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="2" width="320" height="95">
+          <vector name="origin" x="60" y="72"/>
+          <int name="delay" value="90"/>
+        </canvas>
+        <canvas name="3" width="174" height="95">
+          <vector name="origin" x="61" y="76"/>
+          <int name="delay" value="90"/>
+        </canvas>
+        <canvas name="4" width="154" height="120">
+          <vector name="origin" x="59" y="77"/>
+          <int name="delay" value="60"/>
+        </canvas>
+        <canvas name="5" width="163" height="130">
+          <vector name="origin" x="65" y="77"/>
+          <int name="delay" value="60"/>
+        </canvas>
+        <canvas name="6" width="158" height="128">
+          <vector name="origin" x="70" y="77"/>
+          <int name="delay" value="60"/>
+        </canvas>
+        <canvas name="7" width="146" height="123">
+          <vector name="origin" x="70" y="78"/>
+          <int name="delay" value="60"/>
+        </canvas>
+        <canvas name="8" width="42" height="32">
+          <vector name="origin" x="21" y="31"/>
+          <int name="delay" value="150"/>
+        </canvas>
+        <canvas name="9" width="40" height="35">
+          <vector name="origin" x="21" y="37"/>
+          <int name="delay" value="150"/>
+        </canvas>
+        <canvas name="10" width="30" height="24">
+          <vector name="origin" x="21" y="32"/>
+          <int name="delay" value="150"/>
+        </canvas>
+      </imgdir>
+      <imgdir name="hit">
+        <imgdir name="0">
+          <canvas name="0" width="163" height="71">
+            <vector name="origin" x="81" y="35"/>
+            <int name="delay" value="90"/>
+          </canvas>
+          <canvas name="1" width="110" height="85">
+            <vector name="origin" x="55" y="42"/>
+            <int name="delay" value="90"/>
+          </canvas>
+          <canvas name="2" width="108" height="94">
+            <vector name="origin" x="54" y="47"/>
+            <int name="delay" value="90"/>
+          </canvas>
+          <canvas name="3" width="106" height="95">
+            <vector name="origin" x="53" y="47"/>
+            <int name="delay" value="90"/>
+          </canvas>
+        </imgdir>
+      </imgdir>
+      <imgdir name="action">
+        <string name="0" value="tornadoRush"/>
+      </imgdir>
+      <imgdir name="level">
+        <imgdir name="1">
+          <int name="mpCon" value="12"/>
+          <int name="damage" value="195"/>
+          <int name="mobCount" value="3"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="mpCon" value="12"/>
+          <int name="damage" value="200"/>
+          <int name="mobCount" value="3"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h2"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="mpCon" value="12"/>
+          <int name="damage" value="205"/>
+          <int name="mobCount" value="3"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h3"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="mpCon" value="14"/>
+          <int name="damage" value="210"/>
+          <int name="mobCount" value="3"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h4"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="mpCon" value="14"/>
+          <int name="damage" value="215"/>
+          <int name="mobCount" value="3"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h5"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="mpCon" value="14"/>
+          <int name="damage" value="220"/>
+          <int name="mobCount" value="4"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h6"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="mpCon" value="14"/>
+          <int name="damage" value="225"/>
+          <int name="mobCount" value="4"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h7"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="mpCon" value="16"/>
+          <int name="damage" value="230"/>
+          <int name="mobCount" value="4"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h8"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="mpCon" value="16"/>
+          <int name="damage" value="235"/>
+          <int name="mobCount" value="4"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h9"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="mpCon" value="16"/>
+          <int name="damage" value="240"/>
+          <int name="mobCount" value="4"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h10"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="mpCon" value="16"/>
+          <int name="damage" value="245"/>
+          <int name="mobCount" value="4"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h11"/>
+        </imgdir>
+        <imgdir name="12">
+          <int name="mpCon" value="18"/>
+          <int name="damage" value="250"/>
+          <int name="mobCount" value="5"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h12"/>
+        </imgdir>
+        <imgdir name="13">
+          <int name="mpCon" value="18"/>
+          <int name="damage" value="255"/>
+          <int name="mobCount" value="5"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h13"/>
+        </imgdir>
+        <imgdir name="14">
+          <int name="mpCon" value="18"/>
+          <int name="damage" value="260"/>
+          <int name="mobCount" value="5"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h14"/>
+        </imgdir>
+        <imgdir name="15">
+          <int name="mpCon" value="18"/>
+          <int name="damage" value="265"/>
+          <int name="mobCount" value="5"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h15"/>
+        </imgdir>
+        <imgdir name="16">
+          <int name="mpCon" value="20"/>
+          <int name="damage" value="270"/>
+          <int name="mobCount" value="5"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h16"/>
+        </imgdir>
+        <imgdir name="17">
+          <int name="mpCon" value="20"/>
+          <int name="damage" value="275"/>
+          <int name="mobCount" value="5"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h17"/>
+        </imgdir>
+        <imgdir name="18">
+          <int name="mpCon" value="20"/>
+          <int name="damage" value="280"/>
+          <int name="mobCount" value="6"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h18"/>
+        </imgdir>
+        <imgdir name="19">
+          <int name="mpCon" value="20"/>
+          <int name="damage" value="285"/>
+          <int name="mobCount" value="6"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h19"/>
+        </imgdir>
+        <imgdir name="20">
+          <int name="mpCon" value="22"/>
+          <int name="damage" value="290"/>
+          <int name="mobCount" value="6"/>
+          <vector name="lt" x="-280" y="-80"/>
+          <vector name="rb" x="0" y="0"/>
+          <string name="hs" value="h20"/>
+        </imgdir>
+      </imgdir>
+    </imgdir>
+    <imgdir name="4321000">
+      <canvas name="icon" width="32" height="32">
+        <vector name="origin" x="0" y="32"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <canvas name="iconMouseOver" width="32" height="32">
+        <vector name="origin" x="0" y="32"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <canvas name="iconDisabled" width="32" height="32">
+        <vector name="origin" x="0" y="32"/>
+        <int name="z" value="0"/>
+      </canvas>
+      <imgdir name="effect">
+        <canvas name="0" width="120" height="109">
+          <vector name="origin" x="104" y="83"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="1" width="130" height="122">
+          <vector name="origin" x="95" y="90"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="2" width="124" height="129">
+          <vector name="origin" x="76" y="96"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="3" width="108" height="139">
+          <vector name="origin" x="52" y="103"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="4" width="118" height="73">
+          <vector name="origin" x="33" y="70"/>
+          <int name="delay" value="120"/>
+        </canvas>
+      </imgdir>
+      <imgdir name="special">
+        <canvas name="0" width="60" height="43">
+          <vector name="origin" x="39" y="37"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="1" width="63" height="37">
+          <vector name="origin" x="39" y="34"/>
+          <int name="delay" value="120"/>
+        </canvas>
+      </imgdir>
+      <imgdir name="stopEffect">
+        <canvas name="0" width="57" height="39">
+          <vector name="origin" x="3" y="40"/>
+          <int name="delay" value="150"/>
+        </canvas>
+        <canvas name="1" width="50" height="43">
+          <vector name="origin" x="11" y="43"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="2" width="45" height="42">
+          <vector name="origin" x="15" y="43"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="3" width="43" height="44">
+          <vector name="origin" x="17" y="45"/>
+          <int name="delay" value="90"/>
+        </canvas>
+        <canvas name="4" width="42" height="44">
+          <vector name="origin" x="17" y="49"/>
+          <int name="delay" value="90"/>
+        </canvas>
+        <canvas name="5" width="43" height="43">
+          <vector name="origin" x="19" y="50"/>
+          <int name="delay" value="90"/>
+        </canvas>
+      </imgdir>
+      <int name="masterLevel" value="5"/>
+      <imgdir name="level">
+        <imgdir name="1">
+          <int name="mpCon" value="50"/>
+          <int name="x" value="140"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h1"/>
+        </imgdir>
+        <imgdir name="2">
+          <int name="mpCon" value="50"/>
+          <int name="x" value="140"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h2"/>
+        </imgdir>
+        <imgdir name="3">
+          <int name="mpCon" value="50"/>
+          <int name="x" value="140"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h3"/>
+        </imgdir>
+        <imgdir name="4">
+          <int name="mpCon" value="48"/>
+          <int name="x" value="143"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h4"/>
+        </imgdir>
+        <imgdir name="5">
+          <int name="mpCon" value="48"/>
+          <int name="x" value="143"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h5"/>
+        </imgdir>
+        <imgdir name="6">
+          <int name="mpCon" value="48"/>
+          <int name="x" value="143"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h6"/>
+        </imgdir>
+        <imgdir name="7">
+          <int name="mpCon" value="48"/>
+          <int name="x" value="143"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h7"/>
+        </imgdir>
+        <imgdir name="8">
+          <int name="mpCon" value="46"/>
+          <int name="x" value="146"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h8"/>
+        </imgdir>
+        <imgdir name="9">
+          <int name="mpCon" value="46"/>
+          <int name="x" value="146"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h9"/>
+        </imgdir>
+        <imgdir name="10">
+          <int name="mpCon" value="46"/>
+          <int name="x" value="146"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h10"/>
+        </imgdir>
+        <imgdir name="11">
+          <int name="mpCon" value="46"/>
+          <int name="x" value="146"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h11"/>
+        </imgdir>
+        <imgdir name="12">
+          <int name="mpCon" value="44"/>
+          <int name="x" value="149"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h12"/>
+        </imgdir>
+        <imgdir name="13">
+          <int name="mpCon" value="44"/>
+          <int name="x" value="149"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h13"/>
+        </imgdir>
+        <imgdir name="14">
+          <int name="mpCon" value="44"/>
+          <int name="x" value="149"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h14"/>
+        </imgdir>
+        <imgdir name="15">
+          <int name="mpCon" value="44"/>
+          <int name="x" value="149"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h15"/>
+        </imgdir>
+        <imgdir name="16">
+          <int name="mpCon" value="42"/>
+          <int name="x" value="152"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h16"/>
+        </imgdir>
+        <imgdir name="17">
+          <int name="mpCon" value="42"/>
+          <int name="x" value="152"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h17"/>
+        </imgdir>
+        <imgdir name="18">
+          <int name="mpCon" value="42"/>
+          <int name="x" value="152"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h18"/>
+        </imgdir>
+        <imgdir name="19">
+          <int name="mpCon" value="42"/>
+          <int name="x" value="152"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h19"/>
+        </imgdir>
+        <imgdir name="20">
+          <int name="mpCon" value="40"/>
+          <int name="x" value="155"/>
+          <int name="y" value="0"/>
+          <int name="time" value="1"/>
+          <string name="hs" value="h20"/>
+        </imgdir>
+      </imgdir>
+      <imgdir name="effect0">
+        <canvas name="0" width="118" height="81">
+          <vector name="origin" x="33" y="73"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="1" width="108" height="75">
+          <vector name="origin" x="30" y="70"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="2" width="94" height="68">
+          <vector name="origin" x="26" y="66"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="3" width="71" height="54">
+          <vector name="origin" x="21" y="60"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <int name="z" value="-1"/>
+      </imgdir>
+      <imgdir name="effect1">
+        <canvas name="0" width="120" height="109">
+          <vector name="origin" x="104" y="83"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="1" width="130" height="122">
+          <vector name="origin" x="95" y="90"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="2" width="124" height="129">
+          <vector name="origin" x="76" y="96"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="3" width="108" height="139">
+          <vector name="origin" x="52" y="103"/>
+          <int name="delay" value="120"/>
+        </canvas>
+        <canvas name="4" width="118" height="73">
+          <vector name="origin" x="33" y="70"/>
+          <int name="delay" value="120"/>
+        </canvas>
       </imgdir>
     </imgdir>
   </imgdir>
